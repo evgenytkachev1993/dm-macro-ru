@@ -1,0 +1,2447 @@
+{
+  "commands": [
+    {
+      "name": "ACCMLT",
+      "category": "Процесс",
+      "description": "Накапливает промежуточные итоги по 25 числовым полям для постоянных значений ключевого поля.",
+      "syntax": "!ACCMLT &in(), &out(), *key1(), *key2(), *key3(), *key4(), *key5(), *key6(),\n*key7(), *key8(), *key9(), *key10(), @allrecs=0, @unsorted=, @option=, @0=,\n@1=0",
+      "insertText": "!ACCMLT &in(), &out(), *key1(), *key2(), *key3(), *key4(), *key5(), *key6(),\n*key7(), *key8(), *key9(), *key10(), @allrecs=0, @unsorted=, @option=, @0=,\n@1=0\n$0"
+    },
+    {
+      "name": "ADDDD",
+      "category": "Процесс",
+      "description": "Добавляет дополнительные поля в файл, интерактивно запрашивая имена полей и параметры, так же, как это используется для ввода нового определения данных.",
+      "syntax": "!ADDDD &in(), &out()",
+      "insertText": "!ADDDD &in(), &out()\n$0"
+    },
+    {
+      "name": "ADDMOD",
+      "category": "Процесс",
+      "description": "Складывает две модели, накладывая одну на другую.",
+      "syntax": "!ADDMOD &in1(), &in2(), &out(), @tolernce=0.001",
+      "insertText": "!ADDMOD &in1(), &in2(), &out(), @tolernce=0.001\n$0"
+    },
+    {
+      "name": "ADDTRI",
+      "category": "Процесс",
+      "description": "Объединяет две пары файлов каркасной модели в одну пару выходных файлов.",
+      "syntax": "!ADDTRI &wiretr1(), &wirept1(), &wiretr2(), &wirept2(), &wiretrou(),\n&wireptou()",
+      "insertText": "!ADDTRI &wiretr1(), &wirept1(), &wiretr2(), &wirept2(), &wiretrou(),\n&wireptou()\n$0"
+    },
+    {
+      "name": "AED",
+      "category": "Процесс",
+      "description": "Редактор файлов для создания, проверки и модификации файлов.",
+      "syntax": "!AED &in(), &defn(), &apphlp(), &out()",
+      "insertText": "!AED &in(), &defn(), &apphlp(), &out()\n$0"
+    },
+    {
+      "name": "ALFNUM",
+      "category": "Процесс",
+      "description": "Копирует файл, преобразуя заданные буквенно-цифровые поля в числовые.",
+      "syntax": "!ALFNUM &in(), &fieldlst(), &out(), *f1(), *f2(), *f3(), *f4(), *f5(),\n*fieldnam()",
+      "insertText": "!ALFNUM &in(), &fieldlst(), &out(), *f1(), *f2(), *f3(), *f4(), *f5(),\n*fieldnam()\n$0"
+    },
+    {
+      "name": "ALPHCODE",
+      "category": "Процесс",
+      "description": "Преобразование между числовыми и буквенно-цифровыми значениями полей.",
+      "syntax": "!ALPHCODE &in(), &indict(), &out(), &outdict(), *field(), *nfield(), @inverse=0",
+      "insertText": "!ALPHCODE &in(), &indict(), &out(), &outdict(), *field(), *nfield(), @inverse=0\n$0"
+    },
+    {
+      "name": "ANISOANG",
+      "category": "Процесс",
+      "description": "Процесс, помогающий создавать анизотропные входные данные для процессов моделирования.",
+      "syntax": "!ANISOANG &planstr(), &sectstr(), &wiretr(), &wirept(), &srcparm(), &vmodel(),\n&rotation(), &points(), *zone(), *plnfld1 - 5(), *sctfld1 - 5(), @tripts=1,\n@planmode=1, @sectmode=1, @mindip=-90, @maxdip=90, @mindirn=, @maxdirn=,\n@addsymb=0, @plansymb=216, @sectsymb=216, @wfsymb=224, @plancol=1, @sectcol=2,\n@wfcol=3, @symsize=2, @srefnum=1, @vrefnum=1, @flat=0",
+      "insertText": "!ANISOANG &planstr(), &sectstr(), &wiretr(), &wirept(), &srcparm(), &vmodel(),\n&rotation(), &points(), *zone(), *plnfld1 - 5(), *sctfld1 - 5(), @tripts=1,\n@planmode=1, @sectmode=1, @mindip=-90, @maxdip=90, @mindirn=, @maxdirn=,\n@addsymb=0, @plansymb=216, @sectsymb=216, @wfsymb=224, @plancol=1, @sectcol=2,\n@wfcol=3, @symsize=2, @srefnum=1, @vrefnum=1, @flat=0\n$0"
+    },
+    {
+      "name": "ANOVA1",
+      "category": "Процесс",
+      "description": "Выполняет односторонний дисперсионный анализ групп повторяющихся значений числового поля в файле.",
+      "syntax": "!ANOVA1 &in(), *value(), *key1(), *key2(), *key3(), *key4(), *key5(), *key6(),\n*key7(), *key8(), *key9(), *key10()",
+      "insertText": "!ANOVA1 &in(), *value(), *key1(), *key2(), *key3(), *key4(), *key5(), *key6(),\n*key7(), *key8(), *key9(), *key10()\n$0"
+    },
+    {
+      "name": "APPEND",
+      "category": "Процесс",
+      "description": "Добавляет два или более файлов вместе.",
+      "syntax": "!APPEND &in1(), &in2(), &out(), @sequence=0, @protodd=0, @print=0",
+      "insertText": "!APPEND &in1(), &in2(), &out(), @sequence=0, @protodd=0, @print=0\n$0"
+    },
+    {
+      "name": "APTOTRUE",
+      "category": "Процесс",
+      "description": "Процесс, помогающий создавать анизотропные входные данные для процессов моделирования.",
+      "syntax": "!APTOTRUE &in(), &out(), *apdip(APDIP), *trdipdir(TRDIPDIR), *trdip(TRDIP),\n@apdipdir=0",
+      "insertText": "!APTOTRUE &in(), &out(), *apdip(APDIP), *trdipdir(TRDIPDIR), *trdip(TRDIP),\n@apdipdir=0\n$0"
+    },
+    {
+      "name": "ASTRAN",
+      "category": "Процесс",
+      "description": "Этот процесс считывает один или несколько файлов анализов и обновляет файл, сопоставляя номера образцов.",
+      "syntax": "!ASTRAN &in(), &xref(), *sampleid(SAMPLEID), @sprefix=2, @sdigits=6, @maxerrs=,\n@update=, @option=, @(0)=, @1=, @2=0",
+      "insertText": "!ASTRAN &in(), &xref(), *sampleid(SAMPLEID), @sprefix=2, @sdigits=6, @maxerrs=,\n@update=, @option=, @(0)=, @1=, @2=0\n$0"
+    },
+    {
+      "name": "ATTCHK",
+      "category": "Процесс",
+      "description": "Этот процесс используется для проверки файла определения легенды перед запуском ATTSET.",
+      "syntax": "!ATTCHK &in(), &out(), &error()",
+      "insertText": "!ATTCHK &in(), &out(), &error()\n$0"
+    },
+    {
+      "name": "ATTSET",
+      "category": "Процесс",
+      "description": "Установите значения полей назначенных атрибутов в файле на основе значений данного поля данных во входном файле.",
+      "syntax": "!ATTSET &in(), &legend(), &out(), *datfld1(), *datfld2(), *datfld3(),\n*datfld4(), *datfld5(), *attrib1(), *attrib2(), *attrib3(), *attrib4(),\n*attrib5(), @mode=0, @inrange=0",
+      "insertText": "!ATTSET &in(), &legend(), &out(), *datfld1(), *datfld2(), *datfld3(),\n*datfld4(), *datfld5(), *attrib1(), *attrib2(), *attrib3(), *attrib4(),\n*attrib5(), @mode=0, @inrange=0\n$0"
+    },
+    {
+      "name": "AUTOCR",
+      "category": "Процесс",
+      "description": "Количественно определите и определите аномальные пороги и размер ореола на линиях проб почвы с регулярной сеткой.",
+      "syntax": "!AUTOCR &in(), &out(), *sampid(), *f1(), *f2(), *f3(), *f4(), *f5(), *f6(),\n*f7(), *f8(), *f9(), *f10(), @sampdist=, @option=, @(0)=0, @print=0",
+      "insertText": "!AUTOCR &in(), &out(), *sampid(), *f1(), *f2(), *f3(), *f4(), *f5(), *f6(),\n*f7(), *f8(), *f9(), *f10(), @sampdist=, @option=, @(0)=0, @print=0\n$0"
+    },
+    {
+      "name": "AUTOVMOD",
+      "category": "Процесс",
+      "description": "Автоматически подгонять модели вариограммы и кросс-вариограммы к данным экспериментальной модели вариограммы",
+      "syntax": "!AUTOVMOD &vgrams(), &nugget(), &sills(), &structs(), &vmodel(), @vsetnum=1,\n@minnugpc=1, @minsilpc=5, @maxstrct=3, @maxit=1000, @multivar=1, @aniso=1,\n@majorazi=, @majordip=, @semimazi=, @semimdip=",
+      "insertText": "!AUTOVMOD &vgrams(), &nugget(), &sills(), &structs(), &vmodel(), @vsetnum=1,\n@minnugpc=1, @minsilpc=5, @maxstrct=3, @maxit=1000, @multivar=1, @aniso=1,\n@majorazi=, @majordip=, @semimazi=, @semimdip=\n$0"
+    },
+    {
+      "name": "BACKTO",
+      "category": "Макро-команда",
+      "description": "Безоговорочно переходит к указанному имени экрана или метке в макросе или меню.",
+      "syntax": "",
+      "insertText": "!BACKTO ${1}"
+    },
+    {
+      "name": "BACKTR",
+      "category": "Процесс",
+      "description": "Процесс осуществляет обратное преобразование данных из нормального распределения.",
+      "syntax": "!BACKTR &in1(), &refdist(), &out(), *normval(), *origref(), *normref(),\n*backval(BACKVAL), @minnorm=-4, @maxnorm=4, @minback=0, @maxback=+, @lotail=,\n@option=, @1,=, @2,=1, @lopar=1, @uptail=, @option=, @1,=, @2,=, @4,=1,\n@uppar=1",
+      "insertText": "!BACKTR &in1(), &refdist(), &out(), *normval(), *origref(), *normref(),\n*backval(BACKVAL), @minnorm=-4, @maxnorm=4, @minback=0, @maxback=+, @lotail=,\n@option=, @1,=, @2,=1, @lopar=1, @uptail=, @option=, @1,=, @2,=, @4,=1,\n@uppar=1\n$0"
+    },
+    {
+      "name": "BHCOUNT",
+      "category": "Процесс",
+      "description": "Эта команда подсчитывает количество скважин, использованных для оценки каждой ячейки модели.",
+      "syntax": "!BHCOUNT &modelin(), &sampin(), &modelout(), *key(BHID)",
+      "insertText": "!BHCOUNT &modelin(), &sampin(), &modelout(), *key(BHID)\n$0"
+    },
+    {
+      "name": "BLKPER",
+      "category": "Процесс",
+      "description": "Создает набор периметров вокруг блоков в файле модели.",
+      "syntax": "!BLKPER &in(), &out(), @direct=1, @startpos=, @stize=, @numplane=, @smooth=,\n@option=, @0=, @1=0, @connect=, @option=, @0=, @1=, @2=1, @bradjust=0.0",
+      "insertText": "!BLKPER &in(), &out(), @direct=1, @startpos=, @stize=, @numplane=, @smooth=,\n@option=, @0=, @1=0, @connect=, @option=, @0=, @1=, @2=1, @bradjust=0.0\n$0"
+    },
+    {
+      "name": "BLKTRI",
+      "category": "Процесс",
+      "description": "Преобразует блочную модель(и) в каркасные поверхности(и).",
+      "syntax": "!BLKTRI &in(), &wiretr(), &wirept(), *class(), *modcol(), @plane=0, @xsubcell=1,\n@ysubcell=1, @zsubcell=1, @order=0, @surface=3, @colour=1",
+      "insertText": "!BLKTRI &in(), &wiretr(), &wirept(), *class(), *modcol(), @plane=0, @xsubcell=1,\n@ysubcell=1, @zsubcell=1, @order=0, @surface=3, @colour=1\n$0"
+    },
+    {
+      "name": "BOOLEAN",
+      "category": "Процесс",
+      "description": "Доступ к логическим функциям каркасного моделирования.",
+      "syntax": "!BOOLEAN &wire1tr(), &wire1pt(), &wire2tr(), &wire2pt(), &outtr(), &outpt(),\n&outstr(), *key_w1(), *key_w2(), @method=1, @wire1in=1, @wire1out=1, @wire2in=1,\n@wire2on=1, @wire2out=1, @usenorm=0",
+      "insertText": "!BOOLEAN &wire1tr(), &wire1pt(), &wire2tr(), &wire2pt(), &outtr(), &outpt(),\n&outstr(), *key_w1(), *key_w2(), @method=1, @wire1in=1, @wire1out=1, @wire2in=1,\n@wire2on=1, @wire2out=1, @usenorm=0\n$0"
+    },
+    {
+      "name": "CANON",
+      "category": "Процесс",
+      "description": "Определите возможные минерализованные и фоновые образцы путем расчета канонических векторов и оценок на основе двух вариантов.",
+      "syntax": "!CANON &in(), &scores(), *sampid(), *f1(), *f2(), *f3(), *f4(), *f5(), *f6(),\n*f7(), *f8(), *f9(), *f10(), @nleft=1, @print=0",
+      "insertText": "!CANON &in(), &scores(), *sampid(), *f1(), *f2(), *f3(), *f4(), *f5(), *f6(),\n*f7(), *f8(), *f9(), *f10(), @nleft=1, @print=0\n$0"
+    },
+    {
+      "name": "CDTRAN",
+      "category": "Процесс",
+      "description": "Обеспечивает общие возможности вращения и перемещения трехмерных координат в вашем приложении.",
+      "syntax": "!CDTRAN &in(), &protorot(), &out(), *x(), *y(), *z(), *newx(), *newy(), *newz(),\n@angle1=0, @angle2=0, @angle3=0, @rotaxis1=3, @rotaxis2=1, @rotaxis3=3, @x0=0,\n@y0=0, @z0=0, @xr0=0, @yr0=0, @zr0=0, @factor=1, @inverse=0, @print=0",
+      "insertText": "!CDTRAN &in(), &protorot(), &out(), *x(), *y(), *z(), *newx(), *newy(), *newz(),\n@angle1=0, @angle2=0, @angle3=0, @rotaxis1=3, @rotaxis2=1, @rotaxis3=3, @x0=0,\n@y0=0, @z0=0, @xr0=0, @yr0=0, @zr0=0, @factor=1, @inverse=0, @print=0\n$0"
+    },
+    {
+      "name": "CELLCONF",
+      "category": "Процесс",
+      "description": "Создает сводную таблицу и график достоверности для родительских ячеек в блочной модели, созданной с использованием условного моделирования.",
+      "syntax": "!CELLCONF &statmod(), &cutoff(), &conf_tbl(), &conf_plt(), @cutint=1,\n@cutmax=10, @plot_tbl=0, @display=1",
+      "insertText": "!CELLCONF &statmod(), &cutoff(), &conf_tbl(), &conf_plt(), @cutint=1,\n@cutmax=10, @plot_tbl=0, @display=1\n$0"
+    },
+    {
+      "name": "CHANNL3D",
+      "category": "Процесс",
+      "description": "CHANNL3D преобразует набор данных выборки канала и данных исследования канала в «неисследованный» файл статических скважин.",
+      "syntax": "!CHANNL3D &survpts(), &sample1(), &sample2-6(), &out(), &chansmry(), &errors(),\n*bhid(BHID), *xpt(XPT), *ypt(YPT), *zpt(ZPT), *from(FROM), *to(TO), @extend=1,\n@endpoint=1",
+      "insertText": "!CHANNL3D &survpts(), &sample1(), &sample2-6(), &out(), &chansmry(), &errors(),\n*bhid(BHID), *xpt(XPT), *ypt(YPT), *zpt(ZPT), *from(FROM), *to(TO), @extend=1,\n@endpoint=1\n$0"
+    },
+    {
+      "name": "CHART",
+      "category": "Процесс",
+      "description": "Этот процесс преобразует данные в подходящий формат для создания диаграмм и, при необходимости, создает и отображает черновой график качества.",
+      "syntax": "!CHART &in(), &proto(), &anno(), &out(), &plot(), *x(), *y(), *weight(),\n*key1(), *key2(), *key3(), @charttyp=, @option=, @1=, @2=, @3=1, @histtyp=,\n@option=, @1=, @2=, @3=, @4=1, @binsize=1, @binmin=0, @binmax=, @binmeth=,\n@option=, @1=, @2=1, @xtrans=, @option=, @1=, @2=, @3=, @4=1, @ytrans=,\n@option=, @1=, @2=, @3=, @4=1, @logmin=0.01, @frametyp=, @option=, @0=, @1=,\n@2=2, @xfactor=1, @yfactor=1, @linetyp1=, @option=, @1=, @2=, @3=, @4=, @5=,\n@6=1, @symbol1=, @option=, @91=, @92=, @93=, @94=, @95=, @96=, @97=, @98=92,\n@symsize1=3, @colour1=12, @linetyp2=, @option=, @0=, @1=, @2=, @3=, @4=, @5=,\n@6=0, @symbol2=, @option=, @0=, @91=, @92=, @93=, @94=, @95=, @96=, @97=, @98=0,\n@symsize2=3, @colour2=, @append=, @option=, @0=, @1=0, @colflag=, @option=, @0=,\n@1=1, @legend=, @option=, @0=, @1=, @2=, @3=, @4=, @legchsiz=3, @tcharsz=3,\n@tcolour=12, @xinc=, @yinc=, @ndx=, @ndy=, @igrid=, @option=, @0=, @1=, @2=,\n@3=, @4=, @5-9=, @10=, @11-20=3, @fcharsz=3, @fcolour=12, @xpaper=240,\n@ypaper=200, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=, @progress=,\n@option=, @0=, @1=1, @display=, @option=, @0=, @1=1",
+      "insertText": "!CHART &in(), &proto(), &anno(), &out(), &plot(), *x(), *y(), *weight(),\n*key1(), *key2(), *key3(), @charttyp=, @option=, @1=, @2=, @3=1, @histtyp=,\n@option=, @1=, @2=, @3=, @4=1, @binsize=1, @binmin=0, @binmax=, @binmeth=,\n@option=, @1=, @2=1, @xtrans=, @option=, @1=, @2=, @3=, @4=1, @ytrans=,\n@option=, @1=, @2=, @3=, @4=1, @logmin=0.01, @frametyp=, @option=, @0=, @1=,\n@2=2, @xfactor=1, @yfactor=1, @linetyp1=, @option=, @1=, @2=, @3=, @4=, @5=,\n@6=1, @symbol1=, @option=, @91=, @92=, @93=, @94=, @95=, @96=, @97=, @98=92,\n@symsize1=3, @colour1=12, @linetyp2=, @option=, @0=, @1=, @2=, @3=, @4=, @5=,\n@6=0, @symbol2=, @option=, @0=, @91=, @92=, @93=, @94=, @95=, @96=, @97=, @98=0,\n@symsize2=3, @colour2=, @append=, @option=, @0=, @1=0, @colflag=, @option=, @0=,\n@1=1, @legend=, @option=, @0=, @1=, @2=, @3=, @4=, @legchsiz=3, @tcharsz=3,\n@tcolour=12, @xinc=, @yinc=, @ndx=, @ndy=, @igrid=, @option=, @0=, @1=, @2=,\n@3=, @4=, @5-9=, @10=, @11-20=3, @fcharsz=3, @fcolour=12, @xpaper=240,\n@ypaper=200, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=, @progress=,\n@option=, @0=, @1=1, @display=, @option=, @0=, @1=1\n$0"
+    },
+    {
+      "name": "CHECKIT",
+      "category": "Процесс",
+      "description": "Этот процесс выполняет проверки строковых данных.",
+      "syntax": "!CHECKIT &in()",
+      "insertText": "!CHECKIT &in()\n$0"
+    },
+    {
+      "name": "CHKTRI",
+      "category": "Процесс",
+      "description": "Проверяет файлы точек каркаса и треугольников.",
+      "syntax": "!CHKTRI &wiretrin(), &wireptin(), &wiretrou(), &wireptou(), @remdupid=0",
+      "insertText": "!CHKTRI &wiretrin(), &wireptin(), &wiretrou(), &wireptou(), @remdupid=0\n$0"
+    },
+    {
+      "name": "CLOSEPTS",
+      "category": "Процесс",
+      "description": "CLOSEPTS идентифицирует близко расположенные муфты или точки в файле данных скважины или точек.",
+      "syntax": "!CLOSEPTS &closhole(), &closepts(), &bhstr(), &ptsstr(), *bhid(BHID),\n*x/y/z(X/Y/Z), @distance=2",
+      "insertText": "!CLOSEPTS &closhole(), &closepts(), &bhstr(), &ptsstr(), *bhid(BHID),\n*x/y/z(X/Y/Z), @distance=2\n$0"
+    },
+    {
+      "name": "CLUSTR",
+      "category": "Процесс",
+      "description": "Поля группируются (R-режим) в группы на основе корреляционной матрицы для упрощения структуры.",
+      "syntax": "!CLUSTR &in(), &matxin(), &matxfile(), *sampid(), *f1(), *f2(), *f3(), *f4(),\n*f5(), *f6(), *f7(), *f8(), *f9(), *f10(), @mattype=0, @ztran=1",
+      "insertText": "!CLUSTR &in(), &matxin(), &matxfile(), *sampid(), *f1(), *f2(), *f3(), *f4(),\n*f5(), *f6(), *f7(), *f8(), *f9(), *f10(), @mattype=0, @ztran=1\n$0"
+    },
+    {
+      "name": "COGTRI",
+      "category": "Процесс",
+      "description": "В ходе процесса рассчитывается центральная точка, а также наклон и направление наклона каждого треугольника в каркасном изображении.",
+      "syntax": "!COGTRI &wtrin(), &wptin(), &wtrout(), &wptout(), &ptnout(), @vertex=0,\n@symbol=216, @symsize=2",
+      "insertText": "!COGTRI &wtrin(), &wptin(), &wtrout(), &wptout(), &ptnout(), @vertex=0,\n@symbol=216, @symsize=2\n$0"
+    },
+    {
+      "name": "COKRIG",
+      "category": "Процесс",
+      "description": "Выполняет оценку содержания с использованием одномерных и многомерных методов. К ним относятся обычный, простой кригинг, взвешивание по обратному расстоянию и метод ближайшего соседа.",
+      "syntax": "!START M1",
+      "insertText": "!COKRIG ${1}"
+    },
+    {
+      "name": "COMBMOD",
+      "category": "Процесс",
+      "description": "COMBMOD объединяет до двадцати блочных моделей с различными определениями данных в одну выходную модель.",
+      "syntax": "!COMBMOD &proto(), &in1(), &in2(), &in3 - 20(), &modelout(), @tolernce=0.001",
+      "insertText": "!COMBMOD &proto(), &in1(), &in2(), &in3 - 20(), &modelout(), @tolernce=0.001\n$0"
+    },
+    {
+      "name": "COMBTRI",
+      "category": "Процесс",
+      "description": "Объедините до двадцати каркасов в единый файл каркасов.",
+      "syntax": "!COMBTRI &wiretr1-20(), &wirept1-20(), &outtr(), &outpt(), *zone1-5()",
+      "insertText": "!COMBTRI &wiretr1-20(), &wirept1-20(), &outtr(), &outpt(), *zone1-5()\n$0"
+    },
+    {
+      "name": "COMPBE",
+      "category": "Процесс",
+      "description": "Объединяет данные скважин по горизонтальным уступам.",
+      "syntax": "!COMPBE &in(), &out(), *bhid(BHID), *from(FROM), *to(TO), *density(DENSITY),\n*coreloss(CORELOSS), *corerec(COREREC), *zone(), @interval=, @mingap=0.05,\n@maxgap=0, @elev=0, @mincomp=, @maxcomp=, @loss=0, @print=0",
+      "insertText": "!COMPBE &in(), &out(), *bhid(BHID), *from(FROM), *to(TO), *density(DENSITY),\n*coreloss(CORELOSS), *corerec(COREREC), *zone(), @interval=, @mingap=0.05,\n@maxgap=0, @elev=0, @mincomp=, @maxcomp=, @loss=0, @print=0\n$0"
+    },
+    {
+      "name": "COMPBR",
+      "category": "Процесс",
+      "description": "Объединяет данные скважин по горизонтальным уступам с дополнительным расчетом извлеченного содержания и извлеченной фракции для указанного месторождения при заданном пороговом значении.",
+      "syntax": "!COMPBR &in(), &out(), *value(), *bhid(BHID), *from(FROM), *to(TO),\n*density(DENSITY), *coreloss(CORELOSS), *corerec(COREREC), *zone(), @interval=,\n@cutoff=, @mingap=, @maxgap=0, @elev=0, @mincomp=, @maxcomp=, @loss=0, @print=0",
+      "insertText": "!COMPBR &in(), &out(), *value(), *bhid(BHID), *from(FROM), *to(TO),\n*density(DENSITY), *coreloss(CORELOSS), *corerec(COREREC), *zone(), @interval=,\n@cutoff=, @mingap=, @maxgap=0, @elev=0, @mincomp=, @maxcomp=, @loss=0, @print=0\n$0"
+    },
+    {
+      "name": "COMPDH",
+      "category": "Процесс",
+      "description": "Объединяет данные скважины по каждой скважине. Используя критерии поиска и очень большой интервал компоновки, COMPDH также может комбинировать типы пород или пласты.",
+      "syntax": "!COMPDH &in(), &out(), &residual(), *bhid(BHID), *from(FROM), *to(TO),\n*density(DENSITY), *coreloss(CORELOSS), *corerec(COREREC), *zone(n)(),\n*dom1-5(), @interval=, @mingap=, @maxgap=0, @mincomp=, @loss=, @dompropn=,\n@start=0, @mode=0, @density=, @reverse=0, @print=0",
+      "insertText": "!COMPDH &in(), &out(), &residual(), *bhid(BHID), *from(FROM), *to(TO),\n*density(DENSITY), *coreloss(CORELOSS), *corerec(COREREC), *zone(n)(),\n*dom1-5(), @interval=, @mingap=, @maxgap=0, @mincomp=, @loss=, @dompropn=,\n@start=0, @mode=0, @density=, @reverse=0, @print=0\n$0"
+    },
+    {
+      "name": "COMPEV",
+      "category": "Процесс",
+      "description": "Спроектируйте и оцените композит во время взрыва.",
+      "syntax": "",
+      "insertText": "!COMPEV ${1}"
+    },
+    {
+      "name": "COMPMAX",
+      "category": "Процесс",
+      "description": "Объединяет данные буровых скважин путем оптимизации максимального составного интервала с использованием критериев руды и отходов.",
+      "syntax": "!COMPMAX &in(), &out(), &holesout(), *value1(), *zone(), *zone2(), *zone3(),\n*owcode(OWCODE), @cutoff1=0, @minore=0.00001, @minwaste=-1, @maxwaste=-1",
+      "insertText": "!COMPMAX &in(), &out(), &holesout(), *value1(), *zone(), *zone2(), *zone3(),\n*owcode(OWCODE), @cutoff1=0, @minore=0.00001, @minwaste=-1, @maxwaste=-1\n$0"
+    },
+    {
+      "name": "COMPSE",
+      "category": "Процесс",
+      "description": "Объединяет данные буровых скважин путем оптимизации составного интервала с использованием критериев руды и отходов.",
+      "syntax": "!COMPSE &in(), &out(), *value(), *zone(), *owcode(), @cutoff=0, @minore=,\n@minglen=, @maxwaste=0, @minasfr=0.95, @dilute=1, @narwaste=1, @anyore2=1",
+      "insertText": "!COMPSE &in(), &out(), *value(), *zone(), *owcode(), @cutoff=0, @minore=,\n@minglen=, @maxwaste=0, @minasfr=0.95, @dilute=1, @narwaste=1, @anyore2=1\n$0"
+    },
+    {
+      "name": "COMRES",
+      "category": "Процесс",
+      "description": "Создает файл, содержащий сводные результаты из ряда различных файлов RESULTS, созданных такими процессами, как MODRES или TRIVAL.",
+      "syntax": "!COMRES &reserve(), *zone()",
+      "insertText": "!COMRES &reserve(), *zone()\n$0"
+    },
+    {
+      "name": "CONPOL",
+      "category": "Процесс",
+      "description": "Создайте выпуклый многоугольник вокруг набора данных точек X,Y.",
+      "syntax": "!CONPOL &in(), &perimout(), *x(), *y(), @maxlen=, @extdis=0, @checkdup=0",
+      "insertText": "!CONPOL &in(), &perimout(), *x(), *y(), @maxlen=, @extdis=0, @checkdup=0\n$0"
+    },
+    {
+      "name": "CONTOU",
+      "category": "Процесс",
+      "description": "Создает файл контурного графика на основе модели рудного тела.",
+      "syntax": "!CONTOU &in(), &proto(), &plot(), *field(), @vmin=, @vmax=, @cint=, @gridint=,\n@plane='XY', @position=, @top=, @bottom=, @hilight=, @hi=, @charsize=3,\n@aspratio=0.9, @append=0, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=",
+      "insertText": "!CONTOU &in(), &proto(), &plot(), *field(), @vmin=, @vmax=, @cint=, @gridint=,\n@plane='XY', @position=, @top=, @bottom=, @hilight=, @hi=, @charsize=3,\n@aspratio=0.9, @append=0, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "CONTST",
+      "category": "Процесс",
+      "description": "Генерирует контуры из блочной модели и сохраняет их в трехмерном формате в строковый файл.",
+      "syntax": "!CONTST &in(), &out(), *field(), @vmin=, @vmax=, @cint=, @gridint=, @plane='XY',\n@position=, @top=, @bottom=, @smpass=1, @smfactor=0.5, @smthresh=0.0, @optype=4,\n@hilight=, @hicolour=2, @colour=1",
+      "insertText": "!CONTST &in(), &out(), *field(), @vmin=, @vmax=, @cint=, @gridint=, @plane='XY',\n@position=, @top=, @bottom=, @smpass=1, @smfactor=0.5, @smthresh=0.0, @optype=4,\n@hilight=, @hicolour=2, @colour=1\n$0"
+    },
+    {
+      "name": "COPY",
+      "category": "Процесс",
+      "description": "Копирует любой файл в базе данных из входного файла в выходной файл.",
+      "syntax": "!COPY &in(), &out()",
+      "insertText": "!COPY &in(), &out()\n$0"
+    },
+    {
+      "name": "COPYMOD",
+      "category": "Процесс",
+      "description": "Скопируйте нормальную или повернутую модель в повернутую или нормальную модель с другим началом координат и/или поворотом.",
+      "syntax": "!COPYMOD &modelin(), &modelout(), *xworld(), *yworld(), *zworld(), @modtype=1,\n@x/y/zneworig=Input model world X/Y/Z origin, @angle1/2/3=0,\n@rotaxis1/2/3=3 ( ROTAXIS1 ) 1 ( ROTAXIS2 ) 2 ( ROTAXIS3 )",
+      "insertText": "!COPYMOD &modelin(), &modelout(), *xworld(), *yworld(), *zworld(), @modtype=1,\n@x/y/zneworig=Input model world X/Y/Z origin, @angle1/2/3=0,\n@rotaxis1/2/3=3 ( ROTAXIS1 ) 1 ( ROTAXIS2 ) 2 ( ROTAXIS3 )\n$0"
+    },
+    {
+      "name": "COPYNR",
+      "category": "Процесс",
+      "description": "Копирует файл базы данных в новый файл с добавлением поля для номера записи (строки).",
+      "syntax": "!COPYNR &in(), &out(), @base=, @incrment=",
+      "insertText": "!COPYNR &in(), &out(), @base=, @incrment=\n$0"
+    },
+    {
+      "name": "CORREL",
+      "category": "Процесс",
+      "description": "Вычисляет двумерную статистику по парам числовых полей в файле. Все результаты выводятся в виде нижнего левого треугольника полной двумерной матрицы.",
+      "syntax": "!CORREL &in(), &fieldlst(), *f1(), *f2(), *f3(), *f4(), *f5(), *f6(), *f7(),\n*f8(), *f9(), *f10(), *fieldnam()",
+      "insertText": "!CORREL &in(), &fieldlst(), *f1(), *f2(), *f3(), *f4(), *f5(), *f6(), *f7(),\n*f8(), *f9(), *f10(), *fieldnam()\n$0"
+    },
+    {
+      "name": "COUNT",
+      "category": "Процесс",
+      "description": "Выводит файл, содержащий каждое отдельное значение набора ключевых полей и количество вхождений каждого значения.",
+      "syntax": "!COUNT &in(), &out(), *key1(), *key2(), *key3(), *key4(), *key5(), *key6(),\n*key7(), *key8(), *key9(), *key10()",
+      "insertText": "!COUNT &in(), &out(), *key1(), *key2(), *key3(), *key4(), *key5(), *key6(),\n*key7(), *key8(), *key9(), *key10()\n$0"
+    },
+    {
+      "name": "COZONE",
+      "category": "Процесс",
+      "description": "Исследует взаимосвязь между параметрами горных работ (высота уступа, минимальная ширина горных работ, направление горных работ, отметка отсчета уступа).",
+      "syntax": "!COZONE &in(), &out(), *rockcode(), @czxorig=, @czyorig=, @czzorig=, @czmwid=,\n@czbhht=, @directn='X', @ijksort=1, @print=0",
+      "insertText": "!COZONE &in(), &out(), *rockcode(), @czxorig=, @czyorig=, @czzorig=, @czmwid=,\n@czbhht=, @directn='X', @ijksort=1, @print=0\n$0"
+    },
+    {
+      "name": "CRSCOR",
+      "category": "Процесс",
+      "description": "Кросскорреляционный анализ используется для количественной оценки и определения аномальных порогов и размера ореола на линиях проб почвы с регулярной сеткой.",
+      "syntax": "!CRSCOR &in(), &out(), *sampid(), *f1(), *f2(), *f3(), *f4(), *f5(), *f6(),\n*f7(), *f8(), *f9(), *f10(), @sampdist=0, @print=0",
+      "insertText": "!CRSCOR &in(), &out(), *sampid(), *f1(), *f2(), *f3(), *f4(), *f5(), *f6(),\n*f7(), *f8(), *f9(), *f10(), @sampdist=0, @print=0\n$0"
+    },
+    {
+      "name": "CSMODEL",
+      "category": "Процесс",
+      "description": "Создайте выходную модель, резервный файл или файл графика на основе значений процентилей, смоделированных точек и бортовых содержаний.",
+      "syntax": "!CSMODEL &points(), &quantile(), &cutoff(), &simmod(), &statmod(), &reserves(),\n&plot(), *grade(), @xpppc=0, @ypppc=0, @zpppc=0, @fullcell=1, @quantile=2,\n@cutoff=, @density=1, @rescsv=0, @gplot=0, @tplot=0, @mplot=0, @gtplot=0",
+      "insertText": "!CSMODEL &points(), &quantile(), &cutoff(), &simmod(), &statmod(), &reserves(),\n&plot(), *grade(), @xpppc=0, @ypppc=0, @zpppc=0, @fullcell=1, @quantile=2,\n@cutoff=, @density=1, @rescsv=0, @gplot=0, @tplot=0, @mplot=0, @gtplot=0\n$0"
+    },
+    {
+      "name": "CSOWOPT",
+      "category": "Процесс",
+      "description": "Этот процесс идентифицирует блоки руды и отходов в условно смоделированной модели, сводя к минимуму затраты, связанные с неправильной классификацией руды как отходов или отходов как руды.",
+      "syntax": "!CSOWOPT &statmod(), &reserves(), &oremod(), &plot()",
+      "insertText": "!CSOWOPT &statmod(), &reserves(), &oremod(), &plot()\n$0"
+    },
+    {
+      "name": "DAELLIPS",
+      "category": "Процесс",
+      "description": "Создайте эллипсоиды из динамических точек анизотропии или модели.",
+      "syntax": "!DAELLIPS &points(), &model(), &ellipses(), *angle1(), *angle2(), *angle3(),\n*zone(), @declust=Yes, @rad1/2/3=10, @factor=1, @angle1/2/3=0, @axis1=3,\n@axis2=1, @axis3=3, @x/y/zgrid=10, @x/y/zorig=0, @centre=1",
+      "insertText": "!DAELLIPS &points(), &model(), &ellipses(), *angle1(), *angle2(), *angle3(),\n*zone(), @declust=Yes, @rad1/2/3=10, @factor=1, @angle1/2/3=0, @axis1=3,\n@axis2=1, @axis3=3, @x/y/zgrid=10, @x/y/zorig=0, @centre=1\n$0"
+    },
+    {
+      "name": "DDCOPY",
+      "category": "Процесс",
+      "description": "Скопируйте определение данных из одного файла в другой.",
+      "syntax": "!DDCOPY &in(), &out()",
+      "insertText": "!DDCOPY &in(), &out()\n$0"
+    },
+    {
+      "name": "DDLIST",
+      "category": "Процесс",
+      "description": "Отображает определение данных файла (DD).",
+      "syntax": "!DDLIST &in()",
+      "insertText": "!DDLIST &in()\n$0"
+    },
+    {
+      "name": "DECILE",
+      "category": "Процесс",
+      "description": "Выполните децильный анализ набора выборочных данных.",
+      "syntax": "!DECILE &in(), &priout(), &decout(), &splitout(), *value(), *select(), @cutoff=,\n@topcut=0, @tcutoff=, @criteria=",
+      "insertText": "!DECILE &in(), &priout(), &decout(), &splitout(), *value(), *select(), @cutoff=,\n@topcut=0, @tcutoff=, @criteria=\n$0"
+    },
+    {
+      "name": "DECLUST",
+      "category": "Процесс",
+      "description": "Процесс DECLUST декластеризует набор выборочных данных.",
+      "syntax": "!DECLUST &in(), &out(), &wtout(), &wgts_tbl(), &stat_tbl(), *x(X), *y(Y), *z(Z),\n*wtfield(), @method=1, @xgrid=, @ygrid=, @zgrid=, @xorig=0, @yorig=0, @zorig=0,\n@centre=0",
+      "insertText": "!DECLUST &in(), &out(), &wtout(), &wgts_tbl(), &stat_tbl(), *x(X), *y(Y), *z(Z),\n*wtfield(), @method=1, @xgrid=, @ygrid=, @zgrid=, @xorig=0, @yorig=0, @zorig=0,\n@centre=0\n$0"
+    },
+    {
+      "name": "DECODE",
+      "category": "Процесс",
+      "description": "Декодирует именованное поле входного файла через файл словаря, записывая новый выходной файл, содержащий все поля входного файла, а также новое декодированное поле, которому присваивается имя, указанное в символьном поле * TEXT.",
+      "syntax": "!DECODE &in(), &dict(), &out(), *code(), *text()",
+      "insertText": "!DECODE &in(), &dict(), &out(), *code(), *text()\n$0"
+    },
+    {
+      "name": "DELETE",
+      "category": "Процесс",
+      "description": "Удаляет файл базы данных, прикрепленный к &IN.",
+      "syntax": "!DELETE &i n(), @confirm=0",
+      "insertText": "!DELETE &i n(), @confirm=0\n$0"
+    },
+    {
+      "name": "DESURV",
+      "category": "Процесс",
+      "description": "Преобразует файл данных скважины, состоящий из данных о местоположении муфты и данных анализа, определенных по скважинным расстояниям, в файл «необследованных» скважин.",
+      "syntax": "!DESURV &in1(), &in2(), &out(), *bhid(BHID), *xcollar(XCOLLAR),\n*ycollar(YCOLLAR), *zcollar(ZCOLLAR), *from(FROM), *to(TO), *at(AT), *brg(BRG),\n*dip(DIP), @survsmth=1, @desurvmd=1, @endpts=0, @print=0",
+      "insertText": "!DESURV &in1(), &in2(), &out(), *bhid(BHID), *xcollar(XCOLLAR),\n*ycollar(YCOLLAR), *zcollar(ZCOLLAR), *from(FROM), *to(TO), *at(AT), *brg(BRG),\n*dip(DIP), @survsmth=1, @desurvmd=1, @endpts=0, @print=0\n$0"
+    },
+    {
+      "name": "DIFFRN",
+      "category": "Процесс",
+      "description": "Выполняет операцию реляционной разницы.",
+      "syntax": "!DIFFRN &in1(), &in2(), &out(), *key1(), *key2(), *key3(), *key4(), *key5(),\n*key6(), *key7(), *key8(), *key9(), *key10(), @keytol=0.00001",
+      "insertText": "!DIFFRN &in1(), &in2(), &out(), *key1(), *key2(), *key3(), *key4(), *key5(),\n*key6(), *key7(), *key8(), *key9(), *key10(), @keytol=0.00001\n$0"
+    },
+    {
+      "name": "DILUTE",
+      "category": "Процесс",
+      "description": "Позволяет расширить данные о пересечении пластов скважин, чтобы учесть разубоживание выше и ниже пластов.",
+      "syntax": "!DILUTE &in(), &out(), *bhid(BHID), *from(FROM), *to(TO), *seamid(SEAMID),\n@dilup=, @dildown=, @thinnest=",
+      "insertText": "!DILUTE &in(), &out(), *bhid(BHID), *from(FROM), *to(TO), *seamid(SEAMID),\n@dilup=, @dildown=, @thinnest=\n$0"
+    },
+    {
+      "name": "DILUTMOD",
+      "category": "Процесс",
+      "description": "Эта команда разбавляет модель родительского блока клеток на ширину разведения, определенную пользователем.",
+      "syntax": "!DILUTMOD &modin(), &modout1(), &modout2(), &resource(), *rock(), *density(),\n*exclude(), *grade1(), *grade2-10(), @xwidth=1, @ywidth=1, @zwidth=1,\n@density=1, @excldval=",
+      "insertText": "!DILUTMOD &modin(), &modout1(), &modout2(), &resource(), *rock(), *density(),\n*exclude(), *grade1(), *grade2-10(), @xwidth=1, @ywidth=1, @zwidth=1,\n@density=1, @excldval=\n$0"
+    },
+    {
+      "name": "DISCAN",
+      "category": "Процесс",
+      "description": "Расчет дискриминантных функций (дискриминантный анализ) установит набор правил с использованием геологических контрольных групп или обучающих наборов, которые затем можно будет применить для классификации неизвестных образцов с использованием процесса DISCLA.",
+      "syntax": "!DISCAN &in(), &centrds(), &functs(), &scores(), *groupid(), *sampid(), *f1(),\n*f2(), *f3(), *f4(), *f5(), *f6(), *f7(), *f8(), *f9(), *f10(), @resum=0,\n@primat=0, @prisco=0",
+      "insertText": "!DISCAN &in(), &centrds(), &functs(), &scores(), *groupid(), *sampid(), *f1(),\n*f2(), *f3(), *f4(), *f5(), *f6(), *f7(), *f8(), *f9(), *f10(), @resum=0,\n@primat=0, @prisco=0\n$0"
+    },
+    {
+      "name": "DISCLA",
+      "category": "Процесс",
+      "description": "Множественная дискриминантная классификация неизвестных образцов на группы с использованием дискриминантных функций и групповых центроидов, рассчитанных в процессе DISCAN.",
+      "syntax": "!DISCLA &in(), &infuncts(), &incentrd(), &out(), *groupid(), *sampid(), *f1(),\n*f2(), *f3(), *f4(), *f5(), *f6(), *f7(), *f8(), *f9(), *f10()",
+      "insertText": "!DISCLA &in(), &infuncts(), &incentrd(), &out(), *groupid(), *sampid(), *f1(),\n*f2(), *f3(), *f4(), *f5(), *f6(), *f7(), *f8(), *f9(), *f10()\n$0"
+    },
+    {
+      "name": "DISPLA",
+      "category": "Процесс",
+      "description": "Отображает ранее созданный файл графика Datamine на графическом экране.",
+      "syntax": "!DISPLA &in(), @hardcopy=0, @truesize=0, @xoffset=0, @yoffset=0, @pause=,\n@scale=",
+      "insertText": "!DISPLA &in(), @hardcopy=0, @truesize=0, @xoffset=0, @yoffset=0, @pause=,\n@scale=\n$0"
+    },
+    {
+      "name": "DMEDIT",
+      "category": "Процесс",
+      "description": "Редактирует файл на месте, то есть без создания новой копии.",
+      "syntax": "!DMEDIT &in(), @print=0",
+      "insertText": "!DMEDIT &in(), @print=0\n$0"
+    },
+    {
+      "name": "DMFD",
+      "category": "Процесс",
+      "description": "Выведите блочную модель в устаревшем формате, подходящем для ввода в Whittle FOUR-D.",
+      "syntax": "!DMFD &in()",
+      "insertText": "!DMFD &in()\n$0"
+    },
+    {
+      "name": "DRILGRID",
+      "category": "Процесс",
+      "description": "Анализирует файл входных выборок, чтобы сообщить об ожидаемой ошибке для различных размеров сетки сверления. Этот процесс предназначен для определения оптимального расстояния между скважинами для любого месторождения.",
+      "syntax": "!DRILGRID &in(), &model(), &srcparm(), &vmodparm(), &cutoff(), &in(),\n&casename(), *grade(X), *cutoff(Y), @outmodel=0, @outsamps=0, @plots=1,\n@tables=0, @gridmeth=1, @origmeth=3, @origsel=1, @x/ygstart=1, @xyginc=1,\n@ngrid=2, @nsim=1, @modx(y/z)min=, @modx(y/z)max=, @vmodnum=, @x/y/zpoints=1,\n@revenue=, @procost=0, @recovery=100, @sampcost=0, @cfactor=1, @density=1,\n@scroff1=1, @delete=1",
+      "insertText": "!DRILGRID &in(), &model(), &srcparm(), &vmodparm(), &cutoff(), &in(),\n&casename(), *grade(X), *cutoff(Y), @outmodel=0, @outsamps=0, @plots=1,\n@tables=0, @gridmeth=1, @origmeth=3, @origsel=1, @x/ygstart=1, @xyginc=1,\n@ngrid=2, @nsim=1, @modx(y/z)min=, @modx(y/z)max=, @vmodnum=, @x/y/zpoints=1,\n@revenue=, @procost=0, @recovery=100, @sampcost=0, @cfactor=1, @density=1,\n@scroff1=1, @delete=1\n$0"
+    },
+    {
+      "name": "DTMCUT",
+      "category": "Процесс",
+      "description": "Этот процесс позволяет моделировать и оценивать объемы выемки и насыпи на основе исходных и обновленных каркасных поверхностей (DTM).",
+      "syntax": "!DTMCUT &wiretr1(), &wirept1(), &wiretr2(), &wirept2(), &proto(), &perimin(),\n&cutmodou(), &results(), *density(), *cutfld(), *attrib(), @cutden=1,\n@fillden=1, @splits=0, @cutval=-1, @fillval=1",
+      "insertText": "!DTMCUT &wiretr1(), &wirept1(), &wiretr2(), &wirept2(), &proto(), &perimin(),\n&cutmodou(), &results(), *density(), *cutfld(), *attrib(), @cutden=1,\n@fillden=1, @splits=0, @cutval=-1, @fillval=1\n$0"
+    },
+    {
+      "name": "DTMMOD",
+      "category": "Процесс",
+      "description": "Этот процесс позволяет обновлять и оценивать геологическую блочную модель на основе обновленной каркасной поверхности или ЦММ.",
+      "syntax": "!DTMMOD &wiretr(), &wirept(), &modelin(), &perimin(), &modelou(), &cutmodou(),\n&results(), *density(), *cutfld(), *attrib(), @fillden=1, @splits=0, @cutval=-1,\n@fillval=1",
+      "insertText": "!DTMMOD &wiretr(), &wirept(), &modelin(), &perimin(), &modelou(), &cutmodou(),\n&results(), *density(), *cutfld(), *attrib(), @fillden=1, @splits=0, @cutval=-1,\n@fillval=1\n$0"
+    },
+    {
+      "name": "DXFOUT",
+      "category": "Процесс",
+      "description": "Вывод файла печати базы данных Datamine во внешний системный файл в формате Autocad® DXF.",
+      "syntax": "!DXFOUT &in(), *layer(), @tolernce=0.001, @realwrld=0, @dm=0, @maxvert=2000,\n@layernam=0",
+      "insertText": "!DXFOUT &in(), *layer(), @tolernce=0.001, @realwrld=0, @dm=0, @maxvert=2000,\n@layernam=0\n$0"
+    },
+    {
+      "name": "ECHO",
+      "category": "Макро-команда",
+      "description": "Отображение сообщения на панели управления командами.",
+      "syntax": "",
+      "insertText": "!ECHO ${1}"
+    },
+    {
+      "name": "ELLIPSE",
+      "category": "Процесс",
+      "description": "Этот процесс создает каркасный эллипсоид.",
+      "syntax": "!ELLIPSE &srcparm(), &vmodel(), &centre(), &wiretr(), &wirept(), &ellipse(),\n*zone(), *x/y/z(), @srefnum=, @vrefnum=, @sangle1=0, @sangle2=0, @sangle3=0,\n@saxis1=3, @saxis2=1, @saxis3=3, @sdist1=10, @sdist2=10, @sdist3=10, @xcentre=0,\n@ycentre=0, @zcentre=0, @print=0",
+      "insertText": "!ELLIPSE &srcparm(), &vmodel(), &centre(), &wiretr(), &wirept(), &ellipse(),\n*zone(), *x/y/z(), @srefnum=, @vrefnum=, @sangle1=0, @sangle2=0, @sangle3=0,\n@saxis1=3, @saxis2=1, @saxis3=3, @sdist1=10, @sdist2=10, @sdist3=10, @xcentre=0,\n@ycentre=0, @zcentre=0, @print=0\n$0"
+    },
+    {
+      "name": "ELSE",
+      "category": "Макро-команда",
+      "description": "Вычислите одно или несколько логических выражений, включающих подстановочные переменные и константы, в макросе или меню (только для использования макроса/меню).",
+      "syntax": "",
+      "insertText": "!ELSE ${1}"
+    },
+    {
+      "name": "ELSEIF",
+      "category": "Макро-команда",
+      "description": "Вычислите одно или несколько логических выражений, включающих подстановочные переменные и константы, в макросе или меню (только для использования макроса/меню).",
+      "syntax": "",
+      "insertText": "!ELSEIF ${1}"
+    },
+    {
+      "name": "END",
+      "category": "Макро-команда",
+      "description": "Завершает макрос или меню в библиотеке макросов. Примечание. Макрокоманды используются внутри макросов для обеспечения более сложного поведения при запуске процессов. Пример !START m1 !ECHO !END Связанные темы и действия: START ENDIF",
+      "syntax": "",
+      "insertText": "!END ${1}"
+    },
+    {
+      "name": "ENDIF",
+      "category": "Макро-команда",
+      "description": "Завершает одно или несколько логических выражений, включающих подстановочные переменные и константы в макросе или меню. Примечание. Используется как часть команды !IF. Примечание. Макрокоманды используются внутри макросов для обеспечения более сложного поведения при запуске процессов. Пример !IF <CONDITION>, ... ,THEN оператор(ы) !ELSEIF <CONDITION>, ...,THEN оператор(ы) !ELSEIF <CONDITION>, ...,THEN оператор(ы) !ELSE оператор(ы) !ENDIF Связанные темы и действия: Макрос-команда ELSE ELSEIF Макрос-команда IF",
+      "syntax": "",
+      "insertText": "!ENDIF ${1}"
+    },
+    {
+      "name": "ENGLOG",
+      "category": "Процесс",
+      "description": "Процесс принимает в качестве входных данных файл, содержащий закодированные каротажные данные скважин, и переводит их через файл словаря в читаемые английские эквиваленты в формате отчета.",
+      "syntax": "!ENGLOG &in(), &dict(), &remarks(), @lhmargin=1, @rhmargin=79, @lines=0,\n@noff=0, @double=0, @sysfile=0, @eng_marg=0, @eng_leng=79, @precdent=0,\n@nocomma=0, @nonl=0, @showcode=0, @print=0",
+      "insertText": "!ENGLOG &in(), &dict(), &remarks(), @lhmargin=1, @rhmargin=79, @lines=0,\n@noff=0, @double=0, @sysfile=0, @eng_marg=0, @eng_leng=79, @precdent=0,\n@nocomma=0, @nonl=0, @showcode=0, @print=0\n$0"
+    },
+    {
+      "name": "ENVSEQ",
+      "category": "Процесс",
+      "description": "В ходе этого процесса будет произведена постобработка блочной модели, созданной в процессе MODENV, и оценена экономика добычи спутниковых рудных конвертов с учетом требований к разработке, доступу и обработке для создания последовательности добычи.",
+      "syntax": "!ENVSEQ &envmodel(), &results(), &costs(), &sequence(), &out(), *grade(),\n*value(), *shapzone(), *envbest(ENVBEST), *envelope(ENVELOPE), *envnum(ENVNUM),\n*density(), @hdgrade=, @refz=, @refx=, @refy=, @seqopt=0, @distmeth=1",
+      "insertText": "!ENVSEQ &envmodel(), &results(), &costs(), &sequence(), &out(), *grade(),\n*value(), *shapzone(), *envbest(ENVBEST), *envelope(ENVELOPE), *envnum(ENVNUM),\n*density(), @hdgrade=, @refz=, @refx=, @refy=, @seqopt=0, @distmeth=1\n$0"
+    },
+    {
+      "name": "ESTIMA",
+      "category": "Процесс",
+      "description": "Этот процесс обеспечивает выбор методов оценки содержания блочной модели.",
+      "syntax": "!ESTIMA &proto(), &in(), &srcparm(), &estparm(), &vmodparm(), &string(),\n&model(), &sampout(), *x(), *y(), *z(), *zone1_f(), *zone2_f(), *key(),\n*length_f(), *dens_f(), *section(SECTION), *boundary(BOUNDARY), *wstag(),\n*bstag(), *tag(), @discmeth=1, @xpoints=1, @ypoints=1, @zpoints=1, @xdspace=,\n@ydspace=, @zdspace=, @parent=1, @dyankr=1, @mindisc=1, @copyval=0, @fvaltype=1,\n@fstep=, @xmin=, @xmax=, @ymin=, @ymax=, @zmin=, @zmax=, @xsubcell=1,\n@ysubcell=1, @zsubcell=1, @allwgts=0, @linkmode=3, @ucsamode=2, @ucsbmode=3,\n@ucscmode=2, @plane=1, @hangid=, @footid=, @tolrnc=0, @ucsalimt=1, @orgtag=,\n@print=0",
+      "insertText": "!ESTIMA &proto(), &in(), &srcparm(), &estparm(), &vmodparm(), &string(),\n&model(), &sampout(), *x(), *y(), *z(), *zone1_f(), *zone2_f(), *key(),\n*length_f(), *dens_f(), *section(SECTION), *boundary(BOUNDARY), *wstag(),\n*bstag(), *tag(), @discmeth=1, @xpoints=1, @ypoints=1, @zpoints=1, @xdspace=,\n@ydspace=, @zdspace=, @parent=1, @dyankr=1, @mindisc=1, @copyval=0, @fvaltype=1,\n@fstep=, @xmin=, @xmax=, @ymin=, @ymax=, @zmin=, @zmax=, @xsubcell=1,\n@ysubcell=1, @zsubcell=1, @allwgts=0, @linkmode=3, @ucsamode=2, @ucsbmode=3,\n@ucscmode=2, @plane=1, @hangid=, @footid=, @tolrnc=0, @ucsalimt=1, @orgtag=,\n@print=0\n$0"
+    },
+    {
+      "name": "ESTIMATE",
+      "category": "Процесс",
+      "description": "Этот процесс обеспечивает широкий выбор методов и средств контроля для оценки оценок.",
+      "syntax": "",
+      "insertText": "!ESTIMATE ${1}"
+    },
+    {
+      "name": "EXPFLD",
+      "category": "Процесс",
+      "description": "Копирует файл, увеличивая при этом количество записей так, чтобы запись выводилась для заданных приращений начального поля до тех пор, пока не будет достигнуто конечное значение поля.",
+      "syntax": "!EXPFLD &in(), &out(), *start(), *end(), *newfield(), @incrment=",
+      "insertText": "!EXPFLD &in(), &out(), *start(), *end(), *newfield(), @incrment=\n$0"
+    },
+    {
+      "name": "EXPMMW",
+      "category": "Процесс",
+      "description": "Этот процесс расширяет набор плоских периметров в соответствии с заданной пользователем минимальной шириной добычи (MMW).",
+      "syntax": "!EXPMMW &perimin(), &perimout(), @mmw=, @pinc=0.1, @mode=, @option=, @1=, @2=,\n@3=1, @nodiag=, @option=, @1=, @2=1",
+      "insertText": "!EXPMMW &perimin(), &perimout(), @mmw=, @pinc=0.1, @mode=, @option=, @1=, @2=,\n@3=1, @nodiag=, @option=, @1=, @2=1\n$0"
+    },
+    {
+      "name": "EXPNDMOD",
+      "category": "Процесс",
+      "description": "Заполняет модель ячейками до пределов, определенных ее определением данных, и при необходимости расширяет пределы ее данных, чтобы охватить максимальный объем, определенный предоставленным каркасом, периметром или экстентами, определенными параметрами.",
+      "syntax": "!EXPNDMOD &model(), &wiretr(), &wirept(), &perimin(), &defvals(), &modelout(),\n*density(), *name(), *value(), @density=1, @wiretype=, @option=, @1=, @2=, @3=,\n@4=, @5=, @6=2, @cellxmin=2.5, @cellymin=2.5, @cellzmin=2.5, @xmin=, @ymin=,\n@zmin=, @xmax=, @ymax=, @zmax=, @filvol=, @option=, @0=, @1=0",
+      "insertText": "!EXPNDMOD &model(), &wiretr(), &wirept(), &perimin(), &defvals(), &modelout(),\n*density(), *name(), *value(), @density=1, @wiretype=, @option=, @1=, @2=, @3=,\n@4=, @5=, @6=2, @cellxmin=2.5, @cellymin=2.5, @cellzmin=2.5, @xmin=, @ymin=,\n@zmin=, @xmax=, @ymax=, @zmax=, @filvol=, @option=, @0=, @1=0\n$0"
+    },
+    {
+      "name": "EXPORT",
+      "category": "Процесс",
+      "description": "Процесс ЭКСПОРТ позволяет экспортировать данные в несколько источников данных с помощью драйверов источников данных.",
+      "syntax": "",
+      "insertText": "!EXPORT ${1}"
+    },
+    {
+      "name": "EXTEND",
+      "category": "Процесс",
+      "description": "Расширяет существующий файл данными, введенными в свободном формате.",
+      "syntax": "!EXTEND &in()",
+      "insertText": "!EXTEND &in()\n$0"
+    },
+    {
+      "name": "EXTNDF",
+      "category": "Процесс",
+      "description": "Расширяет существующий файл данными, введенными в фиксированном формате.",
+      "syntax": "!EXTNDF &in()",
+      "insertText": "!EXTNDF &in()\n$0"
+    },
+    {
+      "name": "EXTRA",
+      "category": "Процесс",
+      "description": "EXTRA — это универсальный транзактор EX pression TRA, который позволяет преобразовывать содержимое файлов путем изменения полей и создания новых на основе значений существующих полей.",
+      "syntax": "!EXTRA &in(), &out(), @approx=0, @seed=, @fldfail=1, @print=0",
+      "insertText": "!EXTRA &in(), &out(), @approx=0, @seed=, @fldfail=1, @print=0\n$0"
+    },
+    {
+      "name": "FACTOR",
+      "category": "Процесс",
+      "description": "Определяет ряд факторов из общей взаимной корреляции между переменными с использованием матрицы корреляции (R).",
+      "syntax": "!FACTOR &in(), &uscores(), &rscores(), &oscores(), *sampid(), *f1(), *f2-f10(),\n@maxit=0, @eigenmin=1, @numeigen=0, @promaxcf=3, @print=0",
+      "insertText": "!FACTOR &in(), &uscores(), &rscores(), &oscores(), *sampid(), *f1(), *f2-f10(),\n@maxit=0, @eigenmin=1, @numeigen=0, @promaxcf=3, @print=0\n$0"
+    },
+    {
+      "name": "FDIN",
+      "category": "Процесс",
+      "description": "Создайте модель Datamine из файла результатов Whittle FOUR-D.",
+      "syntax": "!FDIN &out()",
+      "insertText": "!FDIN &out()\n$0"
+    },
+    {
+      "name": "FDOUT",
+      "category": "Процесс",
+      "description": "Выведите модель Datamine в формате, подходящем для ввода в Whittle FOUR-D.",
+      "syntax": "!FDOUT &in(), @tolton=0.5, @format=0",
+      "insertText": "!FDOUT &in(), @tolton=0.5, @format=0\n$0"
+    },
+    {
+      "name": "FFUNC",
+      "category": "Процесс",
+      "description": "Оцените геостатистическую функцию F.",
+      "syntax": "!FFUNC &vmodparm(), &out(), @vmodnum=1, @log=0, @ipoints=6, @jpoints=6,\n@kpoints=6",
+      "insertText": "!FFUNC &vmodparm(), &out(), @vmodnum=1, @log=0, @ipoints=6, @jpoints=6,\n@kpoints=6\n$0"
+    },
+    {
+      "name": "FIELD",
+      "category": "Макро-команда",
+      "description": "Обнаруживает существование файла базы данных и устанавливает переменные подстановки в значения полей файла для конкретной записи. Также можно найти значения полей по умолчанию.",
+      "syntax": "",
+      "insertText": "!FIELD ${1}"
+    },
+    {
+      "name": "FILCOM",
+      "category": "Процесс",
+      "description": "Копирует любой файл в базе данных из входного файла в выходной файл, но сжимает файл, превращая все поля с постоянным значением во всем файле в неявные поля.",
+      "syntax": "!FILCOM &in(), &out()",
+      "insertText": "!FILCOM &in(), &out()\n$0"
+    },
+    {
+      "name": "FILE",
+      "category": "Макро-команда",
+      "description": "Обнаруживает существование файла базы данных из меню или макроса и, при необходимости, количество записей в файле.",
+      "syntax": "",
+      "insertText": "!FILE ${1}"
+    },
+    {
+      "name": "FILEXP",
+      "category": "Процесс",
+      "description": "Копирует любой файл в базе данных из входного файла в выходной файл, расширяя файл путем превращения всех неявных полей в явные поля.",
+      "syntax": "!FILEXP &IN(COMFILE),&OUT(FILE)",
+      "insertText": "!FILEXP ${1}"
+    },
+    {
+      "name": "FILTPO",
+      "category": "Процесс",
+      "description": "Этот процесс отфильтровывает совпадающие или соседние точки либо в одном файле, либо с использованием второго файла фильтра.",
+      "syntax": "!FILTPO &in1(), &in2(), &out(), *x(), *y(), *z(), @radius=",
+      "insertText": "!FILTPO &in1(), &in2(), &out(), *x(), *y(), *z(), @radius=\n$0"
+    },
+    {
+      "name": "FORMAT",
+      "category": "Процесс",
+      "description": "Формирует табличный отчет для вывода на экран или в системный файл.",
+      "syntax": "!FORMAT &in(), &repdef(), @lhmargin=1, @rhmargin=79, @lines=20, @hdsep=3,\n@ftsep=3, @gutter=1, @keybreak=-1, @noff=0, @double=0, @sysfile=0, @print=1,\n@pause=-1",
+      "insertText": "!FORMAT &in(), &repdef(), @lhmargin=1, @rhmargin=79, @lines=20, @hdsep=3,\n@ftsep=3, @gutter=1, @keybreak=-1, @noff=0, @double=0, @sysfile=0, @print=1,\n@pause=-1\n$0"
+    },
+    {
+      "name": "FXIN",
+      "category": "Процесс",
+      "description": "Этот процесс создает блочную модель Datamine из выходного файла Whittle FOUR-X.",
+      "syntax": "!FXIN &out(), @filetype=1",
+      "insertText": "!FXIN &out(), @filetype=1\n$0"
+    },
+    {
+      "name": "FXOUT",
+      "category": "Процесс",
+      "description": "В ходе процесса файл блочной модели Datamine экспортируется в текстовый файл формата Whittle FOUR-X.",
+      "syntax": "!FXOUT &in(), @tolton=0.5, @format=0, @element=1, @zonefld=0",
+      "insertText": "!FXOUT &in(), @tolton=0.5, @format=0, @element=1, @zonefld=0\n$0"
+    },
+    {
+      "name": "GAUSAN",
+      "category": "Процесс",
+      "description": "Выполните преобразование анаморфозы Гаусса на наборе выборочных данных.",
+      "syntax": "!GAUSAN &in(), &polyno(), &trans(), *value(), @numpoly=, @print=0",
+      "insertText": "!GAUSAN &in(), &polyno(), &trans(), *value(), @numpoly=, @print=0\n$0"
+    },
+    {
+      "name": "GAUSANAM",
+      "category": "Процесс",
+      "description": "Преобразует переменную Y с гауссовым распределением в новую переменную Z с любым распределением.",
+      "syntax": "!GAUSANAM &samples(), &graph(), &stats(), *grade(), *weight()",
+      "insertText": "!GAUSANAM &samples(), &graph(), &stats(), *grade(), *weight()\n$0"
+    },
+    {
+      "name": "GENTRA",
+      "category": "Процесс",
+      "description": "Общая трансформация поля. Поля преобразуются с использованием одной или нескольких стандартных функций преобразования GENTRA, имен полей (столбцов данных) и констант.",
+      "syntax": "!GENTRA &in(), &out()",
+      "insertText": "!GENTRA &in(), &out()\n$0"
+    },
+    {
+      "name": "GETSAMP",
+      "category": "Процесс",
+      "description": "GETSAMP создает файл образца на основе файла необследованной скважины.",
+      "syntax": "!GETSAMP &in(), &sample(), *f1(), *f2-f30(), @csvout=0",
+      "insertText": "!GETSAMP &in(), &sample(), *f1(), *f2-f30(), @csvout=0\n$0"
+    },
+    {
+      "name": "GOSUB",
+      "category": "Макро-команда",
+      "description": "Сохраняет текущую позицию макроса и переходит к указанной метке команды внутри макроса или меню.",
+      "syntax": "",
+      "insertText": "!GOSUB ${1}"
+    },
+    {
+      "name": "GOTO",
+      "category": "Макро-команда",
+      "description": "Безоговорочно переходит к указанной метке команды внутри макроса или меню (только для использования макроса/меню).",
+      "syntax": "",
+      "insertText": "!GOTO ${1}"
+    },
+    {
+      "name": "GRADE",
+      "category": "Процесс",
+      "description": "Этот процесс предоставляет выбор методов для интерполяции содержания в блочную модель.",
+      "syntax": "!GRADE *x(X), *y(Y), *z(Z), *value(), *numsam(), *variance(), *zone(),\n*length(LENGTH), @sdist1=100, @sdist2=100, @sdist3=100, @sangle1=0, @saxis1=3,\n@sangle2=0, @saxis2=1, @sangle3=0, @saxis3=3, @minnum=3, @maxnum=20, @minoct=0,\n@minperoc=1, @maxperoc=0, @imethod=2, @power=2, @nstruct=1, @nugget=0,\n@st1var=1, @st1rang1=100, @st1rang2=100, @st1rang3=100, @st2var=1,\n@st2rang1=100, @st2rang2=100, @st2rang3=100, @parent=0, @xpoints=3, @ypoints=3,\n@zpoints=3, @xsubcell=1, @ysubcell=1, @zsubcell=1, @print=0",
+      "insertText": "!GRADE *x(X), *y(Y), *z(Z), *value(), *numsam(), *variance(), *zone(),\n*length(LENGTH), @sdist1=100, @sdist2=100, @sdist3=100, @sangle1=0, @saxis1=3,\n@sangle2=0, @saxis2=1, @sangle3=0, @saxis3=3, @minnum=3, @maxnum=20, @minoct=0,\n@minperoc=1, @maxperoc=0, @imethod=2, @power=2, @nstruct=1, @nugget=0,\n@st1var=1, @st1rang1=100, @st1rang2=100, @st1rang3=100, @st2var=1,\n@st2rang1=100, @st2rang2=100, @st2rang3=100, @parent=0, @xpoints=3, @ypoints=3,\n@zpoints=3, @xsubcell=1, @ysubcell=1, @zsubcell=1, @print=0\n$0"
+    },
+    {
+      "name": "GRIDDC",
+      "category": "Процесс",
+      "description": "Процесс GRIDDC вычисляет декластеризованный вес для набора выборок с использованием метода координатной сетки.",
+      "syntax": "!GRIDDC &in(), &out(), &wtout(), &summary(), *x/y/z(X/Y/Z), *grade(X/Y/Z),\n*zone1(), *zone2(), @maxmean=0, @xgridmin=10, @xgridmax=100, @gridinc=10,\n@yfactor=1, @zfactor=1, @norig=1, @excel=0",
+      "insertText": "!GRIDDC &in(), &out(), &wtout(), &summary(), *x/y/z(X/Y/Z), *grade(X/Y/Z),\n*zone1(), *zone2(), @maxmean=0, @xgridmin=10, @xgridmax=100, @gridinc=10,\n@yfactor=1, @zfactor=1, @norig=1, @excel=0\n$0"
+    },
+    {
+      "name": "GRTON",
+      "category": "Процесс",
+      "description": "Рассчитайте содержание и тоннаж, используя результаты гауссовского анаморфоза.",
+      "syntax": "!GRTON &polyno(), &qtn(), &qtr(), @support=0, @blockvar=, @maxiter=100,\n@print=0",
+      "insertText": "!GRTON &polyno(), &qtn(), &qtr(), @support=0, @blockvar=, @maxiter=100,\n@print=0\n$0"
+    },
+    {
+      "name": "HISFIT",
+      "category": "Процесс",
+      "description": "Интерактивная аппроксимация распределения методом наименьших квадратов гистограммы.",
+      "syntax": "!HISFIT &in(), &modelou()",
+      "insertText": "!HISFIT &in(), &modelou()\n$0"
+    },
+    {
+      "name": "HISTOG",
+      "category": "Процесс",
+      "description": "Создает гистограмму частоты и гистограмму совокупной частоты для любого числового поля. Можно вывести в список сам файл гистограммы, показывающий результаты классификации данных по интервалам.",
+      "syntax": "!HISTOG &in(), &out(), *value(), @binsize=, @minimum=, @numbins=, @print=0",
+      "insertText": "!HISTOG &in(), &out(), *value(), @binsize=, @minimum=, @numbins=, @print=0\n$0"
+    },
+    {
+      "name": "HOLD",
+      "category": "Макро-команда",
+      "description": "Останавливает принудительный выход из макроса или меню при возникновении фатальной ошибки.",
+      "syntax": "",
+      "insertText": "!HOLD ${1}"
+    },
+    {
+      "name": "HOLES3D",
+      "category": "Процесс",
+      "description": "HOLES3D преобразует набор данных скважинных проб, данных о местоположении муфт и, опционально, данных скважинных исследований в «неисследованный» файл статических скважин.",
+      "syntax": "!HOLES3D &collar(), &survey(), &sample1-10(), &out(), &holesmry(), &errors(),\n*bhid(BHID), *xcollar(XCOLLAR), *ycollar(YCOLLAR), *zcollar(ZCOLLAR),\n*from(FROM), *to(TO), *at(AT), *brg(BRG), *dip(DIP), @survsmth=1, @endpoint=0,\n@desurvmd=1, @dipmeth=1, @inclmiss=0, @prompt=1, @keepname=1, @print=0",
+      "insertText": "!HOLES3D &collar(), &survey(), &sample1-10(), &out(), &holesmry(), &errors(),\n*bhid(BHID), *xcollar(XCOLLAR), *ycollar(YCOLLAR), *zcollar(ZCOLLAR),\n*from(FROM), *to(TO), *at(AT), *brg(BRG), *dip(DIP), @survsmth=1, @endpoint=0,\n@desurvmd=1, @dipmeth=1, @inclmiss=0, @prompt=1, @keepname=1, @print=0\n$0"
+    },
+    {
+      "name": "HOLMER",
+      "category": "Процесс",
+      "description": "Объединяет два набора выборок данных скважин с разными расстояниями в скважине.",
+      "syntax": "!HOLMER &in1(), &in2(), &out(), *bhid(BHID), *from(FROM), *to(TO)",
+      "insertText": "!HOLMER &in1(), &in2(), &out(), *bhid(BHID), *from(FROM), *to(TO)\n$0"
+    },
+    {
+      "name": "IF",
+      "category": "Макро-команда",
+      "description": "Вычисляет одно или несколько логических выражений, включающих подстановочные переменные и константы в макросе или меню.",
+      "syntax": "!IF <CONDITION>, ... ,GOTO XXXX | !IF <CONDITION>, ... ,GOSUB XXXX | !IF <CONDITION>, ... ,LET <EXPR> | !IF <CONDITION>, ... ,THEN statement(s) | !ELSEIF <CONDITION>, ...,THEN statement(s) | !ELSEIF <CONDITION>, ...,THEN statement(s) | !ELSE statement(s) | !ENDIF | !IF $1 = 3, $2 <> 'Xyz Project', GOTO END | !LET $test#=$value# | !IF $test#='$value' '#', LET $value#='New Value' | !FILE $exists#=DRILL.M,$recs#=recs | !IF $exists#, THEN | !DELETE &IN(DRILL.M) | !ECHO file DRILL.M deleted. | !ENDIF | !IF $min#>0, $min#<=210, $max#<=297, | !LET $media#='A4' | !ELSEIF $min#<=297, $max#<=420, | !LET $media#='A3' | !ELSEIF $min#<=841, $max#<=1189, | !LET $media#='A0' | !ELSE | !LET $media#='Plot size error.' | !ENDIF",
+      "insertText": "!IF ${1:CONDITION}, ... ,GOTO XXXX"
+    },
+    {
+      "name": "IGESIN",
+      "category": "Процесс",
+      "description": "Используется для преобразования чертежей САПР, ранее преобразованных в формат IGES, в файлы печати Datamine.",
+      "syntax": "!IGESIN &proto(), &out()",
+      "insertText": "!IGESIN &proto(), &out()\n$0"
+    },
+    {
+      "name": "IGESOUT",
+      "category": "Процесс",
+      "description": "Выводит файл печати в файл формата IGES. Этот файл IGES затем можно считать в любой пакет САПР, поддерживающий формат IGES.",
+      "syntax": "!IGESOUT &in()",
+      "insertText": "!IGESOUT &in()\n$0"
+    },
+    {
+      "name": "IJKGEN",
+      "category": "Процесс",
+      "description": "Пересчитывает или вычисляет поле IJK для модели.",
+      "syntax": "!IJKGEN &proto(), &in(), &out(), *x(X), *y(Y), *z(Z), @psmodel=0",
+      "insertText": "!IJKGEN &proto(), &in(), &out(), *x(X), *y(Y), *z(Z), @psmodel=0\n$0"
+    },
+    {
+      "name": "INCLUDE",
+      "category": "Макро-команда",
+      "description": "Программная команда «!INCLUDE» позволяет включать записи из файла БАЗЫ ДАННЫХ как обычные строки данных или операторов в макрос или меню.",
+      "syntax": "!INCLUDE &FILE(file), *TEXT(textfld), *KEY(keyfld), @VALUE='keyval' | !INPFIL &OUT(PLOTSPEC) # create the file | !PICDIR &OUT(PLOTLIST) | !INCLUDE &FILE(PLOTSPEC) | !LET $value#='AU10CUT' | !GENTRA &IN(SAMPLES),&OUT(CUTASSAY) | !INCLUDE &FILE(FORMULAE),*TEXT(TEXT), *KEY(ASSAYCUT), | !LIST &IN(CUTASSAY)",
+      "insertText": "!INCLUDE &FILE(file), *TEXT(textfld), *KEY(keyfld), @VALUE='keyval' ${1}"
+    },
+    {
+      "name": "INDATA",
+      "category": "Процесс",
+      "description": "Вводит данные в свободном формате (т. е. с элементами данных, разделенными запятыми) с клавиатуры или из системного символьного файла, внешнего по отношению к базе данных.",
+      "syntax": "!INDATA &in(), &out()",
+      "insertText": "!INDATA &in(), &out()\n$0"
+    },
+    {
+      "name": "INDEST",
+      "category": "Процесс",
+      "description": "В процессе INDEST используется метод оценки индикатора (IE) для оценки оценок в блочной модели с использованием кумулятивной функции распределения (CDF) оценок выборки, преобразованных по индикаторам.",
+      "syntax": "!INDEST *x(), *y(), *z(), *zone1_f(), *zone2_f(), *key(), *length_f(),\n*dens_f(), @discmeth=1, @xpoints=1, @ypoints=1, @zpoints=1, @xdspace=,\n@ydspace=, @zdspace=, @parent=0, @mindisc=1, @copyval=0, @fvaltype=1, @fstep=,\n@xmin=, @xmax=, @ymin=, @ymax=, @zmin=, @zmax=, @xsubcell=1, @ysubcell=1,\n@zsubcell=1, @order=3, @grmethod=3, @pgfields=0",
+      "insertText": "!INDEST *x(), *y(), *z(), *zone1_f(), *zone2_f(), *key(), *length_f(),\n*dens_f(), @discmeth=1, @xpoints=1, @ypoints=1, @zpoints=1, @xdspace=,\n@ydspace=, @zdspace=, @parent=0, @mindisc=1, @copyval=0, @fvaltype=1, @fstep=,\n@xmin=, @xmax=, @ymin=, @ymax=, @zmin=, @zmax=, @xsubcell=1, @ysubcell=1,\n@zsubcell=1, @order=3, @grmethod=3, @pgfields=0\n$0"
+    },
+    {
+      "name": "INPDDF",
+      "category": "Процесс",
+      "description": "Вводит полный файл, включая его определение данных, в стандартном формате (сгенерированном процессом OUTPUT) из символьного внешнего системного файла.",
+      "syntax": "!INPDDF &out(), @print=0",
+      "insertText": "!INPDDF &out(), @print=0\n$0"
+    },
+    {
+      "name": "INPFIL",
+      "category": "Процесс",
+      "description": "Создает файл и вводит в него данные свободного формата. Данные свободного формата разделяются запятыми.",
+      "syntax": "!INPFIL &out(), @print=0",
+      "insertText": "!INPFIL &out(), @print=0\n$0"
+    },
+    {
+      "name": "INPFML",
+      "category": "Процесс",
+      "description": "Создает файл и вводит в него данные фиксированного формата.",
+      "syntax": "!INPFML &out(), @print=0",
+      "insertText": "!INPFML &out(), @print=0\n$0"
+    },
+    {
+      "name": "INPUTC",
+      "category": "Процесс",
+      "description": "Создает текстовый файл стандартной формы с 80 символами в записи.",
+      "syntax": "!INPUTC &out(), @print=0",
+      "insertText": "!INPUTC &out(), @print=0\n$0"
+    },
+    {
+      "name": "INPUTD",
+      "category": "Процесс",
+      "description": "Создает файл, содержащий только определение данных.",
+      "syntax": "!INPUTD &out()",
+      "insertText": "!INPUTD &out()\n$0"
+    },
+    {
+      "name": "INPUTW",
+      "category": "Процесс",
+      "description": "Вводит данные в широком (максимум 240 символов) формате с клавиатуры или из системного файла символов, внешнего по отношению к базе данных.",
+      "syntax": "!INPUTW &in(), &out(), @print=0",
+      "insertText": "!INPUTW &in(), &out(), @print=0\n$0"
+    },
+    {
+      "name": "INTEXT",
+      "category": "Процесс",
+      "description": "Импортируйте текстовый файл и преобразуйте его в файл Datamine.",
+      "syntax": "!INTEXT &indd(), &settings(), &out(), @column=1, @delimit=0, @fixwidth=,\n@startrow=1, @endrow=\"+\", @header=1, @upcase=0, @decimal=0, @quotestr=,\n@comment=, @incrmnt=1, @absent=\"-\", @tracedat=, @ceiling=\"+\", @allcol=0,\n@nscan=0, @worldxyz=-1",
+      "insertText": "!INTEXT &indd(), &settings(), &out(), @column=1, @delimit=0, @fixwidth=,\n@startrow=1, @endrow=\"+\", @header=1, @upcase=0, @decimal=0, @quotestr=,\n@comment=, @incrmnt=1, @absent=\"-\", @tracedat=, @ceiling=\"+\", @allcol=0,\n@nscan=0, @worldxyz=-1\n$0"
+    },
+    {
+      "name": "IPDNPG",
+      "category": "Процесс",
+      "description": "Интерполирует оценки в ячейки блочной модели, используя непараметрические методы.",
+      "syntax": "!IPDNPG &proto(), &in(), &model(), *x(X), *y(Y), *z(Z), *value(), @type=1,\n@radius=, @minnop=5, @maxnop=1000, @xsubcell=1, @ysubcell=1, @zsubcell=1,\n@print=0",
+      "insertText": "!IPDNPG &proto(), &in(), &model(), *x(X), *y(Y), *z(Z), *value(), @type=1,\n@radius=, @minnop=5, @maxnop=1000, @xsubcell=1, @ysubcell=1, @zsubcell=1,\n@print=0\n$0"
+    },
+    {
+      "name": "ISOHOL",
+      "category": "Процесс",
+      "description": "Создает файл графика, показывающий изометрический вид скважин с заданной пользователем точки зрения, описываемой углами поворота и возвышения.",
+      "syntax": "!ISOHOL &in(), &proto(), &plot(), *value(), *bhid(BHID), *x(X), *y(Y), *z(Z),\n*length(LENGTH), *a0(A0), *b0(B0), @pxmin=, @pxmax=, @pymin=, @pymax=, @pzmin=,\n@pzmax=, @vertexag=, @rotate=45, @elevate=45, @charsize=3, @aspratio=0.9,\n@append=0",
+      "insertText": "!ISOHOL &in(), &proto(), &plot(), *value(), *bhid(BHID), *x(X), *y(Y), *z(Z),\n*length(LENGTH), *a0(A0), *b0(B0), @pxmin=, @pxmax=, @pymin=, @pymax=, @pzmin=,\n@pzmax=, @vertexag=, @rotate=45, @elevate=45, @charsize=3, @aspratio=0.9,\n@append=0\n$0"
+    },
+    {
+      "name": "ISOMET",
+      "category": "Процесс",
+      "description": "Этот процесс создает изометрический вид периметров и струн.",
+      "syntax": "!ISOMET &in(), &proto(), &plot(), *field(), @vmin=, @vmax=, @vertexag=,\n@gridint=, @rotate=45, @elevate=45, @plane='XY', @position=, @top=, @bottom=,\n@pxmin=, @pxmax=, @pymin=, @pymax=, @xinc=, @yinc=, @zinc=, @ndx=0, @ndy=0,\n@ndz=0, @colint=0, @colst=1, @charsize=3, @aspratio=0.9, @append=0",
+      "insertText": "!ISOMET &in(), &proto(), &plot(), *field(), @vmin=, @vmax=, @vertexag=,\n@gridint=, @rotate=45, @elevate=45, @plane='XY', @position=, @top=, @bottom=,\n@pxmin=, @pxmax=, @pymin=, @pymax=, @xinc=, @yinc=, @zinc=, @ndx=0, @ndy=0,\n@ndz=0, @colint=0, @colst=1, @charsize=3, @aspratio=0.9, @append=0\n$0"
+    },
+    {
+      "name": "ISOPER",
+      "category": "Процесс",
+      "description": "Этот процесс создает изометрический вид периметров и струн.",
+      "syntax": "!ISOPER &proto(), &perimin(), &plot(), @pxmin=, @pxmax=, @pymin=, @pymax=,\n@pzmin=, @pzmax=, @rotate=45, @elevate=45, @charsize=4, @aspratio=0.9",
+      "insertText": "!ISOPER &proto(), &perimin(), &plot(), @pxmin=, @pxmax=, @pymin=, @pymax=,\n@pzmin=, @pzmax=, @rotate=45, @elevate=45, @charsize=4, @aspratio=0.9\n$0"
+    },
+    {
+      "name": "ISOTRI",
+      "category": "Процесс",
+      "description": "Создает файл графика изометрического вида триангулированной (каркасной) модели в любой желаемой ориентации.",
+      "syntax": "!ISOTRI &proto(), &wiretr(), &wirept(), &plot(), @pxmin=, @pxmax=, @pymin=,\n@pymax=, @pzmin=, @pzmax=, @rotate=45, @elevate=30, @hidden=0, @charsize=3,\n@aspratio=0.9, @append=0",
+      "insertText": "!ISOTRI &proto(), &wiretr(), &wirept(), &plot(), @pxmin=, @pxmax=, @pymin=,\n@pymax=, @pzmin=, @pzmax=, @rotate=45, @elevate=30, @hidden=0, @charsize=3,\n@aspratio=0.9, @append=0\n$0"
+    },
+    {
+      "name": "JOIN",
+      "category": "Процесс",
+      "description": "Переключает, сохраняются ли строки, используемые для объединения.",
+      "syntax": "!JOIN &in1(), &in2(), &out(), *key1 to 30(), @subsetr=0, @subsetf=0,\n@cartjoin=0, @keytol=0.00001, @print=0",
+      "insertText": "!JOIN &in1(), &in2(), &out(), *key1 to 30(), @subsetr=0, @subsetf=0,\n@cartjoin=0, @keytol=0.00001, @print=0\n$0"
+    },
+    {
+      "name": "KBOFF",
+      "category": "Макро-команда",
+      "description": "Возьмите запрашиваемую информацию из файла макроса или меню.",
+      "syntax": "",
+      "insertText": "!KBOFF ${1}"
+    },
+    {
+      "name": "KBON",
+      "category": "Макро-команда",
+      "description": "Возьмите запрашиваемую информацию с клавиатуры.",
+      "syntax": "",
+      "insertText": "!KBON ${1}"
+    },
+    {
+      "name": "KNA",
+      "category": "Процесс",
+      "description": "KNA (Анализ окрестности Кригинга) используется для оптимизации параметров оценки содержания. Обычно несколько оценок выполняются на небольшом",
+      "syntax": "!KNA &samples(), &testblks(), &epar(), &fields(), &vmodel(), &spar(), &out(),\n*xpt/ypt/zpt(XPT/YPT/ZPT), *key(), *blkgroup(), @vsetnum=1, @nokstats=0,\n@blkcov=0, @nblkcov=20, @prnt=0, @nthreads=-1",
+      "insertText": "!KNA &samples(), &testblks(), &epar(), &fields(), &vmodel(), &spar(), &out(),\n*xpt/ypt/zpt(XPT/YPT/ZPT), *key(), *blkgroup(), @vsetnum=1, @nokstats=0,\n@blkcov=0, @nblkcov=20, @prnt=0, @nthreads=-1\n$0"
+    },
+    {
+      "name": "LAYOUT",
+      "category": "Процесс",
+      "description": "Выберите взрыв из входного файла для работы над проектом взрыва; это определяет номера Bench и Blast, которые будут оставаться в силе до тех пор, пока не будет выбран новый взрыв.",
+      "syntax": "!LAYOUT &in(), &text(), &outlines(), &patterns(), &collars(), &holes(), &geol(),\n@coordmod=0, @coordtyp=0, @loyorig=, @loxorig=, @haxiscol=8, @vaxiscol=10,\n@charsize=3, @dimenu=0",
+      "insertText": "!LAYOUT &in(), &text(), &outlines(), &patterns(), &collars(), &holes(), &geol(),\n@coordmod=0, @coordtyp=0, @loyorig=, @loxorig=, @haxiscol=8, @vaxiscol=10,\n@charsize=3, @dimenu=0\n$0"
+    },
+    {
+      "name": "LET",
+      "category": "Макро-команда",
+      "description": "Устанавливает значения переменных подстановки. Предоставляются арифметика и функции.",
+      "syntax": "!let <var>=<var1> | !let <var>=<var2><op><var3> | !let <var>=<func1>(<var2>) | !let <var>=<func2>(<var2>,<var3>) | !let <var>=ENV(<str1>[,<var2>]) | !let <var>=EVAR(<str1>) | !let <var>=INDX(<str1>,<str2>) | !let <var>=LENG(<str1>) | !let <var>=LWC(<str1>) | !let <var>=SUBS(<str1>,<var1>,[<var2>]) | !let <var>=UPC(<str1>) | !let $3=3!let $1=$2 | !let $3='$2' | !let $3=$1/$2 | !let $5=sin(45) | !let $6=max($1,$3) | !let $d=env(directory) | !let $s=subs($dXXXXX,1,5) | !let $s=$sSUB.DAT",
+      "insertText": "!let ${1:var}=${2:var1}"
+    },
+    {
+      "name": "LINK",
+      "category": "Процесс",
+      "description": "Связывает двоичный файл Datamine вне папки проекта с файлом внутри папки проекта.",
+      "syntax": "!LINK &out()",
+      "insertText": "!LINK &out()\n$0"
+    },
+    {
+      "name": "LIST",
+      "category": "Процесс",
+      "description": "Отображает любой файл базы данных в стандартном формате.",
+      "syntax": "!LIST &in(), &fieldlst(), *f1(), *f2(), *f3(), *f4(), *f5(), *f6(), *f7(),\n*f8(), *f9(), *f10(), *fieldnam(), @prompt=20",
+      "insertText": "!LIST &in(), &fieldlst(), *f1(), *f2(), *f3(), *f4(), *f5(), *f6(), *f7(),\n*f8(), *f9(), *f10(), *fieldnam(), @prompt=20\n$0"
+    },
+    {
+      "name": "LISTC",
+      "category": "Процесс",
+      "description": "Отображает любой файл Datamine, содержащий только буквенно-цифровые поля.",
+      "syntax": "!LISTC &in(), @prompt=20",
+      "insertText": "!LISTC &in(), @prompt=20\n$0"
+    },
+    {
+      "name": "LISTDR",
+      "category": "Процесс",
+      "description": "Создает список всех файлов Datamine в папке проекта.",
+      "syntax": "!LISTDR &out(), *fieldnam()",
+      "insertText": "!LISTDR &out(), *fieldnam()\n$0"
+    },
+    {
+      "name": "LOADCF",
+      "category": "Процесс",
+      "description": "Преобразуйте файл макроса (*.mac) в стандартный файл меню (*.men) для более быстрого выполнения.",
+      "syntax": "!LOADCF @print=0, @level=0, @encrypt=0",
+      "insertText": "!LOADCF @print=0, @level=0, @encrypt=0\n$0"
+    },
+    {
+      "name": "LOCDBOFF",
+      "category": "Макро-команда",
+      "description": "Макрос-команда. Заставьте макрокоманды использовать только локальную папку проекта.",
+      "syntax": "",
+      "insertText": "!LOCDBOFF ${1}"
+    },
+    {
+      "name": "LOCDBON",
+      "category": "Макро-команда",
+      "description": "Макрос-команда. Заставьте макрокоманды искать файлы, добавленные в проект, которые могут находиться за пределами папки проекта.",
+      "syntax": "",
+      "insertText": "!LOCDBON ${1}"
+    },
+    {
+      "name": "LUNICOND",
+      "category": "Процесс",
+      "description": "Оценивает содержание локализованных блоков с помощью кривых содержания и тоннажа, полученных в результате процесса равномерного кондиционирования, и ранжирования содержаний SMU, полученных с помощью обычного кригинга.",
+      "syntax": "!LUNICOND &ucmodel(), &smumodel(), &outmodel(), *kriging(), *outfield(),\n@cutmin=0, @cutint=10, @cutnum=10",
+      "insertText": "!LUNICOND &ucmodel(), &smumodel(), &outmodel(), *kriging(), *outfield(),\n@cutmin=0, @cutint=10, @cutnum=10\n$0"
+    },
+    {
+      "name": "MACEND",
+      "category": "Макро-команда",
+      "description": "Завершает сохранение интерактивного ввода в файле макроса символьного формата (*.mac).",
+      "syntax": "",
+      "insertText": "!MACEND ${1}"
+    },
+    {
+      "name": "MACST",
+      "category": "Макро-команда",
+      "description": "Запустите сохранение всего последующего интерактивного ввода в файле системного макроса символьного формата.",
+      "syntax": "",
+      "insertText": "!MACST ${1}"
+    },
+    {
+      "name": "MAKEDTM",
+      "category": "Процесс",
+      "description": "MAKEDTM генерирует файл DTM на основе данных точек, которые при необходимости подразделяются или ограничиваются",
+      "syntax": "!MAKEDTM &perimin(), &stringin(), &pointsin(), &wiretr(), &wirept(), *xpt(),\n*ypt(), *zpt(), @boundary=0, @incperim=1, @tol=0.00001, @flattri=0, @trim=0,\n@trimang=0, @trimlen=0, @crest=0, @cresadj=0, @valley=0, @valleyadj=0, @key=0,\n@diagonal=0",
+      "insertText": "!MAKEDTM &perimin(), &stringin(), &pointsin(), &wiretr(), &wirept(), *xpt(),\n*ypt(), *zpt(), @boundary=0, @incperim=1, @tol=0.00001, @flattri=0, @trim=0,\n@trimang=0, @trimlen=0, @crest=0, @cresadj=0, @valley=0, @valleyadj=0, @key=0,\n@diagonal=0\n$0"
+    },
+    {
+      "name": "MANOVA",
+      "category": "Процесс",
+      "description": "Многомерный дисперсионный анализ для несбалансированного и сбалансированного плана.",
+      "syntax": "!MANOVA &in(), *value(), *key1(), *key2(), *key3(), *key4(), *key5(), *key6(),\n*key7(), *key8(), *key9(), *key10()",
+      "insertText": "!MANOVA &in(), *value(), *key1(), *key2(), *key3(), *key4(), *key5(), *key6(),\n*key7(), *key8(), *key9(), *key10()\n$0"
+    },
+    {
+      "name": "MDEBUG",
+      "category": "Макро-команда",
+      "description": "Предоставляет интерактивный отладчик исходного кода для разработки и тестирования макросов и меню.",
+      "syntax": "",
+      "insertText": "!MDEBUG ${1}"
+    },
+    {
+      "name": "MDTRAN",
+      "category": "Процесс",
+      "description": "MDTRAN создает новую блочную модель в прототипе и системе координат, отличной от существующей блочной модели.",
+      "syntax": "!MDTRAN &in(), &proto(), &protorot(), &out(), @angle1=0, @angle2=0, @angle3=0,\n@rotaxis1=3, @rotaxis2=1, @rotaxis3=3, @x0=0, @y0=0, @z0=0, @xr0=0, @yr0=0,\n@zr0=0, @xsubcell=1, @ysubcell=1, @zsubcell=1, @factor=1, @inverse=0, @print=0",
+      "insertText": "!MDTRAN &in(), &proto(), &protorot(), &out(), @angle1=0, @angle2=0, @angle3=0,\n@rotaxis1=3, @rotaxis2=1, @rotaxis3=3, @x0=0, @y0=0, @z0=0, @xr0=0, @yr0=0,\n@zr0=0, @xsubcell=1, @ysubcell=1, @zsubcell=1, @factor=1, @inverse=0, @print=0\n$0"
+    },
+    {
+      "name": "MENU",
+      "category": "Макро-команда",
+      "description": "Инициирует установленное в данный момент меню. Запрашивается название меню. Это должно быть имя двоичного файла меню произвольного доступа, созданного с использованием расширения ! Команда ЗАГРУЗИТЬ.",
+      "syntax": "",
+      "insertText": "!MENU ${1}"
+    },
+    {
+      "name": "MGSORT",
+      "category": "Процесс",
+      "description": "Сортирует любой файл по возрастанию (или, опционально, по убыванию) ключевых полей.",
+      "syntax": "!MGSORT &in(), &out(), *key1-10(), @order=1, @keysfrst=1, @roworder=1,\n@keytol=0.00001",
+      "insertText": "!MGSORT &in(), &out(), *key1-10(), @order=1, @keysfrst=1, @roworder=1,\n@keytol=0.00001\n$0"
+    },
+    {
+      "name": "MIKEST",
+      "category": "Процесс",
+      "description": "В процессе MIKEST используется метод индикаторной оценки (IE) для оценки содержаний в блочной модели.",
+      "syntax": "!MIKEST &proto(), &samples(), &spar(), &epar(), &fields(), &vmodel(),\n&outmodel(), &avgrades(), &indicate(), &sampout(), *xpt(), *ypt(), *zpt(),\n*zone1_f(), *zone2_f(), *key(), @order=3, @grmethod=3, @pgfields=0,\n@da_axis1/2/3=3-1-3",
+      "insertText": "!MIKEST &proto(), &samples(), &spar(), &epar(), &fields(), &vmodel(),\n&outmodel(), &avgrades(), &indicate(), &sampout(), *xpt(), *ypt(), *zpt(),\n*zone1_f(), *zone2_f(), *key(), @order=3, @grmethod=3, @pgfields=0,\n@da_axis1/2/3=3-1-3\n$0"
+    },
+    {
+      "name": "MIKSCELL",
+      "category": "Процесс",
+      "description": "Преобразуйте выходные данные множественного индикаторного кригинга (MIK), созданные ESTIMA или INDEST, в отдельные подячейки для каждого диапазона содержаний.",
+      "syntax": "!MIKSCELL &modelin(), &modelout(), *grade(), *f1 to f10(), @axis=3, @minvol=0,\n@tolernce=0.0001",
+      "insertText": "!MIKSCELL &modelin(), &modelout(), *grade(), *f1 to f10(), @axis=3, @minvol=0,\n@tolernce=0.0001\n$0"
+    },
+    {
+      "name": "MINEWD",
+      "category": "Процесс",
+      "description": "Создает LG «Дополнительные дуги» для ширины добычи.",
+      "syntax": "!MINEWD &in(), &out(), *oreval(), @minwid=, @widdir=North, @oremin=",
+      "insertText": "!MINEWD &in(), &out(), *oreval(), @minwid=, @widdir=North, @oremin=\n$0"
+    },
+    {
+      "name": "MINLAY",
+      "category": "Процесс",
+      "description": "Больше недоступно в продуктах Studio.",
+      "syntax": "",
+      "insertText": "!MINLAY ${1}"
+    },
+    {
+      "name": "MINPER",
+      "category": "Процесс",
+      "description": "Процесс MINPER используется для автоматического изменения набора проектных периметров горных работ в соответствии с данными планирования производства.",
+      "syntax": "!MINPER &perimin(), &shedres(), &stringin(), &perimout(), *perim(), @mine=1",
+      "insertText": "!MINPER &perimin(), &shedres(), &stringin(), &perimout(), *perim(), @mine=1\n$0"
+    },
+    {
+      "name": "MINWID",
+      "category": "Процесс",
+      "description": "Объединяет данные буровых скважин в интервалы руды и отходов, которые удовлетворяют заданным критериям ширины добычи.",
+      "syntax": "!MINWID &in(), &out(), &interval(), *value(), *density(), @cutoff=0, @minore=,\n@minwaste=0, @dilute=1, @narwast1=1, @narwast2=0, @dilp=0, @diln=0, @dilint=0",
+      "insertText": "!MINWID &in(), &out(), &interval(), *value(), *density(), @cutoff=0, @minore=,\n@minwaste=0, @dilute=1, @narwast1=1, @narwast2=0, @dilp=0, @diln=0, @dilint=0\n$0"
+    },
+    {
+      "name": "MINZON",
+      "category": "Процесс",
+      "description": "Этот процесс позволяет пользователю исследовать взаимосвязь между параметрами добычи (высота уступа, минимальное расстояние продвижения, минимальная ширина добычи) и составом каждого объема или зоны добычи.",
+      "syntax": "!MINZON &in(), &zonedef(), &rules(), &scratch(), &thresh(), &out(), &reserves(),\n*priorty1(), *priorty2(), *priorty3(), *priorty4(), *priorty5(), *print1(),\n*print2(), *print3(), *print4(), *print5(), *sliceno(SLICENO),\n*slicewid(SLICEWID), @minadv=, @zxorig=, @zyorig=, @zzorig=, @minwid=0,\n@maxwid=0, @minbht=, @directn=1, @incrment=1, @exzone=, @onlyrule=0, @truevol=0,\n@density=1, @slicefld=1, @print=0",
+      "insertText": "!MINZON &in(), &zonedef(), &rules(), &scratch(), &thresh(), &out(), &reserves(),\n*priorty1(), *priorty2(), *priorty3(), *priorty4(), *priorty5(), *print1(),\n*print2(), *print3(), *print4(), *print5(), *sliceno(SLICENO),\n*slicewid(SLICEWID), @minadv=, @zxorig=, @zyorig=, @zzorig=, @minwid=0,\n@maxwid=0, @minbht=, @directn=1, @incrment=1, @exzone=, @onlyrule=0, @truevol=0,\n@density=1, @slicefld=1, @print=0\n$0"
+    },
+    {
+      "name": "MOD2BLKS",
+      "category": "Процесс",
+      "description": "Создавайте блоки, резервы и зависимости для майнинга, которые будут использоваться для планирования непосредственно из блочной модели.",
+      "syntax": "!MOD2BLKS &model(), &blocks(), &results(), &depend(), &dependst(), &wiretr(),\n&wirept(), *density(), *phase(), @density=, @setabsnt=0,\n@q1nx/y/z=1 (X) 0 (Y) 1 (Z), @q1nx/y/z=1 (X) 0 (Y) 1 (Z),\n@q2nx/y/z=0 (X) -1 (Y) 1 (Z), @q3nx/y/z=-1 (X) 0 (Y) 1 (Z),\n@q4nx/y/z=0 (X) 1 (Y) 1 (Z)",
+      "insertText": "!MOD2BLKS &model(), &blocks(), &results(), &depend(), &dependst(), &wiretr(),\n&wirept(), *density(), *phase(), @density=, @setabsnt=0,\n@q1nx/y/z=1 (X) 0 (Y) 1 (Z), @q1nx/y/z=1 (X) 0 (Y) 1 (Z),\n@q2nx/y/z=0 (X) -1 (Y) 1 (Z), @q3nx/y/z=-1 (X) 0 (Y) 1 (Z),\n@q4nx/y/z=0 (X) 1 (Y) 1 (Z)\n$0"
+    },
+    {
+      "name": "MOD2XYZ",
+      "category": "Процесс",
+      "description": "MOD2XYZ назначит значения полей из блочной модели любому файлу, содержащему поля координат XYZ.",
+      "syntax": "!MOD2XYZ &in1(), &in2(), *x(), *y(), *z(), *f1(), *f2(), *f3(), *f4(), *f5(),\n*f6(), *f7(), *f8(), *f9(), *f10()",
+      "insertText": "!MOD2XYZ &in1(), &in2(), *x(), *y(), *z(), *f1(), *f2(), *f3(), *f4(), *f5(),\n*f6(), *f7(), *f8(), *f9(), *f10()\n$0"
+    },
+    {
+      "name": "MODCONF",
+      "category": "Процесс",
+      "description": "Процесс MODCONF является частью модуля условного моделирования и рассчитывает достоверность оценок тоннажа и содержания ресурсов блочной модели.",
+      "syntax": "!MODCONF &simmod(), &conf_tbl(), &conf_plt(), @cutint=1, @cutmax=10, @pcint=5,\n@density=1, @factor=1, @plot_tbl=0, @display=1",
+      "insertText": "!MODCONF &simmod(), &conf_tbl(), &conf_plt(), @cutint=1, @cutmax=10, @pcint=5,\n@density=1, @factor=1, @plot_tbl=0, @display=1\n$0"
+    },
+    {
+      "name": "MODENV",
+      "category": "Процесс",
+      "description": "Процесс MODENV анализирует блочную модель и помечает те блоки, которые, взятые по отдельности или вместе с соседними блоками, удовлетворяют критериям качества или экономической ценности в объеме, определяемом минимальными размерами горнодобывающей единицы (MMU).",
+      "syntax": "!MODENV &in(), &shape(), &exclude(), &out(), &envmodel(), &results(), *value(),\n*grade(), *shapzone(), *envbest(ENVBEST), *envelope(ENVELOPE), *envnum(ENVNUM),\n*hdgrade(), *mined(MINED), *density(DENSITY), @cutoff=0, @hdgrade=0,\n@defgrade=0, @defvalue=0, @density=1, @maxwaste=1, @maxore=0, @pdwvalue=0,\n@pdwgrade=0, @pdwaste=0, @optwaste=0, @optimise=2, @dilute=1, @envtype=1,\n@envnum=1, @inmodel=0, @shapemth=0, @pdwonly=0, @mmuincx=1, @mmuincy=1,\n@mmuincz=1, @mmusizex=0, @mmusizey=0, @mmusizez=0, @pdwsizex=0, @pdwsizey=0,\n@pdwsizez=0, @mmuslopn=0, @mmuslops=0, @mmuslope=0, @mmuslopw=0, @mmuslopi=0,\n@mmuminx=, @mmuminy=, @mmuminz=, @mmumaxx=, @mmumaxy=, @mmumaxz=, @mmumaxz=,\n@mmumaxz=, @mmumaxz=, @xsubcell=1, @ysubcell=1, @zsubcell=1, @envout=1,\n@xoverlap=2, @calcenv=1, @progress=5000, @info=2",
+      "insertText": "!MODENV &in(), &shape(), &exclude(), &out(), &envmodel(), &results(), *value(),\n*grade(), *shapzone(), *envbest(ENVBEST), *envelope(ENVELOPE), *envnum(ENVNUM),\n*hdgrade(), *mined(MINED), *density(DENSITY), @cutoff=0, @hdgrade=0,\n@defgrade=0, @defvalue=0, @density=1, @maxwaste=1, @maxore=0, @pdwvalue=0,\n@pdwgrade=0, @pdwaste=0, @optwaste=0, @optimise=2, @dilute=1, @envtype=1,\n@envnum=1, @inmodel=0, @shapemth=0, @pdwonly=0, @mmuincx=1, @mmuincy=1,\n@mmuincz=1, @mmusizex=0, @mmusizey=0, @mmusizez=0, @pdwsizex=0, @pdwsizey=0,\n@pdwsizez=0, @mmuslopn=0, @mmuslops=0, @mmuslope=0, @mmuslopw=0, @mmuslopi=0,\n@mmuminx=, @mmuminy=, @mmuminz=, @mmumaxx=, @mmumaxy=, @mmumaxz=, @mmumaxz=,\n@mmumaxz=, @mmumaxz=, @xsubcell=1, @ysubcell=1, @zsubcell=1, @envout=1,\n@xoverlap=2, @calcenv=1, @progress=5000, @info=2\n$0"
+    },
+    {
+      "name": "MODRES",
+      "category": "Процесс",
+      "description": "Оценивает модель рудного тела через один или несколько наборов периметров, определяющих открытый карьер, используя полную или частичную оценку блоков, и записывает выходной файл результатов.",
+      "syntax": "!MODRES &in(), &perimin(), &results(), &out(), @density=1, @zvalue=0, @pairs=0,\n@fullcell=0, @print=0",
+      "insertText": "!MODRES &in(), &perimin(), &results(), &out(), @density=1, @zvalue=0, @pairs=0,\n@fullcell=0, @print=0\n$0"
+    },
+    {
+      "name": "MODSPLIT",
+      "category": "Процесс",
+      "description": "Разбивает модель ячейки/подячейки Datamine с использованием входного каркаса для создания новой модели, ограниченной каркасом.",
+      "syntax": "!MODSPLIT &modelin(), &wiretr(), &wirept(), &modelout(), &fullmod(), *zone(),\n*mined(), *addf1 to addf9(), *avgf1 to avgf9(), *density(DENSITY), @modltype=1,\n@zone=0, @maxdip=0, @splits=3, @plane=XY, @xsubcell=1, @ysubcell=1, @zsubcell=1,\n@resol=0, @density=1, @defgrade=, @usezone=1, @tolernce=0.001",
+      "insertText": "!MODSPLIT &modelin(), &wiretr(), &wirept(), &modelout(), &fullmod(), *zone(),\n*mined(), *addf1 to addf9(), *avgf1 to avgf9(), *density(DENSITY), @modltype=1,\n@zone=0, @maxdip=0, @splits=3, @plane=XY, @xsubcell=1, @ysubcell=1, @zsubcell=1,\n@resol=0, @density=1, @defgrade=, @usezone=1, @tolernce=0.001\n$0"
+    },
+    {
+      "name": "MODTRA",
+      "category": "Процесс",
+      "description": "Этот процесс создает регулярную сетку линий трассировки модели.",
+      "syntax": "!MODTRA &model(), &grid(), &out(), *f1-f5(), *xg(XG), *yg(YG), *zg(ZG),\n@plane=1, @xorig=, @yorig=, @zorig=, @xspace=, @yspace=, @zspace=, @numx=,\n@numy=, @numz=, @miss=, @print=",
+      "insertText": "!MODTRA &model(), &grid(), &out(), *f1-f5(), *xg(XG), *yg(YG), *zg(ZG),\n@plane=1, @xorig=, @yorig=, @zorig=, @xspace=, @yspace=, @zspace=, @numx=,\n@numy=, @numz=, @miss=, @print=\n$0"
+    },
+    {
+      "name": "MODTRI",
+      "category": "Процесс",
+      "description": "Преобразуйте видимые грани модели блоков ячеек в каркасные поверхности.",
+      "syntax": "!MODTRI &in(), &wiretr(), &wirept(), @surface=1, @plane=0, @colour=1,\n@tolernce=0.001, @wtoutval=1.0",
+      "insertText": "!MODTRI &in(), &wiretr(), &wirept(), @surface=1, @plane=0, @colour=1,\n@tolernce=0.001, @wtoutval=1.0\n$0"
+    },
+    {
+      "name": "MONACO",
+      "category": "Процесс",
+      "description": "Создает случайные числа.",
+      "syntax": "!MONACO &out(), @nrecs=",
+      "insertText": "!MONACO &out(), @nrecs=\n$0"
+    },
+    {
+      "name": "MSO2NPV",
+      "category": "Процесс",
+      "description": "Обновите модель, содержащую категории руды и отходов, в модель, подходящую для стратегического планирования, используя выходные каркасы Mineable Shape Optimizer (MSO).",
+      "syntax": "!MSO2NPV &modelin(), &wiretr(), &wirept(), &modout1(), &modout2(), &compare(),\n*stopeid(), *volume(), *tonnes(), *f1 - f20(), *instope(), @splits=3,\n@xsubcell=1, @ysubcell=1, @resol=0",
+      "insertText": "!MSO2NPV &modelin(), &wiretr(), &wirept(), &modout1(), &modout2(), &compare(),\n*stopeid(), *volume(), *tonnes(), *f1 - f20(), *instope(), @splits=3,\n@xsubcell=1, @ysubcell=1, @resol=0\n$0"
+    },
+    {
+      "name": "NOHOLD",
+      "category": "Макро-команда",
+      "description": "Позволяет выйти из макроса или меню при возникновении фатальной ошибки или если ! вводится в командную строку.",
+      "syntax": "",
+      "insertText": "!NOHOLD ${1}"
+    },
+    {
+      "name": "NOMENU",
+      "category": "Макро-команда",
+      "description": "Проверяет синтаксис текущего установленного меню. !NOMENU работает так же, как ! MENU , за исключением того, что меню не выполняется.",
+      "syntax": "",
+      "insertText": "!NOMENU ${1}"
+    },
+    {
+      "name": "NOXRUN",
+      "category": "Макро-команда",
+      "description": "Проверьте макрос на синтаксис.",
+      "syntax": "",
+      "insertText": "!NOXRUN ${1}"
+    },
+    {
+      "name": "NSCORE",
+      "category": "Процесс",
+      "description": "Этот процесс преобразует набор данных к нормальному распределению.",
+      "syntax": "!NSCORE &in(), &refdist(), &out(), &trandist(), &stat_tbl(), *grade(), *dcwgt(),\n*refgrade(), *refwgt(), @mingrade=0, @maxgrade=",
+      "insertText": "!NSCORE &in(), &refdist(), &out(), &trandist(), &stat_tbl(), *grade(), *dcwgt(),\n*refgrade(), *refwgt(), @mingrade=0, @maxgrade=\n$0"
+    },
+    {
+      "name": "NSMODBAK",
+      "category": "Процесс",
+      "description": "Процесс обратно преобразует вариограммы, созданные на основе преобразованных образцов с нормальным показателем.",
+      "syntax": "!NSMODBAK &in(), &samples(), &out(), *x/y/zpt(), @vsetnum=1, @sillonly=1",
+      "insertText": "!NSMODBAK &in(), &samples(), &out(), *x/y/zpt(), @vsetnum=1, @sillonly=1\n$0"
+    },
+    {
+      "name": "NSTRANS",
+      "category": "Процесс",
+      "description": "Этот процесс преобразует набор данных к нормальному распределению.",
+      "syntax": "!NSTRANS &in(), &out(), *grade(), *dcwgt(), *nsgrade(), @mingrade=0, @maxgrade=",
+      "insertText": "!NSTRANS &in(), &out(), *grade(), *dcwgt(), *nsgrade(), @mingrade=0, @maxgrade=\n$0"
+    },
+    {
+      "name": "ONERR",
+      "category": "Макро-команда",
+      "description": "Передает управление указанной метке в меню или макросе в случае возникновения фатальной ошибки.",
+      "syntax": "",
+      "insertText": "!ONERR ${1}"
+    },
+    {
+      "name": "OPBLKSEQ",
+      "category": "Процесс",
+      "description": "Генерирует ссылки на уступы блоков карьера на основе входных строк контура блоков горных работ и точек активности, а также (необязательно) файла точек, определяющего расположение выходов на уступы.",
+      "syntax": "",
+      "insertText": "!OPBLKSEQ ${1}"
+    },
+    {
+      "name": "OPSYS",
+      "category": "Макро-команда",
+      "description": "Передача управления указанной метке в меню или макросу в случае возникновения фатальной ошибки (только для использования макроса/меню).",
+      "syntax": "",
+      "insertText": "!OPSYS ${1}"
+    },
+    {
+      "name": "ORIGIN",
+      "category": "Процесс",
+      "description": "Этот процесс вычисляет начало координат и размер повернутой модели. Можно создать дополнительный файл прототипа повернутой модели, а также сплошной каркас, описывающий пределы модели.",
+      "syntax": "!ORIGIN &in(), &out(), &wiretr(), &wirept(), *x(XP), *y(YP), *z(ZP), @angle1=0,\n@angle2=0, @angle3=0, @rotaxis1=3, @rotaxis2=1, @rotaxis3=3, @margin=10,\n@xinc=10, @yinc=10, @zinc=10, @print=0",
+      "insertText": "!ORIGIN &in(), &out(), &wiretr(), &wirept(), *x(XP), *y(YP), *z(ZP), @angle1=0,\n@angle2=0, @angle3=0, @rotaxis1=3, @rotaxis2=1, @rotaxis3=3, @margin=10,\n@xinc=10, @yinc=10, @zinc=10, @print=0\n$0"
+    },
+    {
+      "name": "OUTPUT",
+      "category": "Процесс",
+      "description": "Выводит файл базы данных в файл формата системных символов.",
+      "syntax": "!OUTPUT &in(), &fieldlst(), *f1(), *f2-25(), *fieldnam(), @csv=0, @nodd=0,\n@dplace=-1, @implicit=0",
+      "insertText": "!OUTPUT &in(), &fieldlst(), *f1(), *f2-25(), *fieldnam(), @csv=0, @nodd=0,\n@dplace=-1, @implicit=0\n$0"
+    },
+    {
+      "name": "PANELEST",
+      "category": "Процесс",
+      "description": "Оцените качество и дисперсию 2D- или 3D-панелей.",
+      "syntax": "!PANELEST &in(), &vmodparm(), &perim(), &disptin(), &out(), &sampout(), *x(X),\n*y(Y), *z(Z), *value(), *panel(PVALUE), *xpt(), *ypt(), *zpt(), @minnum=1,\n@maxnum=100, @inside=1, @xdspace=0, @ydspace=0, @zdspace=0, @mindisc=50,\n@dplus=0, @dminus=0, @imethod=3, @vmodnum=1, @log=0, @power=2, @total=0,\n@vgonly=, @option=, @0=, @1=0, @anangle1=0, @anaxis1=3, @anangle2=0, @anaxis2=1,\n@anangle3=0, @anaxis3=3, @andist1=1, @andist2=1, @andist3=1, @print=, @option=,\n@0=, @1=, @2=1",
+      "insertText": "!PANELEST &in(), &vmodparm(), &perim(), &disptin(), &out(), &sampout(), *x(X),\n*y(Y), *z(Z), *value(), *panel(PVALUE), *xpt(), *ypt(), *zpt(), @minnum=1,\n@maxnum=100, @inside=1, @xdspace=0, @ydspace=0, @zdspace=0, @mindisc=50,\n@dplus=0, @dminus=0, @imethod=3, @vmodnum=1, @log=0, @power=2, @total=0,\n@vgonly=, @option=, @0=, @1=0, @anangle1=0, @anaxis1=3, @anangle2=0, @anaxis2=1,\n@anangle3=0, @anaxis3=3, @andist1=1, @andist2=1, @andist3=1, @print=, @option=,\n@0=, @1=, @2=1\n$0"
+    },
+    {
+      "name": "PANELK",
+      "category": "Процесс",
+      "description": "Этот процесс оценивает среднее значение и дисперсию оценок двумерных панелей неправильной формы с использованием кригинга.",
+      "syntax": "!PANELK &in1(), &in2(), &out(), *x(X), *y(Y), *value(), *panel(PVALUE),\n@nugget=0, @var1=1, @range1=1, @range2=1, @vgangle1=0, @search=9999, @nmax=50,\n@nsim=20, @minsim=400, @vmethod=, @option=, @1=, @2=1, @vgram=, @option=, @1=,\n@2=, @3=, @4=, @5=, @6=, @7=, @8=, @9=, @10=1, @print=, @option=, @0=, @1=, @2=,\n@3=1",
+      "insertText": "!PANELK &in1(), &in2(), &out(), *x(X), *y(Y), *value(), *panel(PVALUE),\n@nugget=0, @var1=1, @range1=1, @range2=1, @vgangle1=0, @search=9999, @nmax=50,\n@nsim=20, @minsim=400, @vmethod=, @option=, @1=, @2=1, @vgram=, @option=, @1=,\n@2=, @3=, @4=, @5=, @6=, @7=, @8=, @9=, @10=1, @print=, @option=, @0=, @1=, @2=,\n@3=1\n$0"
+    },
+    {
+      "name": "PAUSE",
+      "category": "Макро-команда",
+      "description": "Пауза на время, пропорциональное параметру @DELAY.",
+      "syntax": "",
+      "insertText": "!PAUSE ${1}"
+    },
+    {
+      "name": "PCA",
+      "category": "Процесс",
+      "description": "Анализ главных компонентов группирует поля в компоненты на основе матрицы корреляции (R) или дисперсии/ковариации (C).",
+      "syntax": "!PCA &in(), &scores(), *sampid(), *f1(), *f2(), *f3(), *f4(), *f5(), *f6(),\n*f7(), *f8(), *f9(), *f10(), @matxtype=, @option=, @(0)=0, @eigenmin=, @option=,\n@(1)=1, @numeigen=, @option=, @(0)=0, @maxvarpc=95, @scnorm=, @option=, @(0)=,\n@1=0, @loadeign=, @option=, @(0)=, @1=0, @print=0",
+      "insertText": "!PCA &in(), &scores(), *sampid(), *f1(), *f2(), *f3(), *f4(), *f5(), *f6(),\n*f7(), *f8(), *f9(), *f10(), @matxtype=, @option=, @(0)=0, @eigenmin=, @option=,\n@(1)=1, @numeigen=, @option=, @(0)=0, @maxvarpc=95, @scnorm=, @option=, @(0)=,\n@1=0, @loadeign=, @option=, @(0)=, @1=0, @print=0\n$0"
+    },
+    {
+      "name": "PDRIVE",
+      "category": "Процесс",
+      "description": "Отправляет файл печати на плоттер.",
+      "syntax": "!PDRIVE &in(), &penfile(), &filter(), @plottype=, @option=, @1.=,\n@10. hp centre origin=, @15. hp corner origin=, @16.=, @20.=, @31.=,\n@60. oce,schlumberger,benson=, @spool=, @option=, @0=, @1=, @2=1, @dfltfile=,\n@option=, @0=, @1=, @2=2, @num.pens=64, @hatchwid=, @squeeze=, @angle=0,\n@scale=, @factor=1, @xoffset=0, @yoffset=0, @pxend=0, @pyend=0, @pendmode=,\n@option=, @0=, @1=, @2=, @3=0, @raster=, @option=, @0=, @1=0, @fillopt=,\n@option=, @1=, @2=, @3=1, @trmode=, @option=, @1=, @0=1, @emptycol=, @option=,\n@0=, @>0=0, @edgeopt=, @option=, @0=, @1=, @2=, @3=, @4=1, @edgecol=0,\n@charbgr=, @option=, @0=, @>0=, @undefined=, @symbgr=, @option=, @0=, @>0=,\n@undefined=, @fitpaper=, @option=, @0=, @1=, @2=0, @shadepct=100.0",
+      "insertText": "!PDRIVE &in(), &penfile(), &filter(), @plottype=, @option=, @1.=,\n@10. hp centre origin=, @15. hp corner origin=, @16.=, @20.=, @31.=,\n@60. oce,schlumberger,benson=, @spool=, @option=, @0=, @1=, @2=1, @dfltfile=,\n@option=, @0=, @1=, @2=2, @num.pens=64, @hatchwid=, @squeeze=, @angle=0,\n@scale=, @factor=1, @xoffset=0, @yoffset=0, @pxend=0, @pyend=0, @pendmode=,\n@option=, @0=, @1=, @2=, @3=0, @raster=, @option=, @0=, @1=0, @fillopt=,\n@option=, @1=, @2=, @3=1, @trmode=, @option=, @1=, @0=1, @emptycol=, @option=,\n@0=, @>0=0, @edgeopt=, @option=, @0=, @1=, @2=, @3=, @4=1, @edgecol=0,\n@charbgr=, @option=, @0=, @>0=, @undefined=, @symbgr=, @option=, @0=, @>0=,\n@undefined=, @fitpaper=, @option=, @0=, @1=, @2=0, @shadepct=100.0\n$0"
+    },
+    {
+      "name": "PERDTM",
+      "category": "Процесс",
+      "description": "Преобразует двумерные периметры в трехмерные путем вертикальной проекции на поверхность ЦММ.",
+      "syntax": "!PERDTM &perimin(), &wiretr(), &wirept(), &perimout()",
+      "insertText": "!PERDTM &perimin(), &wiretr(), &wirept(), &perimout()\n$0"
+    },
+    {
+      "name": "PERFIL",
+      "category": "Процесс",
+      "description": "Этот процесс создает набор ячеек и подъячеек блочной модели, которые ограничены в двух измерениях периметром, а в третьем измерении - перпендикулярными расстояниями проекции DPLUS и DMINUS.",
+      "syntax": "!PERFIL &proto(), &perimin(), &model(), *dplus(), *dminus(), *attrib1(),\n*attrib2(), *attrib3(), *attrib4(), *attrib5(), @mode=0, @dplus=, @dminus=,\n@plane='XY', @zone=0, @optimise=2, @fullcell=0, @xsubcell=1, @ysubcell=1,\n@zsubcell=1, @pvalue=, @resol=0, @ovcheck=1",
+      "insertText": "!PERFIL &proto(), &perimin(), &model(), *dplus(), *dminus(), *attrib1(),\n*attrib2(), *attrib3(), *attrib4(), *attrib5(), @mode=0, @dplus=, @dminus=,\n@plane='XY', @zone=0, @optimise=2, @fullcell=0, @xsubcell=1, @ysubcell=1,\n@zsubcell=1, @pvalue=, @resol=0, @ovcheck=1\n$0"
+    },
+    {
+      "name": "PEROPN",
+      "category": "Процесс",
+      "description": "Этот процесс откроет или закроет все периметры во входном файле.",
+      "syntax": "!PEROPN &perimin(), &perimout(), @close=, @option=, @(0)=0",
+      "insertText": "!PEROPN &perimin(), &perimout(), @close=, @option=, @(0)=0\n$0"
+    },
+    {
+      "name": "PERTAG",
+      "category": "Процесс",
+      "description": "Обновляет теги в периметре и файле тегов.",
+      "syntax": "!PERTAG &perimin(), &tagfile(), &perimout(), *tagfield(), @maxsep=",
+      "insertText": "!PERTAG &perimin(), &tagfile(), &perimout(), *tagfield(), @maxsep=\n$0"
+    },
+    {
+      "name": "PERTRA",
+      "category": "Процесс",
+      "description": "Создает периметры в плоскостях, пересекающих другие периметры.",
+      "syntax": "!PERTRA &perimin(), &intersec(), &perimout(), *plane(), *pvalue(), *ptn(), *x(),\n*y(), *z(), *tag(), @direct=1, @startpos=, @stize=, @numplane=, @maxdist=",
+      "insertText": "!PERTRA &perimin(), &intersec(), &perimout(), *plane(), *pvalue(), *ptn(), *x(),\n*y(), *z(), *tag(), @direct=1, @startpos=, @stize=, @numplane=, @maxdist=\n$0"
+    },
+    {
+      "name": "PICDIR",
+      "category": "Процесс",
+      "description": "Записывает имена файлов в выходной файл (файл каталога), если имя файла или имена полей в файле соответствуют заданным выражениям шаблона.",
+      "syntax": "!PICDIR &out(), *file(FILENAM), @append=0, @print=0, @sort=0, @longname=0",
+      "insertText": "!PICDIR &out(), *file(FILENAM), @append=0, @print=0, @sort=0, @longname=0\n$0"
+    },
+    {
+      "name": "PICFLD",
+      "category": "Процесс",
+      "description": "Записывает имена полей в выходной файл, если имена полей во входном файле соответствуют заданным выражениям шаблона.",
+      "syntax": "!PICFLD &in(), &out(), *fieldnam(FIELDNAM), @print=0, @append=0, @sort=0",
+      "insertText": "!PICFLD &in(), &out(), *fieldnam(FIELDNAM), @print=0, @append=0, @sort=0\n$0"
+    },
+    {
+      "name": "PICREC",
+      "category": "Процесс",
+      "description": "Записывает записи в выходной файл, если записи во входном файле соответствуют заданным входным выражениям.",
+      "syntax": "!PICREC &in(), &fieldlst(), &out(), *f1(), *f2(), *f3(), *f4(), *f5(),\n*fieldnam(), @append=0",
+      "insertText": "!PICREC &in(), &fieldlst(), &out(), *f1(), *f2(), *f3(), *f4(), *f5(),\n*fieldnam(), @append=0\n$0"
+    },
+    {
+      "name": "PICTED",
+      "category": "Процесс",
+      "description": "Интерактивное отображение и манипулирование файлами графиков Datamine для создания составных графиков.",
+      "syntax": "",
+      "insertText": "!PICTED ${1}"
+    },
+    {
+      "name": "PITMOD",
+      "category": "Процесс",
+      "description": "Создает модель карьера и позволяет быстро оценить общий дизайн карьера.",
+      "syntax": "!PITMOD &wiretr(), &wirept(), &modelin(), &modelou(), &results(), *f1(), *f2(),\n*f3(), *f4(), *f5(), *key(), *density(DENSITY), @density=1, @xsubcell=1,\n@ysubcell=1, @resol=0, @zorig=0, @bheight=0, @checkrot=0",
+      "insertText": "!PITMOD &wiretr(), &wirept(), &modelin(), &modelou(), &results(), *f1(), *f2(),\n*f3(), *f4(), *f5(), *key(), *density(DENSITY), @density=1, @xsubcell=1,\n@ysubcell=1, @resol=0, @zorig=0, @bheight=0, @checkrot=0\n$0"
+    },
+    {
+      "name": "PITRES",
+      "category": "Процесс",
+      "description": "Улучшенная таблица резервов файла RESULTS.",
+      "syntax": "!PITRES &results(), &model(), *aux(), *aaux(), *baux(), *grade(), *row(),\n@position=0, @tsquash=0, @gsquash=0, @squash=, @gunit=, @munit=, @elemnt=,\n@tround=0, @gdec=2, @mround=0, @sdec=0, @lines=50, @width=, @numtab=, @volume=0,\n@tonnesa=0",
+      "insertText": "!PITRES &results(), &model(), *aux(), *aaux(), *baux(), *grade(), *row(),\n@position=0, @tsquash=0, @gsquash=0, @squash=, @gunit=, @munit=, @elemnt=,\n@tround=0, @gdec=2, @mround=0, @sdec=0, @lines=50, @width=, @numtab=, @volume=0,\n@tonnesa=0\n$0"
+    },
+    {
+      "name": "PLOTAN",
+      "category": "Процесс",
+      "description": "Создает файл точечной диаграммы, в котором каждая точка данных помечается значением заданного поля.",
+      "syntax": "!PLOTAN &in(), &proto(), &plot(), *x(X), *y(Y), *value(), *charsz(), @ndec=,\n@xoffset=, @yoffset=, @angle=0, @symbol=92, @symsize=5, @charsize=3,\n@aspratio=0.9, @append=0, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=",
+      "insertText": "!PLOTAN &in(), &proto(), &plot(), *x(X), *y(Y), *value(), *charsz(), @ndec=,\n@xoffset=, @yoffset=, @angle=0, @symbol=92, @symsize=5, @charsize=3,\n@aspratio=0.9, @append=0, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTAR",
+      "category": "Процесс",
+      "description": "Создает файл точечной диаграммы, в котором каждая точка данных помечается символом стрелки, нанесенным относительно точки данных X,Y.",
+      "syntax": "!PLOTAR &in(), &proto(), &plot(), *xfld(), *yfld(), *lenfld(), *azifld(),\n@ascale=, @drawhead=0, @position=, @option=, @1=, @2=,\n@3 - centre arrow at position [x,y]. default=3, @headsize=3.0, @headangl=90,\n@charsize=4, @aspratio=0.9, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=",
+      "insertText": "!PLOTAR &in(), &proto(), &plot(), *xfld(), *yfld(), *lenfld(), *azifld(),\n@ascale=, @drawhead=0, @position=, @option=, @1=, @2=,\n@3 - centre arrow at position [x,y]. default=3, @headsize=3.0, @headangl=90,\n@charsize=4, @aspratio=0.9, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTCN",
+      "category": "Процесс",
+      "description": "Сплайновое контурирование в плане или ортогональных сечениях для данных точечной, каркасной или блочной модели.",
+      "syntax": "!PLOTCN &proto(), &point(), &wiretr(), &wirept(), &model(), &plot(), &string(),\n*x(), *y(), *z(), *field(), *seam(), @plane='XY', @position=, @top=, @bottom=,\n@system=2, @gridinc=, @cmin=, @cmax=, @cint=, @hilight=, @hi=, @charsz=3.5,\n@ndp=, @annotate=100, @density=0, @maxlink=+, @extrap=0, @gsmooth=0, @power=2,\n@radius=+, @pvalst=1.0, @pvalinc=1.0, @xscale=, @yscale=, @append=0, @print=0",
+      "insertText": "!PLOTCN &proto(), &point(), &wiretr(), &wirept(), &model(), &plot(), &string(),\n*x(), *y(), *z(), *field(), *seam(), @plane='XY', @position=, @top=, @bottom=,\n@system=2, @gridinc=, @cmin=, @cmax=, @cint=, @hilight=, @hi=, @charsz=3.5,\n@ndp=, @annotate=100, @density=0, @maxlink=+, @extrap=0, @gsmooth=0, @power=2,\n@radius=+, @pvalst=1.0, @pvalinc=1.0, @xscale=, @yscale=, @append=0, @print=0\n$0"
+    },
+    {
+      "name": "PLOTCX",
+      "category": "Процесс",
+      "description": "Сплайновое контурирование в плане, ортогональных сечениях или повернутой плоскости сечения с использованием данных точечной, каркасной или блочной модели.",
+      "syntax": "!PLOTCX &proto(), &section(), &bound(), &point(), &wiretr(), &wirept(),\n&model(), &contour(), &plot(), &string(), *x(), *y(), *z(), *field(), *seam(),\n@plane='XY', @position=, @top=, @bottom=, @type=, @option=, @0=, @1=, @2=, @3=0,\n@log=0, @freq=0, @system=2, @section=0, @dplus=, @dminus=, @xgorig=, @ygorig=,\n@zgorig=, @gridhinc=, @gridvinc=, @gridinc=, @nox=, @noy=, @cmin=, @cmax=,\n@cint=, @hilight=, @hi=, @charsz=3.5, @ndp=, @annotate=100, @density=0,\n@csmooth=0.1, @maxlink=+, @cellsamp=1, @extrap=0, @gsmooth=0, @power=2,\n@radius=+, @b=, @bcode=1001, @pvalst=1.0, @pvalinc=1.0, @grcolr=, @xgridint=0,\n@ygridint=0, @zgridint=0, @xgridndp=0, @ygridndp=0, @zgridndp=0, @xscale=,\n@yscale=, @vertexag=1, @append=0, @print=",
+      "insertText": "!PLOTCX &proto(), &section(), &bound(), &point(), &wiretr(), &wirept(),\n&model(), &contour(), &plot(), &string(), *x(), *y(), *z(), *field(), *seam(),\n@plane='XY', @position=, @top=, @bottom=, @type=, @option=, @0=, @1=, @2=, @3=0,\n@log=0, @freq=0, @system=2, @section=0, @dplus=, @dminus=, @xgorig=, @ygorig=,\n@zgorig=, @gridhinc=, @gridvinc=, @gridinc=, @nox=, @noy=, @cmin=, @cmax=,\n@cint=, @hilight=, @hi=, @charsz=3.5, @ndp=, @annotate=100, @density=0,\n@csmooth=0.1, @maxlink=+, @cellsamp=1, @extrap=0, @gsmooth=0, @power=2,\n@radius=+, @b=, @bcode=1001, @pvalst=1.0, @pvalinc=1.0, @grcolr=, @xgridint=0,\n@ygridint=0, @zgridint=0, @xgridndp=0, @ygridndp=0, @zgridndp=0, @xscale=,\n@yscale=, @vertexag=1, @append=0, @print=\n$0"
+    },
+    {
+      "name": "PLOTDA",
+      "category": "Процесс",
+      "description": "Создает файл точечной диаграммы, в котором каждая точка данных помечается символом, центрированным на точке.",
+      "syntax": "!PLOTDA &in(), &proto(), &plot(), *x(), *y(), *value(), @vmax=2.5, @symbol=91,\n@append=0, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=",
+      "insertText": "!PLOTDA &in(), &proto(), &plot(), *x(), *y(), *value(), @vmax=2.5, @symbol=91,\n@append=0, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTFR",
+      "category": "Процесс",
+      "description": "Создает рамочный график, состоящий из рамки, сетки или делений, с аннотациями на каждой оси и определяемыми пользователем заголовками на каждой оси.",
+      "syntax": "!PLOTFR &proto(), &plot(), @xinc=, @yinc=, @ndx=, @ndy=, @igrid=, @option=, @0=,\n@1=, @2=, @3=, @4=, @5-9=, @10=, @11-2=0, @noxaxis=, @noyaxis=, @xgstart=,\n@ygstart=, @charsize=3, @aspratio=0.9, @append=0, @xmin=, @xmax=, @ymin=,\n@ymax=, @xscale=, @yscale=",
+      "insertText": "!PLOTFR &proto(), &plot(), @xinc=, @yinc=, @ndx=, @ndy=, @igrid=, @option=, @0=,\n@1=, @2=, @3=, @4=, @5-9=, @10=, @11-2=0, @noxaxis=, @noyaxis=, @xgstart=,\n@ygstart=, @charsize=3, @aspratio=0.9, @append=0, @xmin=, @xmax=, @ymin=,\n@ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTFT",
+      "category": "Процесс",
+      "description": "Создает рамочный график с линейными, логарифмическими и вероятностными параметрами для каждой оси.",
+      "syntax": "!PLOTFT &proto(), &plot(), @xtype=, @option=, @1=, @2=, @3=, @4=1, @ytype=,\n@option=, @1=, @2=, @3=, @4=1, @ndx=, @ndy=, @igridx=, @option=, @0=, @1=, @2=,\n@3=, @4=, @5-9=0, @igridy=, @option=, @0=, @1=, @2=, @3=, @4=, @noxaxis=0,\n@noyaxis=0, @charsize=3, @aspratio=0.9, @append=0, @xmin=, @xmax=, @ymin=,\n@ymax=, @xscale=, @yscale=",
+      "insertText": "!PLOTFT &proto(), &plot(), @xtype=, @option=, @1=, @2=, @3=, @4=1, @ytype=,\n@option=, @1=, @2=, @3=, @4=1, @ndx=, @ndy=, @igridx=, @option=, @0=, @1=, @2=,\n@3=, @4=, @5-9=0, @igridy=, @option=, @0=, @1=, @2=, @3=, @4=, @noxaxis=0,\n@noyaxis=0, @charsize=3, @aspratio=0.9, @append=0, @xmin=, @xmax=, @ymin=,\n@ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTFX",
+      "category": "Процесс",
+      "description": "Создает рамочный график, состоящий из рамки, аннотированной сетки, основной надписи и блока легенды.",
+      "syntax": "!PLOTFX &proto(), &plot(), @xinc=, @yinc=, @ibase=, @option=, @1=, @2=, @3=,\n@4=, @5=, @6=, @7=, @8=, @9=, @10=, @11=1, @ndx=0, @ndy=0, @ticklx=0, @tickly=0,\n@xgstart=, @ygstart=, @tblock=, @option=, @0=, @1=, @2=, @3=0, @emptytb=,\n@option=, @0=, @1=0, @tunits=1, @tscale=, @lblock=, @option=, @0=, @1=, @2=0,\n@tpos=, @option=, @1=, @2=, @3=, @4=1, @lpos=, @option=, @1=, @2=, @3=, @4=,\n@5=, @6=1, @xgid=, @ygid=, @drawnum=, @logo=, @option=, @0=, @1=0, @splan=,\n@option=, @0=, @1=0, @pldist=, @prdist=, @dminus=, @dplus=, @plx1=, @plx2=,\n@ply1=, @ply2=, @charsize=2.5, @aspratio=1.1, @append=0, @xmin=, @xmax=, @ymin=,\n@ymax=, @xscale=, @yscale=",
+      "insertText": "!PLOTFX &proto(), &plot(), @xinc=, @yinc=, @ibase=, @option=, @1=, @2=, @3=,\n@4=, @5=, @6=, @7=, @8=, @9=, @10=, @11=1, @ndx=0, @ndy=0, @ticklx=0, @tickly=0,\n@xgstart=, @ygstart=, @tblock=, @option=, @0=, @1=, @2=, @3=0, @emptytb=,\n@option=, @0=, @1=0, @tunits=1, @tscale=, @lblock=, @option=, @0=, @1=, @2=0,\n@tpos=, @option=, @1=, @2=, @3=, @4=1, @lpos=, @option=, @1=, @2=, @3=, @4=,\n@5=, @6=1, @xgid=, @ygid=, @drawnum=, @logo=, @option=, @0=, @1=0, @splan=,\n@option=, @0=, @1=0, @pldist=, @prdist=, @dminus=, @dplus=, @plx1=, @plx2=,\n@ply1=, @ply2=, @charsize=2.5, @aspratio=1.1, @append=0, @xmin=, @xmax=, @ymin=,\n@ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTGR",
+      "category": "Процесс",
+      "description": "Создает построенную сетку или набор линий под любым заданным пользователем углом к ​​осям X и Y графика.",
+      "syntax": "!PLOTGR &proto(), &plot(), @angle=, @x0=, @y0=, @xr0=, @yr0=, @xstart=, @xinc=,\n@xend=, @ystart=, @yinc=, @yend=, @ndec=, @factor=1, @noannot=, @option=, @1=0,\n@xoffset=, @yoffset=, @charsize=3, @aspratio=0.9, @append=0, @xmin=, @xmax=,\n@ymin=, @ymax=, @xscale=, @yscale=",
+      "insertText": "!PLOTGR &proto(), &plot(), @angle=, @x0=, @y0=, @xr0=, @yr0=, @xstart=, @xinc=,\n@xend=, @ystart=, @yinc=, @yend=, @ndec=, @factor=1, @noannot=, @option=, @1=0,\n@xoffset=, @yoffset=, @charsize=3, @aspratio=0.9, @append=0, @xmin=, @xmax=,\n@ymin=, @ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTHI",
+      "category": "Процесс",
+      "description": "Создает файл гистограммы или гистограммы.",
+      "syntax": "!PLOTHI &in(), &proto(), &plot(), *x1(), *x2(), *y(), @append=0, @xmin=, @xmax=,\n@ymin=, @ymax=, @xscale=, @yscale=",
+      "insertText": "!PLOTHI &in(), &proto(), &plot(), *x1(), *x2(), *y(), @append=0, @xmin=, @xmax=,\n@ymin=, @ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTLI",
+      "category": "Процесс",
+      "description": "Создает файл линейного графика.",
+      "syntax": "!PLOTLI &in(), &proto(), &plot(), *x(), *y(), @linecode=, @option=, @1=, @2=,\n@3=, @4=, @5=1, @close=, @option=, @1=0, @symbol=92, @symsize=3, @append=0,\n@xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=",
+      "insertText": "!PLOTLI &in(), &proto(), &plot(), *x(), *y(), @linecode=, @option=, @1=, @2=,\n@3=, @4=, @5=1, @close=, @option=, @1=0, @symbol=92, @symsize=3, @append=0,\n@xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTLN",
+      "category": "Процесс",
+      "description": "Создает файл линейного графика из сегментов линий.",
+      "syntax": "!PLOTLN &in(), &proto(), &plot(), *x1(), *y1(), *x2(), *y2(), @linecode=,\n@option=, @1=, @2=, @3=, @4=, @5=1, @symbol=92, @symsize=3, @append=0, @xmin=,\n@xmax=, @ymin=, @ymax=, @xscale=, @yscale=",
+      "insertText": "!PLOTLN &in(), &proto(), &plot(), *x1(), *y1(), *x2(), *y2(), @linecode=,\n@option=, @1=, @2=, @3=, @4=, @5=1, @symbol=92, @symsize=3, @append=0, @xmin=,\n@xmax=, @ymin=, @ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTMX",
+      "category": "Процесс",
+      "description": "Показывает пересечение блочной модели с любой плоскостью.",
+      "syntax": "!PLOTMX &in(), &proto(), &section(), &annfile(), &legend(), &plot(), *modcol(),\n@charsize=2, @charsmin=1.3, @aspratio=1.0, @frame=1, @shrink=0.5, @annotate=0,\n@anncol=, @annpos=1, @box=1, @boxcol=, @shade=0, @symbol=92, @symsize=0,\n@grcolr=, @xgridint=0, @ygridint=0, @zgridint=0, @xgridndp=0, @ygridndp=0,\n@zgridndp=0, @iconsize=25, @iconcol1=, @iconcol2=, @title=, @option=, @0=, @1=,\n@2=, @3=1, @titcol=, @titchs=2, @legend=1, @legcol=, @legchs=, @append=0,\n@xscale=, @yscale=, @vertexag=1",
+      "insertText": "!PLOTMX &in(), &proto(), &section(), &annfile(), &legend(), &plot(), *modcol(),\n@charsize=2, @charsmin=1.3, @aspratio=1.0, @frame=1, @shrink=0.5, @annotate=0,\n@anncol=, @annpos=1, @box=1, @boxcol=, @shade=0, @symbol=92, @symsize=0,\n@grcolr=, @xgridint=0, @ygridint=0, @zgridint=0, @xgridndp=0, @ygridndp=0,\n@zgridndp=0, @iconsize=25, @iconcol1=, @iconcol2=, @title=, @option=, @0=, @1=,\n@2=, @3=1, @titcol=, @titchs=2, @legend=1, @legcol=, @legchs=, @append=0,\n@xscale=, @yscale=, @vertexag=1\n$0"
+    },
+    {
+      "name": "PLOTPA",
+      "category": "Процесс",
+      "description": "Постройте все периметры в стандартном файле периметров.",
+      "syntax": "!PLOTPA &in(), &proto(), &desc(), &plot(), *x(), *y(), *apvalue(), *aptn(),\n*pcode(), *f1(), *f2(), *f3(), *f4(), *f5(), @linecode=, @option=, @1=, @2=1,\n@noclose=, @option=, @0=0, @symbol=92, @symsize=0, @annotate=, @option=, @0=,\n@1=, @2=, @3=0, @ndp=0, @ndp1=, @ndp2=, @ndp3=, @ndp4=, @ndp5=, @ptnannot=,\n@option=, @0=0, @extdis=4, @ptnsize=2.5, @charsize=4, @aspratio=0.9, @xmin=,\n@xmax=, @ymin=, @ymax=, @xscale=, @yscale=",
+      "insertText": "!PLOTPA &in(), &proto(), &desc(), &plot(), *x(), *y(), *apvalue(), *aptn(),\n*pcode(), *f1(), *f2(), *f3(), *f4(), *f5(), @linecode=, @option=, @1=, @2=1,\n@noclose=, @option=, @0=0, @symbol=92, @symsize=0, @annotate=, @option=, @0=,\n@1=, @2=, @3=0, @ndp=0, @ndp1=, @ndp2=, @ndp3=, @ndp4=, @ndp5=, @ptnannot=,\n@option=, @0=0, @extdis=4, @ptnsize=2.5, @charsize=4, @aspratio=0.9, @xmin=,\n@xmax=, @ymin=, @ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTPE",
+      "category": "Процесс",
+      "description": "Создает файл графика периметров.",
+      "syntax": "!PLOTPE &in(), &proto(), &plot(), *afield(), *sfield(), *xp(), *yp(), *pcode(),\n*symcode(), *pfill(), @linecode=, @option=, @1=, @2=, @3=, @4=, @5=, @6=, @7=,\n@8=1, @noclose=, @option=, @0=0, @symbol=92, @symsize=0, @annotate=, @option=,\n@0=, @1=, @2=0, @axoffset=0, @ayoffset=0, @angle=0, @ndp=, @sylvalue=,\n@sylscale=3, @charsize=3, @aspratio=0.9, @append=0, @xmin=, @xmax=, @ymin=,\n@ymax=, @xscale=, @yscale=, @fillcode=, @option=, @1 - 64=, @401 - 414=,\n@3001 - 3030=",
+      "insertText": "!PLOTPE &in(), &proto(), &plot(), *afield(), *sfield(), *xp(), *yp(), *pcode(),\n*symcode(), *pfill(), @linecode=, @option=, @1=, @2=, @3=, @4=, @5=, @6=, @7=,\n@8=1, @noclose=, @option=, @0=0, @symbol=92, @symsize=0, @annotate=, @option=,\n@0=, @1=, @2=0, @axoffset=0, @ayoffset=0, @angle=0, @ndp=, @sylvalue=,\n@sylscale=3, @charsize=3, @aspratio=0.9, @append=0, @xmin=, @xmax=, @ymin=,\n@ymax=, @xscale=, @yscale=, @fillcode=, @option=, @1 - 64=, @401 - 414=,\n@3001 - 3030=\n$0"
+    },
+    {
+      "name": "PLOTPI",
+      "category": "Процесс",
+      "description": "Процесс построения нескольких числовых переменных данных в виде цветных секторов с радиусами, пропорциональными соответствующему значению переменной.",
+      "syntax": "!PLOTPI &in(), &proto(), &plot(), *x(), *y(), @explode=0, @append=0, @xmin=,\n@xmax=, @ymin=, @ymax=, @xscale=, @yscale=",
+      "insertText": "!PLOTPI &in(), &proto(), &plot(), *x(), *y(), @explode=0, @append=0, @xmin=,\n@xmax=, @ymin=, @ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTPX",
+      "category": "Процесс",
+      "description": "Улучшенное построение периметра.",
+      "syntax": "!PLOTPX &in(), &proto(), &in2(), &plot(), *afield(), *dash(0), *noanno(),\n*auxanno(), @annotate=0, @linecode=, @option=, @1=1, @noclose=, @option=, @0=,\n@1=0, @symbol=92, @symsize=0, @axoffset=0, @ayoffset=0, @angle=0, @ndp=,\n@charsize=3, @aspratio=0.9, @nointann=1, @charsmin=0.8, @interval=, @roadann=0,\n@slopeann=1, @slopecol=-1, @benchcol=-1, @ffanncol=-1, @ffannsz=-1, @append=0,\n@xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=",
+      "insertText": "!PLOTPX &in(), &proto(), &in2(), &plot(), *afield(), *dash(0), *noanno(),\n*auxanno(), @annotate=0, @linecode=, @option=, @1=1, @noclose=, @option=, @0=,\n@1=0, @symbol=92, @symsize=0, @axoffset=0, @ayoffset=0, @angle=0, @ndp=,\n@charsize=3, @aspratio=0.9, @nointann=1, @charsmin=0.8, @interval=, @roadann=0,\n@slopeann=1, @slopecol=-1, @benchcol=-1, @ffanncol=-1, @ffannsz=-1, @append=0,\n@xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTSI",
+      "category": "Процесс",
+      "description": "Точечная диаграмма данных с дополнительными аннотациями выбранных полей данных и нанесением символов и значков.",
+      "syntax": "!PLOTSI &in(), &proto(), &icon(), &plot(), *x(), *y(), *layer(), *field(),\n*ndec(), *charsize(), *aspratio(), *xoffset(), *yoffset(), *angle(), *a(),\n*symbol(), *symsize(), *s(), *sfield(), *scutmm(), *scutval(), *ivalue(),\n*irotref(), *iangle(), *ixoffset(), *iyoffset(), *iscale(), *iasprat(), @ndec=,\n@charsize=, @aspratio=, @xoffset=, @yoffset=, @angle=, @a=, @symbol=, @symsize=,\n@s=, @scutmm=, @scutval=, @ivalue=, @irotref=, @iangle=, @ixoffset=, @iyoffset=,\n@iscale=, @iasprat=, @layer=, @append=0, @xmin=, @xmax=, @ymin=, @ymax=,\n@xscale=, @yscale=",
+      "insertText": "!PLOTSI &in(), &proto(), &icon(), &plot(), *x(), *y(), *layer(), *field(),\n*ndec(), *charsize(), *aspratio(), *xoffset(), *yoffset(), *angle(), *a(),\n*symbol(), *symsize(), *s(), *sfield(), *scutmm(), *scutval(), *ivalue(),\n*irotref(), *iangle(), *ixoffset(), *iyoffset(), *iscale(), *iasprat(), @ndec=,\n@charsize=, @aspratio=, @xoffset=, @yoffset=, @angle=, @a=, @symbol=, @symsize=,\n@s=, @scutmm=, @scutval=, @ivalue=, @irotref=, @iangle=, @ixoffset=, @iyoffset=,\n@iscale=, @iasprat=, @layer=, @append=0, @xmin=, @xmax=, @ymin=, @ymax=,\n@xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTSK",
+      "category": "Процесс",
+      "description": "Кидд Крик аннотировал разрез скважин.",
+      "syntax": "!PLOTSK &in(), &proto(), &plot(), *x(X), *y(Y), *z(Z), *length(LENGTH), *a0(A0),\n*b0(B0), *bhid(BHID), *from(FROM), *to(TO), @x1=, @y1=, @x2=, @y2=,\n@distance=X1,Y1, @ndp=, @angle=, @dhd=0, @xoffset=0, @yoffset=0, @linecode=1,\n@notick=, @option=, @1=0, @noannot=, @option=, @1=0, @anbothol=, @option=, @1=0,\n@dtrwidth=0, @ppsymbol=92, @ppsymsiz=0, @enexdhd=0, @lincolfq=14, @lincolch=14,\n@lincolcq=14, @dtrtypfq=4, @dtrtypch=1, @dtrtypcq=3, @antickm=1, @verbose=0,\n@charsize=4, @aspratio=0.9, @append=0, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=,\n@yscale=",
+      "insertText": "!PLOTSK &in(), &proto(), &plot(), *x(X), *y(Y), *z(Z), *length(LENGTH), *a0(A0),\n*b0(B0), *bhid(BHID), *from(FROM), *to(TO), @x1=, @y1=, @x2=, @y2=,\n@distance=X1,Y1, @ndp=, @angle=, @dhd=0, @xoffset=0, @yoffset=0, @linecode=1,\n@notick=, @option=, @1=0, @noannot=, @option=, @1=0, @anbothol=, @option=, @1=0,\n@dtrwidth=0, @ppsymbol=92, @ppsymsiz=0, @enexdhd=0, @lincolfq=14, @lincolch=14,\n@lincolcq=14, @dtrtypfq=4, @dtrtypch=1, @dtrtypcq=3, @antickm=1, @verbose=0,\n@charsize=4, @aspratio=0.9, @append=0, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=,\n@yscale=\n$0"
+    },
+    {
+      "name": "PLOTSX",
+      "category": "Процесс",
+      "description": "Улучшено построение разрезов буровых скважин и планов уровней. При использовании совместно с PLOTFX PLOTSX позволяет создавать высококачественные графики разрезов.",
+      "syntax": "!PLOTSX &in1(), &proto(), &in2(), &in3(), &annfile(), &plot(), *sampcolr(),\n@x1=, @y1=, @x2=, @y2=, @ndp=, @distance=, @dminus=, @dplus=, @optmse=0,\n@pltype=1, @barann=0, @plview=0, @pldist=, @blevel=, @trace=1, @tiklen=1,\n@tiktyp=1, @side=1, @dhd=0, @dhdist=0, @dhdoff=0, @eoh=0, @xoffset=0,\n@yoffset=0, @bhsize=, @bhcol=, @bhang=, @bhpos=1, @trcol=-1, @tikcol=-1,\n@anncol=-1, @barcol=-1, @filgap=0, @gaplen=1, @fill=0, @charsize=4, @charsmin=,\n@aspratio=0.9, @append=0, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=",
+      "insertText": "!PLOTSX &in1(), &proto(), &in2(), &in3(), &annfile(), &plot(), *sampcolr(),\n@x1=, @y1=, @x2=, @y2=, @ndp=, @distance=, @dminus=, @dplus=, @optmse=0,\n@pltype=1, @barann=0, @plview=0, @pldist=, @blevel=, @trace=1, @tiklen=1,\n@tiktyp=1, @side=1, @dhd=0, @dhdist=0, @dhdoff=0, @eoh=0, @xoffset=0,\n@yoffset=0, @bhsize=, @bhcol=, @bhang=, @bhpos=1, @trcol=-1, @tikcol=-1,\n@anncol=-1, @barcol=-1, @filgap=0, @gaplen=1, @fill=0, @charsize=4, @charsmin=,\n@aspratio=0.9, @append=0, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTTI",
+      "category": "Процесс",
+      "description": "Создает файл графика, содержащий заголовок графика.",
+      "syntax": "!PLOTTI &proto(), &plot(), @charsize=3, @aspratio=0.9, @append=0, @xmin=,\n@xmax=, @ymin=, @ymax=, @xscale=, @yscale=",
+      "insertText": "!PLOTTI &proto(), &plot(), @charsize=3, @aspratio=0.9, @append=0, @xmin=,\n@xmax=, @ymin=, @ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTTR",
+      "category": "Процесс",
+      "description": "Создает план-проекцию связей в каркасной модели.",
+      "syntax": "!PLOTTR &wiretr(), &wirept(), &proto(), &plot(), @linecode=1, @append=0,\n@symbol=92, @symsize=5, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=",
+      "insertText": "!PLOTTR &wiretr(), &wirept(), &proto(), &plot(), @linecode=1, @append=0,\n@symbol=92, @symsize=5, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "PLOTTX",
+      "category": "Процесс",
+      "description": "Создает график из текстового файла.",
+      "syntax": "!PLOTTX &in(), &proto(), &plot(), @xstart=, @ystart=, @angle=0, @nobox=,\n@option=, @0=0, @margin=3, @space=, @charsize=3, @aspratio=0.9, @append=0",
+      "insertText": "!PLOTTX &in(), &proto(), &plot(), @xstart=, @ystart=, @angle=0, @nobox=,\n@option=, @0=0, @margin=3, @space=, @charsize=3, @aspratio=0.9, @append=0\n$0"
+    },
+    {
+      "name": "PLOTVA",
+      "category": "Процесс",
+      "description": "Создает файл точечной диаграммы с несколькими значениями, где каждая точка данных аннотируется максимум 10 полями, центрированными в этой точке.",
+      "syntax": "!PLOTVA &in(), &proto(), &plot(), *x(), *y(), *symcode(), @angle=0, @symbol=92,\n@symsize=3, @aspratio=0.9, @append=0, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=,\n@yscale=",
+      "insertText": "!PLOTVA &in(), &proto(), &plot(), *x(), *y(), *symcode(), @angle=0, @symbol=92,\n@symsize=3, @aspratio=0.9, @append=0, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=,\n@yscale=\n$0"
+    },
+    {
+      "name": "PLOTWS",
+      "category": "Процесс",
+      "description": "Построение разреза в любом направлении с помощью каркасной модели.",
+      "syntax": "!PLOTWS &wiretr(), &wirept(), &proto(), &section(), &plot(), @linecode=1001,\n@frame=0, @charsize=4, @aspratio=0.9, @append=0, @xscale=, @yscale=,\n@vertexag=1",
+      "insertText": "!PLOTWS &wiretr(), &wirept(), &proto(), &section(), &plot(), @linecode=1001,\n@frame=0, @charsize=4, @aspratio=0.9, @append=0, @xscale=, @yscale=,\n@vertexag=1\n$0"
+    },
+    {
+      "name": "PLTABL",
+      "category": "Процесс",
+      "description": "Формирует табличный отчет на плоттере.",
+      "syntax": "!PLTABL &in(), &plot(), @lines=, @noff=0, @sysfile=, @option=, @1=0",
+      "insertText": "!PLTABL &in(), &plot(), @lines=, @noff=0, @sysfile=, @option=, @1=0\n$0"
+    },
+    {
+      "name": "PLTLAY",
+      "category": "Процесс",
+      "description": "Процесс редактирования и верстки интерактивного графического сюжета.",
+      "syntax": "!PLTLAY &proto(), &icon(), &plot(), @asize=0, @xscale=, @yscale=, @unit=0,\n@append=1",
+      "insertText": "!PLTLAY &proto(), &icon(), &plot(), @asize=0, @xscale=, @yscale=, @unit=0,\n@append=1\n$0"
+    },
+    {
+      "name": "POLREG",
+      "category": "Процесс",
+      "description": "Полиномиальная регрессия. Подобранный полином имеет вплоть до 5-го порядка и, таким образом, включает линию регрессии.",
+      "syntax": "!POLREG &in(), &out(), *x(X), *y(Y), @order=1, @print=0",
+      "insertText": "!POLREG &in(), &out(), *x(X), *y(Y), @order=1, @print=0\n$0"
+    },
+    {
+      "name": "POLYDC",
+      "category": "Процесс",
+      "description": "Процесс POLYDC вычисляет набор декластеризованных весов для набора выборочных данных, используя метод многогранников.",
+      "syntax": "!POLYDC &in(), &srcparm(), &wiretr(), &wirept(), @compleng=0, @xinc=, @yinc=,\n@zinc=, @srefnum=, @radius=100, @maxgrdpt=10",
+      "insertText": "!POLYDC &in(), &srcparm(), &wiretr(), &wirept(), @compleng=0, @xinc=, @yinc=,\n@zinc=, @srefnum=, @radius=100, @maxgrdpt=10\n$0"
+    },
+    {
+      "name": "PPQQPLOT",
+      "category": "Процесс",
+      "description": "Полиномиальная регрессия. Подобранный полином имеет вплоть до 5-го порядка и, таким образом, включает линию регрессии.",
+      "syntax": "!PPQQPLOT &in1(), &in2(), &ppout(), &ppplot(), &qqout(), &qqplot(), *value1(),\n*value2(), *weight1(), *weight2(), *key(), @minimum1=0, @minimum2=0, @maximum1=,\n@maximum2=, @plottype=1, @binsize=1, @diagonal=1, @progress=1, @display=1",
+      "insertText": "!PPQQPLOT &in1(), &in2(), &ppout(), &ppplot(), &qqout(), &qqplot(), *value1(),\n*value2(), *weight1(), *weight2(), *key(), @minimum1=0, @minimum2=0, @maximum1=,\n@maximum2=, @plottype=1, @binsize=1, @diagonal=1, @progress=1, @display=1\n$0"
+    },
+    {
+      "name": "PROMOD",
+      "category": "Процесс",
+      "description": "Процесс PROMOD «оптимизирует» блочную модель так, чтобы использовалось минимальное количество подячеек без потери точности.",
+      "syntax": "!PROMOD &in(), &out(), &remnants(), *key1-20(), *density(), @density=1.0,\n@xincmin=, @yincmin=, @zincmin=, @overlap=0, @optimise=2, @tol=0.001,\n@accuracy=0.001, @print=0",
+      "insertText": "!PROMOD &in(), &out(), &remnants(), *key1-20(), *density(), @density=1.0,\n@xincmin=, @yincmin=, @zincmin=, @overlap=0, @optimise=2, @tol=0.001,\n@accuracy=0.001, @print=0\n$0"
+    },
+    {
+      "name": "PROMPT",
+      "category": "Макро-команда",
+      "description": "Отображает строки на экране и предлагает ввести данные.",
+      "syntax": "",
+      "insertText": "!PROMPT ${1}"
+    },
+    {
+      "name": "PROPER",
+      "category": "Процесс",
+      "description": "Этот процесс копирует и кондиционирует набор периметров.",
+      "syntax": "!PROPER &perimin(), &perimout(), @mode=0, @area=0,1, @close=0, @clockwse=,\n@vplane=1, @dmax=, @tol=0, @reduce=0, @extend=0, @cross=0, @zeroxyz=0",
+      "insertText": "!PROPER &perimin(), &perimout(), @mode=0, @area=0,1, @close=0, @clockwse=,\n@vplane=1, @dmax=, @tol=0, @reduce=0, @extend=0, @cross=0, @zeroxyz=0\n$0"
+    },
+    {
+      "name": "PROTOM",
+      "category": "Процесс",
+      "description": "Создает прототип блочной модели, состоящий из определения данных со стандартными именами полей и значениями по умолчанию, заданными пользователем.",
+      "syntax": "!PROTOM &out(), @rotmod=0",
+      "insertText": "!PROTOM &out(), @rotmod=0\n$0"
+    },
+    {
+      "name": "PROTOP",
+      "category": "Процесс",
+      "description": "Создает файл прототипа графика с определенной формой/размером графика и области данных, а также, при необходимости, диапазонами данных и коэффициентами масштабирования.",
+      "syntax": "!PROTOP &out()",
+      "insertText": "!PROTOP &out()\n$0"
+    },
+    {
+      "name": "PTCLD2WF",
+      "category": "Процесс",
+      "description": "Реконструируйте 3D-поверхность из входного объекта облака точек.",
+      "syntax": "!PTCLD2WF &in(), &points(), &wiretr(), &wirept(), *x / y / z(), *normal x/y/z(),\n*red(), *green(), *blue(), @runmode=1, @ssmethod=2, @ssdist=0.5, @nneighbs=,\n@radius=, @depth=, @width=, @wfmethod=5, @sampnode=, @ptweight=",
+      "insertText": "!PTCLD2WF &in(), &points(), &wiretr(), &wirept(), *x / y / z(), *normal x/y/z(),\n*red(), *green(), *blue(), @runmode=1, @ssmethod=2, @ssdist=0.5, @nneighbs=,\n@radius=, @depth=, @width=, @wfmethod=5, @sampnode=, @ptweight=\n$0"
+    },
+    {
+      "name": "QNLM",
+      "category": "Процесс",
+      "description": "Нелинейное отображение в режиме Q группирует образцы вместе, используя евклидово расстояние для расчета матрицы несходства.",
+      "syntax": "!QNLM &in(), &scores(), *sampid(), *f1(), *f2(), *f3(), *f4(), *f5(), *f6(),\n*f7(), *f8(), *f9(), *f10(), @convlim=0.0001, @magic=0.35, @maxit=100,\n@standard=0, @znorm=0, @print=0",
+      "insertText": "!QNLM &in(), &scores(), *sampid(), *f1(), *f2(), *f3(), *f4(), *f5(), *f6(),\n*f7(), *f8(), *f9(), *f10(), @convlim=0.0001, @magic=0.35, @maxit=100,\n@standard=0, @znorm=0, @print=0\n$0"
+    },
+    {
+      "name": "QUANTILE",
+      "category": "Процесс",
+      "description": "Этот процесс выполняет квантильный анализ набора выборочных данных.",
+      "syntax": "!QUANTILE &in(), &quant_pt(), &results(), &primary(), &print(), *value(),\n*key(), *weight(), @quantil1=10, @quantil2=0, @cutoff=0, @topcut=0, @topgrade=,\n@ndp=2",
+      "insertText": "!QUANTILE &in(), &quant_pt(), &results(), &primary(), &print(), *value(),\n*key(), *weight(), @quantil1=10, @quantil2=0, @cutoff=0, @topcut=0, @topgrade=,\n@ndp=2\n$0"
+    },
+    {
+      "name": "QUICKEST",
+      "category": "Процесс",
+      "description": "БЫСТРЫЙ процесс интерполирует оценки в блочную модель с использованием базовых вычислений.",
+      "syntax": "!QUICKEST &proto(), &in(), &model(), *x(X), *y(Y), *z(Z), *value(), *numsam(),\n*zone(), *length(), @sdist1=100, @sdist2=100, @sdist3=100, @sangle1=0,\n@saxis1=3, @sangle2=0, @saxis2=1, @sangle3=0, @saxis3=3, @minnum=3, @maxnum=20,\n@minoct=0, @minperoc=1, @maxperoc=0, @imethod=2, @power=2, @xpoints=3,\n@ypoints=3, @zpoints=3, @xsubcell=1, @ysubcell=1, @zsubcell=1, @print=0",
+      "insertText": "!QUICKEST &proto(), &in(), &model(), *x(X), *y(Y), *z(Z), *value(), *numsam(),\n*zone(), *length(), @sdist1=100, @sdist2=100, @sdist3=100, @sangle1=0,\n@saxis1=3, @sangle2=0, @saxis2=1, @sangle3=0, @saxis3=3, @minnum=3, @maxnum=20,\n@minoct=0, @minperoc=1, @maxperoc=0, @imethod=2, @power=2, @xpoints=3,\n@ypoints=3, @zpoints=3, @xsubcell=1, @ysubcell=1, @zsubcell=1, @print=0\n$0"
+    },
+    {
+      "name": "QUICKPIT",
+      "category": "Процесс",
+      "description": "Устаревший процесс QUICKPIT включен для поддержки устаревших макросов и теперь заменен новыми функциями автоматического проектирования.",
+      "syntax": "",
+      "insertText": "!QUICKPIT ${1}"
+    },
+    {
+      "name": "QUIG",
+      "category": "Процесс",
+      "description": "Быстрое создание графиков различных типов с полным автоматическим масштабированием.",
+      "syntax": "!QUIG &out()",
+      "insertText": "!QUIG &out()\n$0"
+    },
+    {
+      "name": "RANDOM",
+      "category": "Процесс",
+      "description": "Генерирует случайные числа",
+      "syntax": "!RANDOM &out(), *outfield(), @nrecs=1, @distrib=1, @p1=0, @p2=1, @seed=0",
+      "insertText": "!RANDOM &out(), *outfield(), @nrecs=1, @distrib=1, @p1=0, @p2=1, @seed=0\n$0"
+    },
+    {
+      "name": "RANK",
+      "category": "Процесс",
+      "description": "Ранжирует значения данного числового или буквенно-цифрового поля в файле.",
+      "syntax": "!RANK &in(), &out(), *value(), *rank(), *cumprop(), *phi()",
+      "insertText": "!RANK &in(), &out(), *value(), *rank(), *cumprop(), *phi()\n$0"
+    },
+    {
+      "name": "REBLOCK",
+      "category": "Процесс",
+      "description": "Эта команда повторно блокирует блочную модель путем указания пользователем новых размеров родительских ячеек X, Y и Z. Происхождение модели осталось неизменным.",
+      "syntax": "!REBLOCK &modin(), &modout(), *density(), *fillvol(), *voidvol(), *vwfld1-15(),\n*domfld1-10(), *addfld1-10(), *minfld1-5(), *maxfld1-5(), @xinc=20, @yinc=20,\n@zinc=20, @fullcell=0, @dbymass=0, @density=1, @setabsnt=0, @absgrade=0,\n@unmodgrd=0, @unmodden=1",
+      "insertText": "!REBLOCK &modin(), &modout(), *density(), *fillvol(), *voidvol(), *vwfld1-15(),\n*domfld1-10(), *addfld1-10(), *minfld1-5(), *maxfld1-5(), @xinc=20, @yinc=20,\n@zinc=20, @fullcell=0, @dbymass=0, @density=1, @setabsnt=0, @absgrade=0,\n@unmodgrd=0, @unmodden=1\n$0"
+    },
+    {
+      "name": "RECBLKST",
+      "category": "Процесс",
+      "description": "Сравните объемы, определяемые очертаниями, между начальной и конечной топографией.",
+      "syntax": "",
+      "insertText": "!RECBLKST ${1}"
+    },
+    {
+      "name": "RECCOP",
+      "category": "Процесс",
+      "description": "Скопируйте группу записей из одного файла в другой.",
+      "syntax": "!RECCOP &in(), &out(), @recmin=1, @recmax=+",
+      "insertText": "!RECCOP &in(), &out(), @recmin=1, @recmax=+\n$0"
+    },
+    {
+      "name": "RECMODEL",
+      "category": "Процесс",
+      "description": "Сравните объемы, определенные двумя ключевыми полями модели.",
+      "syntax": "!RECMODEL &model(), &results(), *planned(), *mined(), *key1(),\n*density(DENSITY), *grade1-10(), @value=, @modltype=, @1=, @2=, @3=, @4=, @5=,\n@6=1, @factor=1, @setabsnt=0, @bench=, @0=, @1=0",
+      "insertText": "!RECMODEL &model(), &results(), *planned(), *mined(), *key1(),\n*density(DENSITY), *grade1-10(), @value=, @modltype=, @1=, @2=, @3=, @4=, @5=,\n@6=1, @factor=1, @setabsnt=0, @bench=, @0=, @1=0\n$0"
+    },
+    {
+      "name": "RECMODWF",
+      "category": "Процесс",
+      "description": "Сравните объемы, определенные каркасными телами, с содержимым ячеек, классифицированных по ключевым полям в файле модели.",
+      "syntax": "!RECMODWF &model(), &wiretr(), &wirept(), &modout(), &results(), *planned(),\n*mined(), *key1(), *density(DENSITY), *grade1-10(), @value=, @modltype=, @1=,\n@2=, @3=, @4=, @5=, @6=1, @factor=1, @setabsnt=0, @bench=, @0=, @1=0",
+      "insertText": "!RECMODWF &model(), &wiretr(), &wirept(), &modout(), &results(), *planned(),\n*mined(), *key1(), *density(DENSITY), *grade1-10(), @value=, @modltype=, @1=,\n@2=, @3=, @4=, @5=, @6=1, @factor=1, @setabsnt=0, @bench=, @0=, @1=0\n$0"
+    },
+    {
+      "name": "REGMOD",
+      "category": "Процесс",
+      "description": "Создает обычную модель ячейки из любого типа модели блока рудного тела Datamine.",
+      "syntax": "!REGMOD &in1(), &in2(), &fieldlst(), &out()",
+      "insertText": "!REGMOD &in1(), &in2(), &fieldlst(), &out()\n$0"
+    },
+    {
+      "name": "REGMOW",
+      "category": "Процесс",
+      "description": "Создает модель обычной ячейки для оптимизации карьера.",
+      "syntax": "!REGMOW &in1(), &in2(), &out(), *bltype(), *f1-f5(), @airval=, @cutoff1=,\n@restrict=0, @print=0",
+      "insertText": "!REGMOW &in1(), &in2(), &out(), *bltype(), *f1-f5(), @airval=, @cutoff1=,\n@restrict=0, @print=0\n$0"
+    },
+    {
+      "name": "REM",
+      "category": "Макро-команда",
+      "description": "Позволяет размещать комментарии в любом месте файла макроса или меню.",
+      "syntax": "",
+      "insertText": "!REM ${1}"
+    },
+    {
+      "name": "RENAME",
+      "category": "Процесс",
+      "description": "Переименовывает файл Datamine в проекте.",
+      "syntax": "!RENAME &in(), &out()",
+      "insertText": "!RENAME &in(), &out()\n$0"
+    },
+    {
+      "name": "REPORK",
+      "category": "Процесс",
+      "description": "Генератор общих табулированных отчетов с возможностью выделения отдельных разделов ключевых полей.",
+      "syntax": "!REPORK &in(), *key1-25(), @lines=, @noff=0, @prntcols=132, @hedcentr=0,\n@hedspace=, @compress=, @mindsply=0, @sysfile=, @option=, @1=0",
+      "insertText": "!REPORK &in(), *key1-25(), @lines=, @noff=0, @prntcols=132, @hedcentr=0,\n@hedspace=, @compress=, @mindsply=0, @sysfile=, @option=, @1=0\n$0"
+    },
+    {
+      "name": "REPORT",
+      "category": "Процесс",
+      "description": "Создает таблицу в соответствии с вашими требованиями к формату.",
+      "syntax": "!REPORT &in(), @lines=, @noff=0, @sysfile=, @option=, @1=0",
+      "insertText": "!REPORT &in(), @lines=, @noff=0, @sysfile=, @option=, @1=0\n$0"
+    },
+    {
+      "name": "RESCAT",
+      "category": "Процесс",
+      "description": "Моделирование категорий запасов.",
+      "syntax": "!RESCAT &proto(), &in(), &model(), *value(), *x(), *y(), *z(), @radius=,\n@rescat=1, @ellipse=0, @xsubcell=1, @ysubcell=1, @zsubcell=1, @print=",
+      "insertText": "!RESCAT &proto(), &in(), &model(), *value(), *x(), *y(), *z(), @radius=,\n@rescat=1, @ellipse=0, @xsubcell=1, @ysubcell=1, @zsubcell=1, @print=\n$0"
+    },
+    {
+      "name": "RESTRI",
+      "category": "Процесс",
+      "description": "Выполняет операцию реляционного ограничения.",
+      "syntax": "!RESTRI &in1(), &in2(), &out(), *key1-10()",
+      "insertText": "!RESTRI &in1(), &in2(), &out(), *key1-10()\n$0"
+    },
+    {
+      "name": "RETURN",
+      "category": "Макро-команда",
+      "description": "Передает управление обратно следующему оператору, следующему за оператором GOSUB в макросе или меню.",
+      "syntax": "",
+      "insertText": "!RETURN ${1}"
+    },
+    {
+      "name": "RNLM",
+      "category": "Процесс",
+      "description": "Нелинейное отображение в режиме R группирует элементы, используя угловые расстояния, рассчитанные на основе матрицы коэффициентов корреляции Пирссона.",
+      "syntax": "!RNLM &in(), &scores(), *sampid(), *f1-10(), @convlim=0.0001, @magic=0.35,\n@maxit=100, @print=, @option=, @(0)=0",
+      "insertText": "!RNLM &in(), &scores(), *sampid(), *f1-10(), @convlim=0.0001, @magic=0.35,\n@maxit=100, @print=, @option=, @(0)=0\n$0"
+    },
+    {
+      "name": "ROTORDER",
+      "category": "Процесс",
+      "description": "Преобразует оси и углы вращения в указанный порядок вращения.",
+      "syntax": "!ROTORDER &in(), &out(), *rotaxis1(VAXIS1), *rotaxis2(VAXIS2),\n*rotaxis3(VAXIS3), *angle1(VANGLE1), *angle2(VANGLE2), *angle3(VANGLE3),\n@outaxis1=3, @outaxis2=1, @outaxis3=3",
+      "insertText": "!ROTORDER &in(), &out(), *rotaxis1(VAXIS1), *rotaxis2(VAXIS2),\n*rotaxis3(VAXIS3), *angle1(VANGLE1), *angle2(VANGLE2), *angle3(VANGLE3),\n@outaxis1=3, @outaxis2=1, @outaxis3=3\n$0"
+    },
+    {
+      "name": "RUNPROG",
+      "category": "Макро-команда",
+      "description": "Запуск любого внешнего процесса из макроса, например командного файла или исполняемого файла.",
+      "syntax": "",
+      "insertText": "!RUNPROG ${1}"
+    },
+    {
+      "name": "SCREEN",
+      "category": "Макро-команда",
+      "description": "",
+      "syntax": "",
+      "insertText": "!SCREEN ${1}"
+    },
+    {
+      "name": "SCREND",
+      "category": "Макро-команда",
+      "description": "",
+      "syntax": "",
+      "insertText": "!SCREND ${1}"
+    },
+    {
+      "name": "SCRFMT",
+      "category": "Процесс",
+      "description": "Форматируйте текст с помощью элементов управления форматом, определенных в команде ЭКРАН.",
+      "syntax": "!SCRFMT &out(), *text(TEXT), @width=80, @print=0",
+      "insertText": "!SCRFMT &out(), *text(TEXT), @width=80, @print=0\n$0"
+    },
+    {
+      "name": "SCROFF",
+      "category": "Макро-команда",
+      "description": "Перенаправить текстовый вывод экрана в системный файл во время выполнения макроса (только для использования макроса/меню).",
+      "syntax": "",
+      "insertText": "!SCROFF ${1}"
+    },
+    {
+      "name": "SCRON",
+      "category": "Макро-команда",
+      "description": "Восстановить вывод на экран, ранее перенаправленный командой !SCROFF (только для использования макроса/меню).",
+      "syntax": "",
+      "insertText": "!SCRON ${1}"
+    },
+    {
+      "name": "SECDEF",
+      "category": "Процесс",
+      "description": "Создает файл определения раздела.",
+      "syntax": "!SECDEF &out()",
+      "insertText": "!SECDEF &out()\n$0"
+    },
+    {
+      "name": "SELCOP",
+      "category": "Процесс",
+      "description": "Выборочно копирует именованные поля из входного файла в выходной файл.",
+      "syntax": "!SELCOP &in(), &fieldlst(), &out(), *f1(), *f2-f25(), *fieldnam(), @keepall=0,\n@keytol=0.00001",
+      "insertText": "!SELCOP &in(), &fieldlst(), &out(), *f1(), *f2-f25(), *fieldnam(), @keepall=0,\n@keytol=0.00001\n$0"
+    },
+    {
+      "name": "SELDEL",
+      "category": "Процесс",
+      "description": "Выборочно удаляет именованные поля из входного файла во время копирования в выходной файл.",
+      "syntax": "!SELDEL &in(), &fieldlst(), &out(), *f1(), *f2-f25(), *fieldnam(), @keepall=0,\n@keytol=0.00001",
+      "insertText": "!SELDEL &in(), &fieldlst(), &out(), *f1(), *f2-f25(), *fieldnam(), @keepall=0,\n@keytol=0.00001\n$0"
+    },
+    {
+      "name": "SELEXY",
+      "category": "Процесс",
+      "description": "Выборочное копирование записей, для которых значения координат X и Y лежат в пределах периметра, определенного в файле периметра.",
+      "syntax": "!SELEXY &in(), &perim(), &out(), *x(), *y(), *attrib1(), *attrib2(), *attrib3(),\n*attrib4(), @outside=0, @perim=, @print=0",
+      "insertText": "!SELEXY &in(), &perim(), &out(), *x(), *y(), *attrib1(), *attrib2(), *attrib3(),\n*attrib4(), @outside=0, @perim=, @print=0\n$0"
+    },
+    {
+      "name": "SELPER",
+      "category": "Процесс",
+      "description": "Процесс выбирает записи, находящиеся на периметре или внутри него, и копирует их в выходной файл.",
+      "syntax": "!SELPER &in(), &perimin(), &out(), *x(), *y(), *z(), *dplus(DPLUS),\n*dminus(DMINUS), *attrib1(), *attrib2(), *attrib3(), *attrib4(), *attrib5(),\n@outside=0, @pvalue=, @clip=0, @dplus=, @dminus=, @checkrot=0, @ijksort=0,\n@print=0",
+      "insertText": "!SELPER &in(), &perimin(), &out(), *x(), *y(), *z(), *dplus(DPLUS),\n*dminus(DMINUS), *attrib1(), *attrib2(), *attrib3(), *attrib4(), *attrib5(),\n@outside=0, @pvalue=, @clip=0, @dplus=, @dminus=, @checkrot=0, @ijksort=0,\n@print=0\n$0"
+    },
+    {
+      "name": "SELTRI",
+      "category": "Процесс",
+      "description": "Копирует записи файла, координаты X, Y и Z которого лежат выше/ниже каркасной поверхности или внутри/вне каркасного объема.",
+      "syntax": "!SELTRI &in(), &wiretr(), &wirept(), &out(), *x(), *y(), *z(), *zone(),\n*attrib1(), *attrib2(), *attrib3(), *attrib4(), @zone=, @select=, @option=, @1=,\n@2=, @3=, @4=3, @toleranc=0.001",
+      "insertText": "!SELTRI &in(), &wiretr(), &wirept(), &out(), *x(), *y(), *z(), *zone(),\n*attrib1(), *attrib2(), *attrib3(), *attrib4(), @zone=, @select=, @option=, @1=,\n@2=, @3=, @4=3, @toleranc=0.001\n$0"
+    },
+    {
+      "name": "SELWF",
+      "category": "Процесс",
+      "description": "Выберите записи, лежащие внутри/снаружи каркасных объемов или над/под каркасными поверхностями или ЦММ.",
+      "syntax": "!SELWF &in(), &wiretr(), &wirept(), &out(), *x(), *y(), *z(), *zone(),\n*attrib1(), *attrib2(), *attrib3(), *attrib4(), @select=, @option=, @1=, @2=,\n@3=, @4=, @5=, @6=, @7=, @8=3, @plane=XY, @exclude=0, @toleranc=0, @checkrot=1,\n@allpts=0, @setabsnt=0, @fixnorm=0",
+      "insertText": "!SELWF &in(), &wiretr(), &wirept(), &out(), *x(), *y(), *z(), *zone(),\n*attrib1(), *attrib2(), *attrib3(), *attrib4(), @select=, @option=, @1=, @2=,\n@3=, @4=, @5=, @6=, @7=, @8=3, @plane=XY, @exclude=0, @toleranc=0, @checkrot=1,\n@allpts=0, @setabsnt=0, @fixnorm=0\n$0"
+    },
+    {
+      "name": "SETENV",
+      "category": "Процесс",
+      "description": "Обновляет среду новыми переменными.",
+      "syntax": "!SETENV @PRINT=0.0SYSFILE>MENU.ENV <return>",
+      "insertText": "!SETENV ${1}"
+    },
+    {
+      "name": "SETVAL",
+      "category": "Процесс",
+      "description": "Вставляет определенное пользователем значение в заданное поле либо во время копирования файла, либо в качестве операции на месте.",
+      "syntax": "!SETVAL &in(), &out(), @multifld=0",
+      "insertText": "!SETVAL &in(), &out(), @multifld=0\n$0"
+    },
+    {
+      "name": "SGSIM",
+      "category": "Процесс",
+      "description": "Процесс SGSIM создает регулярную сетку условно смоделированных точек с использованием последовательного гауссова моделирования.",
+      "syntax": "!SGSIM &in(), &vmodparm(), &proto(), &refdist(), &secfile(), &points(),\n&model(), &trandist(), &stat_tbl(), *x(X), *y(Y), *z(Z), *grade(), *dcwgt(),\n*secfld1(), *secfld2(), *refgrade(), *refwgt(), @mingrade=0, @maxgrade=,\n@trantype=1, @minsimgr=0, @maxsimgr=999999, @lotail=1, @lopar=1, @uptail=1,\n@uppar=1, @nsim=1, @xpppc=1, @ypppc=1, @zpppc=1, @xmin=1, @ymin=1, @zmin=1,\n@xsize=1, @ysize=1, @zsize=1, @nx=10, @ny=10, @nz=10, @seed=, @mindatpt=1,\n@maxdatpt=12, @maxsimpt=12, @sstrat=0, @multgrid=0, @maxperoc=0, @sdist1=50,\n@sdist2=50, @sdist3=50, @sangle1=0, @sangle2=0, @sangle3=0, @ktype=0,\n@vmodnum=1, @corcoeff=0, @varred=1, @rectgrid=0, @dbglevel=0",
+      "insertText": "!SGSIM &in(), &vmodparm(), &proto(), &refdist(), &secfile(), &points(),\n&model(), &trandist(), &stat_tbl(), *x(X), *y(Y), *z(Z), *grade(), *dcwgt(),\n*secfld1(), *secfld2(), *refgrade(), *refwgt(), @mingrade=0, @maxgrade=,\n@trantype=1, @minsimgr=0, @maxsimgr=999999, @lotail=1, @lopar=1, @uptail=1,\n@uppar=1, @nsim=1, @xpppc=1, @ypppc=1, @zpppc=1, @xmin=1, @ymin=1, @zmin=1,\n@xsize=1, @ysize=1, @zsize=1, @nx=10, @ny=10, @nz=10, @seed=, @mindatpt=1,\n@maxdatpt=12, @maxsimpt=12, @sstrat=0, @multgrid=0, @maxperoc=0, @sdist1=50,\n@sdist2=50, @sdist3=50, @sangle1=0, @sangle2=0, @sangle3=0, @ktype=0,\n@vmodnum=1, @corcoeff=0, @varred=1, @rectgrid=0, @dbglevel=0\n$0"
+    },
+    {
+      "name": "SLIMOD",
+      "category": "Процесс",
+      "description": "Этот процесс разбивает ячейки блочной модели на границах ячеек и пересчитывает значение IJK.",
+      "syntax": "!SLIMOD &proto(), &in(), &out()",
+      "insertText": "!SLIMOD &proto(), &in(), &out()\n$0"
+    },
+    {
+      "name": "SLIPER",
+      "category": "Процесс",
+      "description": "Пересекает набор параллельных периметров набором ортогональных плоскостей.",
+      "syntax": "!SLIPER &perimin(), &intersec(), &perimout(), @mode=, @option=, @1=, @2=, @3=,\n@4=, @5=, @6=1, @startpos=, @stize=, @numst=, @close=1",
+      "insertText": "!SLIPER &perimin(), &intersec(), &perimout(), @mode=, @option=, @1=, @2=, @3=,\n@4=, @5=, @6=1, @startpos=, @stize=, @numst=, @close=1\n$0"
+    },
+    {
+      "name": "SMUHIS",
+      "category": "Процесс",
+      "description": "Создайте гистограмму, используя метод оценки «Ярлык».",
+      "syntax": "!SMUHIS &in(), &vmodparm(), &perim(), &out(), *value(), *variance(), *pcode(),\n@dvmethod=, @option=, @1=, @2=, @3=3, @vartype=, @option=, @1=, @2=1, @smudist=,\n@option=, @1=, @2=, @3=1, @disvar=0, @density=1, @addcon=0, @recovery=1,\n@binsize=1, @minimum=0, @numbins=50, @vmodnum=1, @log=0, @smuxinc=1, @smuyinc=1,\n@smuzinc=1, @xstep=1, @ystep=1, @zstep=1, @ipoints=6, @jpoints=6, @kpoints=6,\n@datamean=, @infoeff=",
+      "insertText": "!SMUHIS &in(), &vmodparm(), &perim(), &out(), *value(), *variance(), *pcode(),\n@dvmethod=, @option=, @1=, @2=, @3=3, @vartype=, @option=, @1=, @2=1, @smudist=,\n@option=, @1=, @2=, @3=1, @disvar=0, @density=1, @addcon=0, @recovery=1,\n@binsize=1, @minimum=0, @numbins=50, @vmodnum=1, @log=0, @smuxinc=1, @smuyinc=1,\n@smuzinc=1, @xstep=1, @ystep=1, @zstep=1, @ipoints=6, @jpoints=6, @kpoints=6,\n@datamean=, @infoeff=\n$0"
+    },
+    {
+      "name": "SMUMOD",
+      "category": "Процесс",
+      "description": "«Укороченный» метод для определения содержания и тонн сверх предельного значения.",
+      "syntax": "!SMUMOD &in(), &vmodparm(), &out(), *value(), *variance(), *frrec(), *valrec(),\n@cutoff=1.0, @dvmethod=, @option=, @1=, @2=, @3=3, @vartype=, @option=, @1=,\n@2=1, @smudist=1, @disvar=0, @addcon=0, @vmodnum=1, @log=0, @smuxinc=1,\n@smuyinc=1, @smuzinc=1, @xstep=1, @ystep=1, @zstep=1, @ipoints=6, @jpoints=6,\n@kpoints=, @datamean=, @infoeff=",
+      "insertText": "!SMUMOD &in(), &vmodparm(), &out(), *value(), *variance(), *frrec(), *valrec(),\n@cutoff=1.0, @dvmethod=, @option=, @1=, @2=, @3=3, @vartype=, @option=, @1=,\n@2=1, @smudist=1, @disvar=0, @addcon=0, @vmodnum=1, @log=0, @smuxinc=1,\n@smuyinc=1, @smuzinc=1, @xstep=1, @ystep=1, @zstep=1, @ipoints=6, @jpoints=6,\n@kpoints=, @datamean=, @infoeff=\n$0"
+    },
+    {
+      "name": "SORTX",
+      "category": "Процесс",
+      "description": "Сортирует любой файл по возрастанию (или, опционально, по убыванию) ключевых полей.",
+      "syntax": "",
+      "insertText": "!SORTX ${1}"
+    },
+    {
+      "name": "SPLAT",
+      "category": "Процесс",
+      "description": "Выполняет простое боковое слияние двух файлов.",
+      "syntax": "!SPLAT &in1(), &in2(), &out()",
+      "insertText": "!SPLAT &in1(), &in2(), &out()\n$0"
+    },
+    {
+      "name": "SPLICO",
+      "category": "Процесс",
+      "description": "SPLICO создает контурные графики и строковые файлы неравномерно разбросанных точек данных, триангулированного каркаса или твердотельной модели.",
+      "syntax": "!SPLICO &proto(), &bound(), &wiretr(), &wirept(), &model(), &plot(), &string(),\n*x(), *y(), *field(), *seam(), @cmin=, @cmax=, @ci=, @gridinc=, @plane=,\n@position=, @top=, @bottom=, @hilight=, @hi=, @charsize=3.5, @ndc=-1, @power=2,\n@radius=0, @pvalst=1.0, @pvalinc=1.0, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=,\n@yscale=, @append=0",
+      "insertText": "!SPLICO &proto(), &bound(), &wiretr(), &wirept(), &model(), &plot(), &string(),\n*x(), *y(), *field(), *seam(), @cmin=, @cmax=, @ci=, @gridinc=, @plane=,\n@position=, @top=, @bottom=, @hilight=, @hi=, @charsize=3.5, @ndc=-1, @power=2,\n@radius=0, @pvalst=1.0, @pvalinc=1.0, @xmin=, @xmax=, @ymin=, @ymax=, @xscale=,\n@yscale=, @append=0\n$0"
+    },
+    {
+      "name": "SPLIT",
+      "category": "Процесс",
+      "description": "Берет один входной файл и копирует содержащиеся в нем данные в несколько выходных файлов.",
+      "syntax": "!SPLIT &in(), &fnames(), *key(), @ndp=, @option=, @0=0, @maxfiles=50",
+      "insertText": "!SPLIT &in(), &fnames(), *key(), @ndp=, @option=, @0=0, @maxfiles=50\n$0"
+    },
+    {
+      "name": "ST1GX",
+      "category": "Процесс",
+      "description": "Вычисляет общую сводную статистику для одного поля в журнальном или нелогарифмическом режиме с выбором класса или без него с использованием правила Стерджесса.",
+      "syntax": "!ST1GX &in(), *value(), @binsize=, @minimum=, @sturgess=, @option=, @1=0,\n@logmode=, @option=, @1=0, @perc=, @option=, @0=0",
+      "insertText": "!ST1GX &in(), *value(), @binsize=, @minimum=, @sturgess=, @option=, @1=0,\n@logmode=, @option=, @1=0, @perc=, @option=, @0=0\n$0"
+    },
+    {
+      "name": "START",
+      "category": "Макро-команда",
+      "description": "Запускает макрос или меню.",
+      "syntax": "",
+      "insertText": "!START ${1}"
+    },
+    {
+      "name": "STATCOM",
+      "category": "Процесс",
+      "description": "Вычисляет сводную статистику сравнения для проверки модели по сравнению с выборками.",
+      "syntax": "!STATCOM &samples(), &model(), &out(), *mgrade(), *sgrade(), *domain(),\n*dcweight(), *density(), @excel=No",
+      "insertText": "!STATCOM &samples(), &model(), &out(), *mgrade(), *sgrade(), *domain(),\n*dcweight(), *density(), @excel=No\n$0"
+    },
+    {
+      "name": "STATNP",
+      "category": "Процесс",
+      "description": "Вычисляет непараметрическую сводную статистику по числовым полям в файле.",
+      "syntax": "!STATNP &in(), &fieldlst(), *f1-10(), *fieldnam(), @plot=, @option=, @1=0",
+      "insertText": "!STATNP &in(), &fieldlst(), *f1-10(), *fieldnam(), @plot=, @option=, @1=0\n$0"
+    },
+    {
+      "name": "STATS",
+      "category": "Процесс",
+      "description": "Вычисляет общую сводную параметрическую статистику по числовым полям в файле.",
+      "syntax": "!STATS &in(), &fieldlst(), &out(), *f1-20(), *fieldnam(), *key1-10(), *weight(),\n@keysort=No, @keytol=0.00001, @pcntiles=0, @sortout=1, @print=2",
+      "insertText": "!STATS &in(), &fieldlst(), &out(), *f1-20(), *fieldnam(), *key1-10(), *weight(),\n@keysort=No, @keytol=0.00001, @pcntiles=0, @sortout=1, @print=2\n$0"
+    },
+    {
+      "name": "STKPAR",
+      "category": "Макро-команда",
+      "description": "Извлекает переменные подстановки и их значения из файла системного символьного формата.",
+      "syntax": "",
+      "insertText": "!STKPAR ${1}"
+    },
+    {
+      "name": "STKSAV",
+      "category": "Макро-команда",
+      "description": "Записывает переменные подстановки и их значения из файла системного символьного формата.",
+      "syntax": "",
+      "insertText": "!STKSAV ${1}"
+    },
+    {
+      "name": "SUBJOI",
+      "category": "Процесс",
+      "description": "Выполняет реляционное соединение подмножества двух входных файлов в выходной файл.",
+      "syntax": "!SUBJOI &in1(), &in2(), &out(), *key1(), *key2(), *key3(), *key4(), *key5(),\n*key6(), *key7(), *key8(), *key9(), *key10(), @keytol=0.00001",
+      "insertText": "!SUBJOI &in1(), &in2(), &out(), *key1(), *key2(), *key3(), *key4(), *key5(),\n*key6(), *key7(), *key8(), *key9(), *key10(), @keytol=0.00001\n$0"
+    },
+    {
+      "name": "SUBWVE",
+      "category": "Процесс",
+      "description": "Выполняет реляционное объединение подмножества двух входных файлов в выходной файл.",
+      "syntax": "!SUBWVE &in1(), &in2(), &out(), *key1(), *key2(), *key3(), *key4(), *key5(),\n*key6(), *key7(), *key8(), *key9(), *key10(), @keytol=0.00001",
+      "insertText": "!SUBWVE &in1(), &in2(), &out(), *key1(), *key2(), *key3(), *key4(), *key5(),\n*key6(), *key7(), *key8(), *key9(), *key10(), @keytol=0.00001\n$0"
+    },
+    {
+      "name": "SUDTTR",
+      "category": "Процесс",
+      "description": "Считывает системный файл SURPAC .DTM (SURPAC v1) и создает два связанных файла Datamine.",
+      "syntax": "!SUDTTR &wiretr(), &wirept(), @sid=-1",
+      "insertText": "!SUDTTR &wiretr(), &wirept(), @sid=-1\n$0"
+    },
+    {
+      "name": "SUPES2",
+      "category": "Процесс",
+      "description": "Запишите файл периметра DATAMINE в строковый файл SURPAC2.",
+      "syntax": "!SUPES2 &in(), *pvalue(PVALUE), *xp(XP), *yp(YP), *zp(ZP), *strbrk(), *d0(),\n*d1(), *d2()",
+      "insertText": "!SUPES2 &in(), *pvalue(PVALUE), *xp(XP), *yp(YP), *zp(ZP), *strbrk(), *d0(),\n*d1(), *d2()\n$0"
+    },
+    {
+      "name": "SUPEST",
+      "category": "Процесс",
+      "description": "Преобразует файл периметра Datamine в строковый файл SURPAC.",
+      "syntax": "!SUPEST &in(), *xp(XP), *yp(YP), *zp(ZP), *desc1(), *desc2(), *desc3(),\n@strno=0",
+      "insertText": "!SUPEST &in(), *xp(XP), *yp(YP), *zp(ZP), *desc1(), *desc2(), *desc3(),\n@strno=0\n$0"
+    },
+    {
+      "name": "SUPOOB",
+      "category": "Процесс",
+      "description": "Преобразует файл точек Datamine в файл наблюдений SURPAC (v1).",
+      "syntax": "!SUPOOB &in(), *ptn(), *xp(), *yp(), *zp(), *desc1(), *desc2(), *desc3()",
+      "insertText": "!SUPOOB &in(), *ptn(), *xp(), *yp(), *zp(), *desc1(), *desc2(), *desc3()\n$0"
+    },
+    {
+      "name": "SUPPCORR",
+      "category": "Процесс",
+      "description": "Реализует изменение модели поддержки как часть Uniform Conditioning.",
+      "syntax": "!SUPPCORR &samples(), &vgram(), &smusizes(), &infoeff(), &graph(), &stats(),\n@vrefnum=0, @discx=5, @discy=5, @discz=5, @normsill=0, @angle1/2/3=0,\n@axis 1/2/3=0",
+      "insertText": "!SUPPCORR &samples(), &vgram(), &smusizes(), &infoeff(), &graph(), &stats(),\n@vrefnum=0, @discx=5, @discy=5, @discz=5, @normsill=0, @angle1/2/3=0,\n@axis 1/2/3=0\n$0"
+    },
+    {
+      "name": "SURCAL",
+      "category": "Процесс",
+      "description": "Этот процесс вычисляет предварительные и/или скорректированные координаты всех наблюдаемых станций съемки, содержащиеся во входном файле сокращенных наблюдений, таких как выходные данные процесса SUROBS.",
+      "syntax": "!SURCAL &in(), &out(), @calctype=0, @angle=1, @recalc=0, @weight=0, @adjust=0,\n@ndec=2, @print=0",
+      "insertText": "!SURCAL &in(), &out(), @calctype=0, @angle=1, @recalc=0, @weight=0, @adjust=0,\n@ndec=2, @print=0\n$0"
+    },
+    {
+      "name": "SURFIP",
+      "category": "Процесс",
+      "description": "Интерполирует набор точечных данных в пару поверхностей, выраженных как подячейки в трехмерной модели с любым количеством ячеек в направлении Z.",
+      "syntax": "!SURFIP &proto(), &in(), &trend(), &perimin(), &model(), *x(), *y(), *upper(),\n*lower(), *label(), @radius=, @above=, @within=, @below=, @power=2, @minnop=5,\n@maxstep=, @splits=3, @print=, @option=, @1=0",
+      "insertText": "!SURFIP &proto(), &in(), &trend(), &perimin(), &model(), *x(), *y(), *upper(),\n*lower(), *label(), @radius=, @above=, @within=, @below=, @power=2, @minnop=5,\n@maxstep=, @splits=3, @print=, @option=, @1=0\n$0"
+    },
+    {
+      "name": "SURLOG",
+      "category": "Процесс",
+      "description": "SURLOG — это процесс ввода данных, который считывает системный файл символьного формата, содержащий записи геодезической информации и измерений, записанные на цифровой регистратор данных с помощью электронного геодезического оборудования.",
+      "syntax": "!SURLOG &FORMAT1(TOPCF),&OUT1(TOPCD)",
+      "insertText": "!SURLOG ${1}"
+    },
+    {
+      "name": "SUROBS",
+      "category": "Процесс",
+      "description": "SUROBS — это процесс, который уменьшает угол обзора и измерения расстояний.",
+      "syntax": "!SUROBS &header(), &observ(), &control(), &tol(), &out(), &error(), @angle=1,\n@vadmean=1, @errtype=1, @plane=, @factor=1, @refract=, @print=0",
+      "insertText": "!SUROBS &header(), &observ(), &control(), &tol(), &out(), &error(), @angle=1,\n@vadmean=1, @errtype=1, @plane=, @factor=1, @refract=, @print=0\n$0"
+    },
+    {
+      "name": "SURPOI",
+      "category": "Процесс",
+      "description": "Интерполяция верхних и/или нижних значений высот в файл двумерно определенных точек.",
+      "syntax": "!SURPOI &in(), &elev(), &trend(), &out(), *xin(), *yin(), @radius=, @power=2,\n@minnop=1",
+      "insertText": "!SURPOI &in(), &elev(), &trend(), &out(), *xin(), *yin(), @radius=, @power=2,\n@minnop=1\n$0"
+    },
+    {
+      "name": "SURTAC",
+      "category": "Процесс",
+      "description": "SURTAC — это процесс сокращения измерений при съемке.",
+      "syntax": "!SURTAC &control(), &in(), &attribut(), &pointou(), &segou(), *stype(),\n*svalue(), *station(), @obtype=1, @angle=1, @voffset=1, @period=, @pidstart=1,\n@pidincr=1, @pvstart=1, @pvincr=1, @plane=, @factor=1, @rocheck=0, @update=0",
+      "insertText": "!SURTAC &control(), &in(), &attribut(), &pointou(), &segou(), *stype(),\n*svalue(), *station(), @obtype=1, @angle=1, @voffset=1, @period=, @pidstart=1,\n@pidincr=1, @pvstart=1, @pvincr=1, @plane=, @factor=1, @rocheck=0, @update=0\n$0"
+    },
+    {
+      "name": "SURTRI",
+      "category": "Процесс",
+      "description": "Генерирует триангулированную цифровую модель местности на основе данных периметра, струны и/или точек с учетом дополнительных границ и ограничений края струны.",
+      "syntax": "!SURTRI &perimin(), &string(), &pointin(), &wiretr(), &wirept(), *xpt(), *ypt(),\n*zpt(), @surface=1, @boundary=0, @system=3, @dmax=, @maxlink=, @tol=, @cog=0,\n@errtrace=0, @hbratio=0.05, @maxpts=, @check=1",
+      "insertText": "!SURTRI &perimin(), &string(), &pointin(), &wiretr(), &wirept(), *xpt(), *ypt(),\n*zpt(), @surface=1, @boundary=0, @system=3, @dmax=, @maxlink=, @tol=, @cog=0,\n@errtrace=0, @hbratio=0.05, @maxpts=, @check=1\n$0"
+    },
+    {
+      "name": "SURVIG",
+      "category": "Процесс",
+      "description": "SURVIG — это интерактивный графический процесс, который позволяет геодезисту просматривать, редактировать, объединять и запрашивать базу данных съемочных точек и строковых данных, представляющих наземные и подземные горные работы.",
+      "syntax": "!SURVIG &pointin(), &segin(), &pointup(), &segup(), &section(), &profile(),\n&pointou(), &segou(), &eval(), @period=, @iprcol=5, @isccol=7, @addpoint=500,\n@coortyp=0, @loxorig=0, @loyorig=0, @lozorig=0",
+      "insertText": "!SURVIG &pointin(), &segin(), &pointup(), &segup(), &section(), &profile(),\n&pointou(), &segou(), &eval(), @period=, @iprcol=5, @isccol=7, @addpoint=500,\n@coortyp=0, @loxorig=0, @loyorig=0, @lozorig=0\n$0"
+    },
+    {
+      "name": "SURVIN",
+      "category": "Процесс",
+      "description": "SURVIN — это процесс преобразования формата данных.",
+      "syntax": "!SURVIN &perimin(), &pointou(), &segou(), @period=, @tol=0.1, @ptype=1,\n@pcode=1001, @p=1, @psymbol=92, @psymsze=1.5",
+      "insertText": "!SURVIN &perimin(), &pointou(), &segou(), @period=, @tol=0.1, @ptype=1,\n@pcode=1001, @p=1, @psymbol=92, @psymsze=1.5\n$0"
+    },
+    {
+      "name": "SURVOU",
+      "category": "Процесс",
+      "description": "SURVOU — это процесс преобразования формата данных.",
+      "syntax": "!SURVOU &pointin(), &segin(), &perimou(), &pointou()",
+      "insertText": "!SURVOU &pointin(), &segin(), &perimou(), &pointou()\n$0"
+    },
+    {
+      "name": "SUSTP2",
+      "category": "Процесс",
+      "description": "Создайте файл периметра из строкового файла SURPAC2.",
+      "syntax": "!SUSTP2 &out(), @direct=1",
+      "insertText": "!SUSTP2 &out(), @direct=1\n$0"
+    },
+    {
+      "name": "SUSTPE",
+      "category": "Процесс",
+      "description": "Импортирует файл строк SURPAC (предполагается, что это закрытые периметры, но только в том случае, если последняя и первая точки SURPAC дублируются) в файл периметра Datamine.",
+      "syntax": "!SUSTPE &out(), @direct=1",
+      "insertText": "!SUSTPE &out(), @direct=1\n$0"
+    },
+    {
+      "name": "SWATHPLT",
+      "category": "Процесс",
+      "description": "В результате этого процесса создаются файлы данных, которые подходят для автоматического создания диаграмм полосы обзора в Studio или Excel.",
+      "syntax": "!SWATHPLT &model(), &sample(), &swath1(), &swath2(), &swathstr(), &swath_tr(),\n&swath_pt(), *zonefld(), *samplex(), *sampley(), *samplez(), *grade1(),\n*grade2-10(), *sgrade1 - 10(), *density(), *dcweight(), @directn=1, @width=50,\n@zoneval=, @allzones=0, @allznval=9999999, @density=1, @csvout1=0, @csvout2=0,\n@excel=0, @angle1/2/3=0, @rotaxis1=3, @rotaxis2=1, @rotaxis3=3",
+      "insertText": "!SWATHPLT &model(), &sample(), &swath1(), &swath2(), &swathstr(), &swath_tr(),\n&swath_pt(), *zonefld(), *samplex(), *sampley(), *samplez(), *grade1(),\n*grade2-10(), *sgrade1 - 10(), *density(), *dcweight(), @directn=1, @width=50,\n@zoneval=, @allzones=0, @allznval=9999999, @density=1, @csvout1=0, @csvout2=0,\n@excel=0, @angle1/2/3=0, @rotaxis1=3, @rotaxis2=1, @rotaxis3=3\n$0"
+    },
+    {
+      "name": "SYSFILE",
+      "category": "Макро-команда",
+      "description": "Проверяет, существует ли системный файл.",
+      "syntax": "",
+      "insertText": "!SYSFILE ${1}"
+    },
+    {
+      "name": "SYSPAR",
+      "category": "Процесс",
+      "description": "Отображает системные параметры приложения.",
+      "syntax": "",
+      "insertText": "!SYSPAR ${1}"
+    },
+    {
+      "name": "TABRES",
+      "category": "Процесс",
+      "description": "Создает резервные таблицы из файла результатов, созданного другими процессами (например, MODRES.) или интерактивной оценки блочной модели или скважин с использованием периметров или каркасов.",
+      "syntax": "!TABRES &results(), @print=0",
+      "insertText": "!TABRES &results(), @print=0\n$0"
+    },
+    {
+      "name": "TBLIN",
+      "category": "Процесс",
+      "description": "Процесс ввода данных в виде «плоского файла», управляемый таблицей.",
+      "syntax": "!TBLIN &exdef(), &filter(), &protodd(), &fieldlst(), &out(), &error(),\n@layout=1, @delim=, @fs=, @skiphd=0, @findpg=0, @eod=, @trace=0",
+      "insertText": "!TBLIN &exdef(), &filter(), &protodd(), &fieldlst(), &out(), &error(),\n@layout=1, @delim=, @fs=, @skiphd=0, @findpg=0, @eod=, @trace=0\n$0"
+    },
+    {
+      "name": "TDIN",
+      "category": "Процесс",
+      "description": "Процессы TDOUT и TDIN обеспечивают интерфейс между вашим приложением и автономной программой Whittle THREE-D для оптимизации карьера.",
+      "syntax": "!TDIN &out()",
+      "insertText": "!TDIN &out()\n$0"
+    },
+    {
+      "name": "TDOUT",
+      "category": "Процесс",
+      "description": "Процессы TDOUT и TDIN обеспечивают интерфейс между вашим приложением и автономной программой Whittle THREE-D для оптимизации карьера.",
+      "syntax": "!TDOUT &in(), *value(), *zone(), @vdefault=0.0, @format=0",
+      "insertText": "!TDOUT &in(), *value(), *zone(), @vdefault=0.0, @format=0\n$0"
+    },
+    {
+      "name": "TERPLT",
+      "category": "Процесс",
+      "description": "Создает троичную (треугольную) диаграмму с дополнительным выводом таблицы значений данных.",
+      "syntax": "!TERPLT &in(), *f1(), *f2(), *f3(), @plot=0, @print=0",
+      "insertText": "!TERPLT &in(), *f1(), *f2(), *f3(), @plot=0, @print=0\n$0"
+    },
+    {
+      "name": "TONGRAD",
+      "category": "Процесс",
+      "description": "В ходе этого процесса рассчитывается объем, тоннаж и содержание до 20 заданных полей содержания.",
+      "syntax": "!TONGRAD &in(), &out(), &csvout(), &tgcumtiv(), *key1-20(), *orefrac(),\n*density(DENSITY), *f1-20(), *addf1-10(DENSITY), @factor=1, @trename=0,\n@setabsnt=0, @density=1, @column=0, @row=0, @bench=0, @cogstep=0,\n@keytol=0.00001, @excel=0",
+      "insertText": "!TONGRAD &in(), &out(), &csvout(), &tgcumtiv(), *key1-20(), *orefrac(),\n*density(DENSITY), *f1-20(), *addf1-10(DENSITY), @factor=1, @trename=0,\n@setabsnt=0, @density=1, @column=0, @row=0, @bench=0, @cogstep=0,\n@keytol=0.00001, @excel=0\n$0"
+    },
+    {
+      "name": "TRANSCO",
+      "category": "Процесс",
+      "description": "Преобразование координат из одной системы координат в другую.",
+      "syntax": "!TRANSCO &in(), &out(), *x/y/z(), @normal=1",
+      "insertText": "!TRANSCO &in(), &out(), *x/y/z(), @normal=1\n$0"
+    },
+    {
+      "name": "TREND",
+      "category": "Процесс",
+      "description": "Соответствует поверхности полиномиального тренда набору данных.",
+      "syntax": "!TREND &in(), &out(), *x(), *y(), *value(), @order=1, @print=0, @select=1",
+      "insertText": "!TREND &in(), &out(), *x(), *y(), *value(), @order=1, @print=0, @select=1\n$0"
+    },
+    {
+      "name": "TRICON",
+      "category": "Процесс",
+      "description": "Генерирует контуры непосредственно из неравномерно разбросанных точек данных или из триангулированной цифровой модели местности, созданной TRIANR.",
+      "syntax": "!TRICON &in(), &wirept(), &wiretr(), &proto(), &plot(), *x(), *y(), *value(),\n@vmin=, @vmax=, @cint=, @dmax=, @surface=+1, @optimise=0, @boundary=,\n@dupelim=0, @tol=0.00001, @ndp=0, @charsize=3, @aspratio=0.9, @append=0, @xmin=,\n@xmax=, @ymin=, @ymax=, @xscale=, @yscale=",
+      "insertText": "!TRICON &in(), &wirept(), &wiretr(), &proto(), &plot(), *x(), *y(), *value(),\n@vmin=, @vmax=, @cint=, @dmax=, @surface=+1, @optimise=0, @boundary=,\n@dupelim=0, @tol=0.00001, @ndp=0, @charsize=3, @aspratio=0.9, @append=0, @xmin=,\n@xmax=, @ymin=, @ymax=, @xscale=, @yscale=\n$0"
+    },
+    {
+      "name": "TRIFIL",
+      "category": "Процесс",
+      "description": "Создает модель ячеек/субъячей Datamine на основе триангулированного (каркасного) определения, твердотельной модели или цифровой модели местности, с точным сохранением замкнутого объема.",
+      "syntax": "!TRIFIL &proto(), &wiretr(), &wirept(), &perimin(), &model(), *zone(),\n@modltype=, @option=, @1=, @2=, @3=, @4=, @5=, @6=1, @zone=, @maxdip=0,\n@splits=3, @plane='XY', @xsubcell=1, @ysubcell=1, @zsubcell=1, @pvalue=,\n@resol=0, @checkrot=0, @autosort=0",
+      "insertText": "!TRIFIL &proto(), &wiretr(), &wirept(), &perimin(), &model(), *zone(),\n@modltype=, @option=, @1=, @2=, @3=, @4=, @5=, @6=1, @zone=, @maxdip=0,\n@splits=3, @plane='XY', @xsubcell=1, @ysubcell=1, @zsubcell=1, @pvalue=,\n@resol=0, @checkrot=0, @autosort=0\n$0"
+    },
+    {
+      "name": "TRIPOI",
+      "category": "Процесс",
+      "description": "Точка (X,Y) пересечения отметок с каркасом поверхности.",
+      "syntax": "!TRIPOI &in(), &wiretr(), &wirept(), &out(), *x(), *y(), *z(), @keep=0",
+      "insertText": "!TRIPOI &in(), &wiretr(), &wirept(), &out(), *x(), *y(), *z(), @keep=0\n$0"
+    },
+    {
+      "name": "TRIVAL",
+      "category": "Процесс",
+      "description": "Оценивает стандартную блочную модель Datamine по сравнению с триангулированной каркасной моделью, сообщая о содержимом замкнутых каркасов или резервах ниже или выше каркасного каркаса с одной поверхностью (цифровая модель местности).",
+      "syntax": "!TRIVAL &modeli(), &wiretr(), &wirept(), &results(), &modelo(), *zone(),\n@density=, @fullcell=0, @mine=0, @plane=\"XY\", @incrment=0, @modltype=0,\n@chkovlap=0, @checkrot=0, @nosid=0, @print=0",
+      "insertText": "!TRIVAL &modeli(), &wiretr(), &wirept(), &results(), &modelo(), *zone(),\n@density=, @fullcell=0, @mine=0, @plane=\"XY\", @incrment=0, @modltype=0,\n@chkovlap=0, @checkrot=0, @nosid=0, @print=0\n$0"
+    },
+    {
+      "name": "TRIVOL",
+      "category": "Процесс",
+      "description": "Объем отчетов и другая статистика каркасной модели.",
+      "syntax": "!TRIVOL &wiretr(), &wirept(), &perimin(), &out(), *zone(), @zbase=, @nosid=1,\n@dtm=1",
+      "insertText": "!TRIVOL &wiretr(), &wirept(), &perimin(), &out(), *zone(), @zbase=, @nosid=1,\n@dtm=1\n$0"
+    },
+    {
+      "name": "TRUETHK",
+      "category": "Процесс",
+      "description": "Для таблитчатых рудных тел на основе набора статических данных образцов буровых скважин обычно создаются композиты по определенным границам руды.",
+      "syntax": "!TRUETHK &in(), &out(), @dip=0, @dipdirn=0",
+      "insertText": "!TRUETHK &in(), &out(), @dip=0, @dipdirn=0\n$0"
+    },
+    {
+      "name": "UNFOLD",
+      "category": "Процесс",
+      "description": "Преобразует набор данных X,Y,Z в развернутую систему координат [UCS], определенную стратифицированной геологической единицей.",
+      "syntax": "!UNFOLD &out(), &quads(), *x(), *y(), *z(), *section(), *boundary(), *wstag(),\n*bstag(), *tag(), *unitname(), *hangwall(), *footwall(), *ucsa(), *ucsb(),\n*ucsc(), @linkmode=, @option=, @0=, @1=, @2=, @3=3, @ucsamode=2, @ucsbmode=3,\n@ucscmode=2, @plane=1, @hangid=, @footid=, @unitid=, @tolrnc=0, @ucsalimt=,\n@option=, @1=, @2=, @3=, @4=1, @orgtag=",
+      "insertText": "!UNFOLD &out(), &quads(), *x(), *y(), *z(), *section(), *boundary(), *wstag(),\n*bstag(), *tag(), *unitname(), *hangwall(), *footwall(), *ucsa(), *ucsb(),\n*ucsc(), @linkmode=, @option=, @0=, @1=, @2=, @3=3, @ucsamode=2, @ucsbmode=3,\n@ucscmode=2, @plane=1, @hangid=, @footid=, @unitid=, @tolrnc=0, @ucsalimt=,\n@option=, @1=, @2=, @3=, @4=1, @orgtag=\n$0"
+    },
+    {
+      "name": "UNIFCOND",
+      "category": "Процесс",
+      "description": "Выполняет процесс равномерного кондиционирования (UC).",
+      "syntax": "!UNIFCOND &samples(), &vgram(), &infoeff(), &panmodel(), &cutoff(), &ucmodel(),\n*grade(), *weight(), *kriging(), *dispvar(), *errcode(), @vrefnum=0, @discx=5,\n@discy=5, @discz=5, @normsill=0, @classes=1, @cutmin=0, @cutint=10, @cutnum=10,\n@numsmux=1, @numsmuy=1, @numsmuz=1, @gaout=1",
+      "insertText": "!UNIFCOND &samples(), &vgram(), &infoeff(), &panmodel(), &cutoff(), &ucmodel(),\n*grade(), *weight(), *kriging(), *dispvar(), *errcode(), @vrefnum=0, @discx=5,\n@discy=5, @discz=5, @normsill=0, @classes=1, @cutmin=0, @cutint=10, @cutnum=10,\n@numsmux=1, @numsmuy=1, @numsmuz=1, @gaout=1\n$0"
+    },
+    {
+      "name": "UNLINK",
+      "category": "Процесс",
+      "description": "Отвязывает двоичный файл Datamine от текущего проекта.",
+      "syntax": "!UNLINK &in()",
+      "insertText": "!UNLINK &in()\n$0"
+    },
+    {
+      "name": "VALIDA",
+      "category": "Процесс",
+      "description": "Проверяет соответствие полей друг другу в файле Datamine.",
+      "syntax": "!VALIDA &in(), &out()",
+      "insertText": "!VALIDA &in(), &out()\n$0"
+    },
+    {
+      "name": "VARFIT",
+      "category": "Процесс",
+      "description": "Этот процесс позволяет отображать экспериментальные вариограммы, созданные в процессе VGRAM, и подгонять к ним модель с помощью интерактивной графики.",
+      "syntax": "!VARFIT &in(), &out(), *ave.dist(AVE.DIST), *vgram(VGRAM), *key(), *azi(AZI),\n*dip(DIP)",
+      "insertText": "!VARFIT &in(), &out(), *ave.dist(AVE.DIST), *vgram(VGRAM), *key(), *azi(AZI),\n*dip(DIP)\n$0"
+    },
+    {
+      "name": "VARINIT",
+      "category": "Макро-команда",
+      "description": "Инициализирует количество переменных подстановки равным нулю для текущего макроуровня. Сопутствующие темы и мероприятия: VARLOAD VARSAVE",
+      "syntax": "",
+      "insertText": "!VARINIT ${1}"
+    },
+    {
+      "name": "VARLOAD",
+      "category": "Макро-команда",
+      "description": "Считывает переменные подстановки из файла.",
+      "syntax": "!VARLOAD <file>[,@MERGE=<merge>] [,@DESC=$dname#][ ,$name# ...] | !varload \\Studio 3\\projects\\$proj, merge=1,",
+      "insertText": "!VARLOAD ${1:file}[,@MERGE=${2:merge}] [,@DESC=$dname#][ ,$name# ...]"
+    },
+    {
+      "name": "VARSAVE",
+      "category": "Макро-команда",
+      "description": "Сохраняет или объединяет переменные подстановки в файл. VARSAVE (по умолчанию) сохраняет все переменные подстановки, но позволяет сохранять или объединять в файл только именованный набор переменных.",
+      "syntax": "!VARSAVE <file>[,@MERGE=<merge>] [,@DESC=<description>][ ,$name# ...]",
+      "insertText": "!VARSAVE ${1:file}[,@MERGE=${2:merge}] [,@DESC=${3:description}][ ,$name# ...]"
+    },
+    {
+      "name": "VCONTOUR",
+      "category": "Процесс",
+      "description": "Процесс VCONTOUR создает контурный график вариограммы.",
+      "syntax": "!VCONTOUR &in(), &out()",
+      "insertText": "!VCONTOUR &in(), &out()\n$0"
+    },
+    {
+      "name": "VER",
+      "category": "Процесс",
+      "description": "Отображает текущую версию Studio и номер сборки на панели управления командами, а также, при необходимости, историю обновлений версий.",
+      "syntax": "",
+      "insertText": "!VER ${1}"
+    },
+    {
+      "name": "VGM3DMAP",
+      "category": "Процесс",
+      "description": "Интерполируйте экспериментальные значения вариограммы на трехмерную карту (представленную блочной моделью).",
+      "syntax": "!VGM3DMAP &samples(), &3dmap(), &vgram(), *xpt/ypt/zpt(XPT/YPT/ZPT), *g1-20(),\n@nblocks=40, @maxlag=, @nlags=25, @nangles=9, @gridmode=0, @disc=3, @minsamp=1,\n@optsamp=50, @searchlf=2, @search2f=1, @search3f=1, @invdistp=1",
+      "insertText": "!VGM3DMAP &samples(), &3dmap(), &vgram(), *xpt/ypt/zpt(XPT/YPT/ZPT), *g1-20(),\n@nblocks=40, @maxlag=, @nlags=25, @nangles=9, @gridmode=0, @disc=3, @minsamp=1,\n@optsamp=50, @searchlf=2, @search2f=1, @search3f=1, @invdistp=1\n$0"
+    },
+    {
+      "name": "VGRAM",
+      "category": "Процесс",
+      "description": "В ходе этого процесса рассчитываются вариограммы и перекрестные вариограммы для диапазона азимутов и направлений падения.",
+      "syntax": "!VGRAM &in(), &cutoff(), &out(), &pairsout(), *x(X), *y(Y), *z(Z), *f1-30(),\n*key1-5(), *bhid(), @lag=, @lagtol=, @nlags=25, @nsublag=0, @nlags1=0, @azi=0,\n@horang=90, @horinc=0, @numhor=1, @dip=0, @verang=90, @verinc=0, @numver=1,\n@cylrad=0, @allkeys=, @option=, @0=, @1=0, @keymeth=, @option=, @1=, @2=, @3=1,\n@downhole=1, @keytol=0.00001, @crossvar=0, @indstep=0, @indmin=0, @indnum=0,\n@nested=, @option=, @0=, @1=, @2=0, @angle1=0, @axis1=3, @angle2=0, @axis2=1,\n@angle3=0, @axis3=3, @logcon=0.001, @addcon=0, @laymeth=0, @spacing=100",
+      "insertText": "!VGRAM &in(), &cutoff(), &out(), &pairsout(), *x(X), *y(Y), *z(Z), *f1-30(),\n*key1-5(), *bhid(), @lag=, @lagtol=, @nlags=25, @nsublag=0, @nlags1=0, @azi=0,\n@horang=90, @horinc=0, @numhor=1, @dip=0, @verang=90, @verinc=0, @numver=1,\n@cylrad=0, @allkeys=, @option=, @0=, @1=0, @keymeth=, @option=, @1=, @2=, @3=1,\n@downhole=1, @keytol=0.00001, @crossvar=0, @indstep=0, @indmin=0, @indnum=0,\n@nested=, @option=, @0=, @1=, @2=0, @angle1=0, @axis1=3, @angle2=0, @axis2=1,\n@angle3=0, @axis3=3, @logcon=0.001, @addcon=0, @laymeth=0, @spacing=100\n$0"
+    },
+    {
+      "name": "WEAVE",
+      "category": "Процесс",
+      "description": "Объединяет два отсортированных файла по назначенным ключевым полям. Соответствующие поля ввода и все записи выводятся.",
+      "syntax": "!WEAVE &in1(), &in2(), &out(), *key1(), *key2(), *key3(), *key4(), *key5(),\n*key6(), *key7(), *key8(), *key9(), *key10(), @keytol=0.00001",
+      "insertText": "!WEAVE &in1(), &in2(), &out(), *key1(), *key2(), *key3(), *key4(), *key5(),\n*key6(), *key7(), *key8(), *key9(), *key10(), @keytol=0.00001\n$0"
+    },
+    {
+      "name": "WEDGEVOL",
+      "category": "Процесс",
+      "description": "Этот процесс оценивает объем клина, пределы которого определяются двумя или тремя ЦМР или каркасными поверхностями.",
+      "syntax": "!WEDGEVOL &wiretr1(), &wirept1(), &wiretr2(), &wirept2(), &wiretr3(),\n&wirept3(), &proto(), &modelou(), &results(), @sftype1=1, @sftype2=, @sftype3=2,\n@density=1, @splits=0, @zmin=-9999999, @zmax=9999999",
+      "insertText": "!WEDGEVOL &wiretr1(), &wirept1(), &wiretr2(), &wirept2(), &wiretr3(),\n&wirept3(), &proto(), &modelou(), &results(), @sftype1=1, @sftype2=, @sftype3=2,\n@density=1, @splits=0, @zmin=-9999999, @zmax=9999999\n$0"
+    },
+    {
+      "name": "WFCODE",
+      "category": "Процесс",
+      "description": "WFCODE кодирует точки в файле, ограниченные одним или несколькими каркасами.",
+      "syntax": "!WFCODE &points(), &wiretr(), &wirept(), &perimin(), &out(), *x(), *y(), *z(),\n*zone(), *attrib1(), *attrib2(), *attrib3(), *attrib4(), @code=3, @allpts=0,\n@setabsnt=0, @exclude=0, @toleranc=0, @checkrot=1, @outside=0",
+      "insertText": "!WFCODE &points(), &wiretr(), &wirept(), &perimin(), &out(), *x(), *y(), *z(),\n*zone(), *attrib1(), *attrib2(), *attrib3(), *attrib4(), @code=3, @allpts=0,\n@setabsnt=0, @exclude=0, @toleranc=0, @checkrot=1, @outside=0\n$0"
+    },
+    {
+      "name": "WFEXPND",
+      "category": "Процесс",
+      "description": "В результате этого процесса создается копия исходного каркаса, в которой каждый треугольник сдвинут наружу (или внутрь) на заданное расстояние.",
+      "syntax": "!WFEXPND &intr(), &inpt(), &outtr(), &outpt(), @distance=, @toleranc=,\n@surfblnd=1",
+      "insertText": "!WFEXPND &intr(), &inpt(), &outtr(), &outpt(), @distance=, @toleranc=,\n@surfblnd=1\n$0"
+    },
+    {
+      "name": "WFTREND",
+      "category": "Процесс",
+      "description": "В результате этого процесса создается каркасная поверхность ЦМР, которую можно расширить за пределы данных на указанное расстояние с помощью плоской поверхности тренда.",
+      "syntax": "!WFTREND &pointin(), &wiretr(), &wirept(), &pointou(), *xpt(XPT), *ypt(YPT),\n*zpt(ZPT), @extn=, @gridinc=, @tr=0, @1=1, @2=",
+      "insertText": "!WFTREND &pointin(), &wiretr(), &wirept(), &pointou(), *xpt(XPT), *ypt(YPT),\n*zpt(ZPT), @extn=, @gridinc=, @tr=0, @1=1, @2=\n$0"
+    },
+    {
+      "name": "WIREFILL",
+      "category": "Процесс",
+      "description": "Этот процесс генерирует блочную модель из каркасной модели.",
+      "syntax": "!WIREFILL &proto(), &wiretr(), &wirept(), &model(), *zone(), @zcode=1,\n@wiretype=1, @cellxmin=2.5, @cellxmax=10, @cellymin=2.5, @cellymax=10,\n@cellzmin=2.5, @cellzmax=10, @checkrot=0",
+      "insertText": "!WIREFILL &proto(), &wiretr(), &wirept(), &model(), *zone(), @zcode=1,\n@wiretype=1, @cellxmin=2.5, @cellxmax=10, @cellymin=2.5, @cellymax=10,\n@cellzmin=2.5, @cellzmax=10, @checkrot=0\n$0"
+    },
+    {
+      "name": "WIREPE",
+      "category": "Процесс",
+      "description": "Каркас «Сечение» для создания периметров.",
+      "syntax": "!WIREPE &wiretr(), &wirept(), &section(), &perimout(), *attrib1(), *attrib2(),\n*attrib3(), *attrib4(), @xincr=, @yincr=, @zincr=, @pincr=, @azincr=, @dipincr=",
+      "insertText": "!WIREPE &wiretr(), &wirept(), &section(), &perimout(), *attrib1(), *attrib2(),\n*attrib3(), *attrib4(), @xincr=, @yincr=, @zincr=, @pincr=, @azincr=, @dipincr=\n$0"
+    },
+    {
+      "name": "XRUN",
+      "category": "Процесс",
+      "description": "Запустите макрос.",
+      "syntax": "!>>xrun m,$1='13.2' SYSFILE>mymac.mac",
+      "insertText": "!XRUN ${1}"
+    },
+    {
+      "name": "XVALID",
+      "category": "Процесс",
+      "description": "Этот процесс предназначен для оказания помощи в выборе параметров для оценки оценок с использованием метода перекрестной проверки.",
+      "syntax": "!XVALID &in(), &srcparm(), &estparm(), &vmodparm(), &vgram(), &xvsamps(),\n&xvstats(), &sampout(), *x(), *y(), *z(), *zone1_f(), *zone2_f(), *key(),\n*length_f(), *dens_f(), @sminfac=0.0001, @print=, @option=, @0=, @1=0",
+      "insertText": "!XVALID &in(), &srcparm(), &estparm(), &vmodparm(), &vgram(), &xvsamps(),\n&xvstats(), &sampout(), *x(), *y(), *z(), *zone1_f(), *zone2_f(), *key(),\n*length_f(), *dens_f(), @sminfac=0.0001, @print=, @option=, @0=, @1=0\n$0"
+    }
+  ]
+}

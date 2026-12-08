@@ -1,0 +1,92 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "DataMine Macro",
+  "scopeName": "source.datamine",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#variables" },
+    { "include": "#numbers" },
+    { "include": "#commands" },
+    { "include": "#operators" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "match": "^\\s*###.*$",
+          "name": "comment.line.hash.datamine"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "begin": "\"",
+          "end": "\"",
+          "name": "string.quoted.double.datamine"
+        }
+      ]
+    },
+    "variables": {
+      "patterns": [
+        {
+          "match": "\\*[A-Za-z_][A-Za-z0-9_]*(?=[ \\t]*\\()",
+          "name": "variable.other.field.datamine"
+        },
+        {
+          "match": "@[A-Za-z_][A-Za-z0-9_]*",
+          "name": "variable.other.parameter.datamine"
+        },
+        {
+          "match": "&[A-Za-z_][A-Za-z0-9_]*",
+          "name": "variable.other.handle.datamine"
+        },
+        {
+          "match": "\\$[A-Za-z_][A-Za-z0-9_]*#",
+          "name": "variable.other.macro.datamine"
+        },
+        {
+          "match": "\\$[A-Za-z_][A-Za-z0-9_]*",
+          "name": "variable.other.datamine"
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "match": "(?<![A-Za-z0-9_])[+-]?\\d+(?:\\.\\d+)?",
+          "name": "constant.numeric.datamine"
+        }
+      ]
+    },
+    "commands": {
+      "patterns": [
+        {
+          "match": "(?i)!(START|END|ENDMAC|ENDMACRO|EXIT|RETURN|STOP|PAUSE|REM|MESSAGE|MSG|ERROR|PRINT|PRT)\\b",
+          "name": "keyword.control.datamine"
+        },
+        {
+          "match": "(?i)!(IF|THEN|ELSEIF|ELSE|ENDIF|DO|ENDDO|LOOP|ENDLOOP|FOR|ENDFOR|WHILE|ENDWHILE|REPEAT|UNTIL|GOTO|LABEL|SWITCH|CASE|ENDSWITCH|CALL|RUN|SUB|ENDSUB|MACRO)\\b",
+          "name": "keyword.control.flow.datamine"
+        },
+        {
+          "match": "(?i)!(IN|IN2|INL|OUT|OUT2|OPEN|CLOSE|TYPE|LET|SET|SET2|GET|PUT|LIST|DIR)\\b",
+          "name": "keyword.other.io.datamine"
+        },
+        {
+          "match": "![A-Za-z][A-Za-z0-9_-]*",
+          "name": "keyword.other.command.datamine"
+        }
+      ]
+    },
+    "operators": {
+      "patterns": [
+        {
+          "match": "(==|!=|<>|<=|>=|=|<|>|\\+|\\-|\\*|/|\\bAND\\b|\\bOR\\b|\\bNOT\\b)",
+          "name": "keyword.operator.datamine"
+        }
+      ]
+    }
+  }
+}

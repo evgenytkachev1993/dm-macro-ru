@@ -1,0 +1,29 @@
+### Пример макроса DataMine для проверки подсветки и автодополнения.
+### Откройте этот файл в окне Extension Development Host.
+
+!START sample
+
+### Объявление и инициализация переменных
+!LET @i = 1
+!SET @total, 0
+
+### Условие
+!IF @i > 0 !THEN
+    !MESSAGE "Значение положительное"
+!ELSE
+    !MESSAGE "Значение не положительное"
+!ENDIF
+
+### Цикл
+!DO @i,1,10
+    !LET @total = @total + @i
+!ENDDO
+
+### Работа с данными (примеры команд)
+!IN "input.dmx"
+!SEL @total > 100
+!COPY "input.dmx","output.dmx"
+!OUT "report.txt"
+!MESSAGE "Итог: @total"
+
+!END

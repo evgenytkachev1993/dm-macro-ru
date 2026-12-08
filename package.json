@@ -1,0 +1,110 @@
+{
+  "name": "dm-macro-ru",
+  "displayName": "DataMine Macro (RU)",
+  "description": "Подсветка синтаксиса, сниппеты и IntelliSense (рус.) для макросов DataMine (.mac).",
+  "version": "0.6.9",
+  "publisher": "tkachev",
+  "author": "Ткачёв Е.А., 2026",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#282C34",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Snippets"
+  ],
+  "keywords": [
+    "datamine",
+    "datamine studio",
+    "macro",
+    "mac",
+    "mining",
+    "Ткачёв"
+  ],
+  "activationEvents": [
+    "onLanguage:datamine",
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true,
+      "description": "Только подсветка синтаксиса, автодополнение и шаблоны; код рабочей области не выполняется."
+    }
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "datamine",
+        "aliases": [
+          "DataMine Macro",
+          "datamine"
+        ],
+        "extensions": [
+          ".mac"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "datamine",
+        "scopeName": "source.datamine",
+        "path": "./syntaxes/datamine.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "datamine",
+        "path": "./snippets/datamine.json"
+      }
+    ],
+    "configuration": {
+      "title": "DataMine Macro (RU)",
+      "properties": {
+        "dm-macro-ru.linting.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Включить линтер макросов DataMine."
+        },
+        "dm-macro-ru.linting.maxLineLength": {
+          "type": "number",
+          "default": 80,
+          "minimum": 1,
+          "description": "Максимальная длина строки (лимит Datamine — 80). Строки-комментарии ### не проверяются."
+        }
+      }
+    },
+    "configurationDefaults": {
+      "editor.tokenColorCustomizations": {
+        "textMateRules": [
+          {
+            "scope": "variable.other.field.datamine",
+            "settings": { "foreground": "#98C379" }
+          },
+          {
+            "scope": "variable.other.parameter.datamine",
+            "settings": { "foreground": "#E5C07B" }
+          },
+          {
+            "scope": "variable.other.macro.datamine",
+            "settings": { "foreground": "#C678DD" }
+          },
+          {
+            "scope": "variable.other.handle.datamine",
+            "settings": { "foreground": "#56B6C2" }
+          }
+        ]
+      }
+    }
+  },
+  "scripts": {
+    "package": "vsce package",
+    "publish": "vsce publish"
+  }
+}

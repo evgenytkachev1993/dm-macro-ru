@@ -1,0 +1,155 @@
+{
+  "Macro skeleton": {
+    "prefix": "!start",
+    "body": [
+      "!START ${1:name}",
+      "",
+      "\t$0",
+      "",
+      "!END"
+    ],
+    "description": "Каркас макроса DataMine"
+  },
+  "If / Then / Endif": {
+    "prefix": "!if",
+    "body": [
+      "!IF ${1:condition} !THEN",
+      "\t$0",
+      "!ENDIF"
+    ],
+    "description": "Условная конструкция !IF ... !ENDIF"
+  },
+  "If / Else / Endif": {
+    "prefix": "!ifelse",
+    "body": [
+      "!IF ${1:condition} !THEN",
+      "\t${2:true}",
+      "!ELSE",
+      "\t$0",
+      "!ENDIF"
+    ],
+    "description": "Условие с ветвью !ELSE"
+  },
+  "Do loop": {
+    "prefix": "!do",
+    "body": [
+      "!DO ${1:@i},${2:1},${3:10}",
+      "\t$0",
+      "!ENDDO"
+    ],
+    "description": "Цикл !DO ... !ENDDO"
+  },
+  "While loop": {
+    "prefix": "!while",
+    "body": [
+      "!WHILE ${1:condition}",
+      "\t$0",
+      "!ENDWHILE"
+    ],
+    "description": "Цикл !WHILE ... !ENDWHILE"
+  },
+  "Let assignment": {
+    "prefix": "!let",
+    "body": [
+      "!LET ${1:@var}=${2:value}"
+    ],
+    "description": "Присвоить значение переменной"
+  },
+  "Set variable": {
+    "prefix": "!set",
+    "body": [
+      "!SET ${1:@var},${2:value}"
+    ],
+    "description": "Установить переменную"
+  },
+  "Message": {
+    "prefix": "!message",
+    "body": [
+      "!MESSAGE \"${1:text}\""
+    ],
+    "description": "Вывести сообщение"
+  },
+  "Comment": {
+    "prefix": "###",
+    "body": [
+      "### ${1:text}"
+    ],
+    "description": "Комментарий"
+  },
+  "Label": {
+    "prefix": "!label",
+    "body": [
+      "!LABEL ${1:name}"
+    ],
+    "description": "Метка для !GOTO"
+  },
+  "Goto": {
+    "prefix": "!goto",
+    "body": [
+      "!GOTO ${1:!LABEL}"
+    ],
+    "description": "Переход к метке"
+  },
+  "Subroutine": {
+    "prefix": "!sub",
+    "body": [
+      "!SUB ${1:name}",
+      "\t$0",
+      "!ENDSUB"
+    ],
+    "description": "Подпрограмма"
+  },
+  "Мастерпромод": {
+    "prefix": "промод",
+    "body": [
+      "###############################################################################",
+      "###                              Мастерпромод                               ###",
+      "###                         \\$INMOD# - входящая модель                       ###                                                                        ###",
+      "###                         \\$OUTMOD# - модель на выход                      ###",
+      "###############################################################################",
+      "",
+      "### смотрим список полей модели",
+      "!PICFLD   &IN(\\$INMOD#),",
+      "          &OUT(temp_promod_1),*FIELDNAM(FIELDNAM),@APPEND=0.0,@SORT=0.0",
+      "NUMERIC END",
+      "",
+      "### пишем правило для extra",
+      "!EXTRA    &IN(temp_promod_1),",
+      "          &OUT(temp_promod_2),@APPROX=0.0",
+      "          if(FIELDNAM==\"IJK\") delete() end",
+      "          if(FIELDNAM==\"XC\") delete() end",
+      "          if(FIELDNAM==\"YC\") delete() end",
+      "          if(FIELDNAM==\"ZC\") delete() end",
+      "          if(FIELDNAM==\"XINC\") delete() end",
+      "          if(FIELDNAM==\"YINC\") delete() end",
+      "          if(FIELDNAM==\"ZINC\") delete() end",
+      "          if(FIELDNAM==\"XMORIG\") delete() end",
+      "          if(FIELDNAM==\"YMORIG\") delete() end",
+      "          if(FIELDNAM==\"ZMORIG\") delete() end",
+      "          if(FIELDNAM==\"NX\") delete() end",
+      "          if(FIELDNAM==\"NY\") delete() end",
+      "          if(FIELDNAM==\"NZ\") delete() end",
+      "          GO",
+      "",
+      "!COPYNR   &IN(temp_promod_2),",
+      "          &OUT(temp_promod_3)",
+      "",
+      "!EXTRA    &IN(temp_promod_3),",
+      "          &OUT(temp_promod_4),@APPROX=0.0",
+      "          field1;a12 = \"*key\"",
+      "          field3;a12 = \"(\"",
+      "          field5;a12 = \"),\"",
+      "TEXT;a100=join(trim(field1),string(RECORDNO,0),trim(field3),trim(FIELDNAM),trim(field5))",
+      "          saveonly (TEXT)",
+      "          GO",
+      "",
+      "### усредняем только системные поля, не трогая пользовательские",
+      "",
+      "!PROMOD &in(\\$INMOD#),&out(\\$OUTMOD#),",
+      "!INCLUDE &FILE(temp_promod_4),",
+      "@DENSITY=1.0,@OVERLAP=2.0,@OPTIMISE=2.0,",
+      "@TOL=0.0001,@ACCURACY=0.001"
+    ],
+    "description": "Мастерпромод (из masterpromod.mac)"
+  }
+}
