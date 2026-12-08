@@ -1,6 +1,6 @@
 ﻿# DataMine Macro (RU)
 
-<img src="icon.png" alt="DataMine Macro (RU)" width="128" />
+<img src="https://raw.githubusercontent.com/evgenytkachev1993/dm-macro-ru/main/icon.png" alt="DataMine Macro (RU)" width="128" />
 
 Подсветка синтаксиса, автодополнение и сниппеты для макросов **DataMine Studio RM** (`.mac`) на русском языке.
 
@@ -56,11 +56,11 @@
 
 `!EXTRA`: `if` без `end`:
 
-![Линтер: if без end](images/lint-extra.png)
+![Линтер: if без end](https://raw.githubusercontent.com/evgenytkachev1993/dm-macro-ru/main/images/lint-extra.png)
 
 Имя макроса после `!START` длиннее 8 символов:
 
-![Линтер: длинное имя макроса](images/lint-macro-name.png)
+![Линтер: длинное имя макроса](https://raw.githubusercontent.com/evgenytkachev1993/dm-macro-ru/main/images/lint-macro-name.png)
 
 ---
 
@@ -68,15 +68,15 @@
 
 Подсветка синтаксиса:
 
-![Подсветка синтаксиса](images/screenshot-editor.png)
+![Подсветка синтаксиса](https://raw.githubusercontent.com/evgenytkachev1993/dm-macro-ru/main/images/screenshot-editor.png)
 
 Автодополнение с шаблонами команд:
 
-![Автодополнение](images/screenshot-completion.png)
+![Автодополнение](https://raw.githubusercontent.com/evgenytkachev1993/dm-macro-ru/main/images/screenshot-completion.png)
 
 Всплывающая подсказка (описание на русском):
 
-![Всплывающая подсказка](images/screenshot-hover.png)
+![Всплывающая подсказка](https://raw.githubusercontent.com/evgenytkachev1993/dm-macro-ru/main/images/screenshot-hover.png)
 
 ---
 
