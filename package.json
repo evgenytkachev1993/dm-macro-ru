@@ -2,7 +2,7 @@
   "name": "dm-macro-ru",
   "displayName": "DataMine Macro (RU)",
   "description": "Подсветка синтаксиса, сниппеты и IntelliSense (рус.) для макросов DataMine (.mac).",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "publisher": "tkachev",
   "author": "Ткачёв Е.А., 2026",
   "license": "MIT",

@@ -1195,7 +1195,7 @@
       "category": "Процесс",
       "description": "Разбивает модель ячейки/подячейки Datamine с использованием входного каркаса для создания новой модели, ограниченной каркасом.",
       "syntax": "!MODSPLIT &modelin(), &wiretr(), &wirept(), &modelout(), &fullmod(), *zone(),\n*mined(), *addf1 to addf9(), *avgf1 to avgf9(), *density(DENSITY), @modltype=1,\n@zone=0, @maxdip=0, @splits=3, @plane=XY, @xsubcell=1, @ysubcell=1, @zsubcell=1,\n@resol=0, @density=1, @defgrade=, @usezone=1, @tolernce=0.001",
-      "insertText": "!MODSPLIT &modelin(), &wiretr(), &wirept(), &modelout(), &fullmod(), *zone(),\n*mined(), *addf1 to addf9(), *avgf1 to avgf9(), *density(DENSITY), @modltype=1,\n@zone=0, @maxdip=0, @splits=3, @plane=XY, @xsubcell=1, @ysubcell=1, @zsubcell=1,\n@resol=0, @density=1, @defgrade=, @usezone=1, @tolernce=0.001\n$0"
+      "insertText": "!MODSPLIT &modelin(), &wiretr(), &wirept(), &modelout(), &fullmod(), *zone(),\n*mined(), *addf1(), *avgf1(), *density(DENSITY), @modltype=1,\n@zone=0, @maxdip=0, @splits=3, @plane=XY, @xsubcell=1, @ysubcell=1, @zsubcell=1,\n@resol=0, @density=1, @defgrade=, @usezone=1, @tolernce=0.001\n$0"
     },
     {
       "name": "MODTRA",
@@ -1473,7 +1473,7 @@
     {
       "name": "PLOTGR",
       "category": "Процесс",
-      "description": "Создает построенную сетку или набор линий под любым заданным пользователем углом к ​​осям X и Y графика.",
+      "description": "Создает построенную сетку или набор линий под любым заданным пользователем углом к   осям X и Y графика.",
       "syntax": "!PLOTGR &proto(), &plot(), @angle=, @x0=, @y0=, @xr0=, @yr0=, @xstart=, @xinc=,\n@xend=, @ystart=, @yinc=, @yend=, @ndec=, @factor=1, @noannot=, @option=, @1=0,\n@xoffset=, @yoffset=, @charsize=3, @aspratio=0.9, @append=0, @xmin=, @xmax=,\n@ymin=, @ymax=, @xscale=, @yscale=",
       "insertText": "!PLOTGR &proto(), &plot(), @angle=, @x0=, @y0=, @xr0=, @yr0=, @xstart=, @xinc=,\n@xend=, @ystart=, @yinc=, @yend=, @ndec=, @factor=1, @noannot=, @option=, @1=0,\n@xoffset=, @yoffset=, @charsize=3, @aspratio=0.9, @append=0, @xmin=, @xmax=,\n@ymin=, @ymax=, @xscale=, @yscale=\n$0"
     },
@@ -1629,7 +1629,7 @@
       "category": "Процесс",
       "description": "Процесс PROMOD «оптимизирует» блочную модель так, чтобы использовалось минимальное количество подячеек без потери точности.",
       "syntax": "!PROMOD &in(), &out(), &remnants(), *key1-20(), *density(), @density=1.0,\n@xincmin=, @yincmin=, @zincmin=, @overlap=0, @optimise=2, @tol=0.001,\n@accuracy=0.001, @print=0",
-      "insertText": "!PROMOD &in(), &out(), &remnants(), *key1-20(), *density(), @density=1.0,\n@xincmin=, @yincmin=, @zincmin=, @overlap=0, @optimise=2, @tol=0.001,\n@accuracy=0.001, @print=0\n$0"
+      "insertText": "!PROMOD &in(), &out(), &remnants(), *key1(), *density(), @density=1.0,\n@xincmin=, @yincmin=, @zincmin=, @overlap=0, @optimise=2, @tol=0.001,\n@accuracy=0.001, @print=0\n$0"
     },
     {
       "name": "PROMPT",
@@ -1844,7 +1844,7 @@
     {
       "name": "SCREND",
       "category": "Макро-команда",
-      "description": "",
+      "description": "Больше недоступно в продуктах Studio.",
       "syntax": "",
       "insertText": "!SCREND ${1}"
     },
@@ -1872,7 +1872,7 @@
     {
       "name": "SECDEF",
       "category": "Процесс",
-      "description": "Создает файл определения раздела.",
+      "description": "Создает файл определения разреза.",
       "syntax": "!SECDEF &out()",
       "insertText": "!SECDEF &out()\n$0"
     },
@@ -1971,8 +1971,8 @@
       "name": "SORTX",
       "category": "Процесс",
       "description": "Сортирует любой файл по возрастанию (или, опционально, по убыванию) ключевых полей.",
-      "syntax": "",
-      "insertText": "!SORTX ${1}"
+      "syntax": "!SORTX &in(), &out(), @order=1.0, @keysfrst=1.0, @roworder=1.0, @keytol=0.00001",
+      "insertText": "!SORTX &in(), &out(), @order=1.0, @keysfrst=1.0, @roworder=1.0, @keytol=0.00001\n$0"
     },
     {
       "name": "SPLAT",
@@ -2238,7 +2238,7 @@
       "category": "Процесс",
       "description": "В ходе этого процесса рассчитывается объем, тоннаж и содержание до 20 заданных полей содержания.",
       "syntax": "!TONGRAD &in(), &out(), &csvout(), &tgcumtiv(), *key1-20(), *orefrac(),\n*density(DENSITY), *f1-20(), *addf1-10(DENSITY), @factor=1, @trename=0,\n@setabsnt=0, @density=1, @column=0, @row=0, @bench=0, @cogstep=0,\n@keytol=0.00001, @excel=0",
-      "insertText": "!TONGRAD &in(), &out(), &csvout(), &tgcumtiv(), *key1-20(), *orefrac(),\n*density(DENSITY), *f1-20(), *addf1-10(DENSITY), @factor=1, @trename=0,\n@setabsnt=0, @density=1, @column=0, @row=0, @bench=0, @cogstep=0,\n@keytol=0.00001, @excel=0\n$0"
+      "insertText": "!TONGRAD &in(), &out(), &csvout(), &tgcumtiv(), *key1(), *orefrac(),\n*density(DENSITY), *f1(), *addf1(DENSITY), @factor=1, @trename=0,\n@setabsnt=0, @density=1, @column=0, @row=0, @bench=0, @cogstep=0,\n@keytol=0.00001, @excel=0\n$0"
     },
     {
       "name": "TRANSCO",
