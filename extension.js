@@ -21,6 +21,22 @@ function loadCommands(context) {
   }
 }
 
+/** Загружает описания функций/ключевых слов языка !EXTRA из data/extra.json. */
+function loadExtra(context) {
+  const file = path.join(context.extensionPath, 'data', 'extra.json');
+  try {
+    const json = JSON.parse(fs.readFileSync(file, 'utf8'));
+    const map = new Map();
+    for (const [name, info] of Object.entries(json)) {
+      map.set(String(name).toLowerCase(), info);
+    }
+    return map;
+  } catch (err) {
+    console.error('DataMine: не удалось прочитать data/extra.json', err);
+    return new Map();
+  }
+}
+
 // ???????????????????????????????????????????????????????????????????????????
 //  ЛИНТЕР
 // ???????????????????????????????????????????????????????????????????????????
@@ -162,14 +178,22 @@ function activate(context) {
   for (const c of commands) {
     byName.set(String(c.name).toLowerCase(), c);
   }
+  const extraByName = loadExtra(context);
 
-  // Тело заготовки «Мастерпромод» — вставляется по слову «промод»/«!промод».
-  let promodBody = null;
+  // Тела заготовок по кириллическим словам (кириллица не работает в wordPattern,
+  // поэтому используется собственный completion-провайдер).
+  const SNIPPET_TRIGGERS = [
+    { word: 'промод', key: 'Мастерпромод', detail: 'Мастерпромод' },
+    { word: 'верасити', key: 'Верасити', detail: 'Верасити' },
+  ];
+  const snippetBodies = {};
   try {
     const sp = path.join(context.extensionPath, 'snippets', 'datamine.json');
     const sj = JSON.parse(fs.readFileSync(sp, 'utf8'));
-    if (sj['Мастерпромод'] && Array.isArray(sj['Мастерпромод'].body)) {
-      promodBody = sj['Мастерпромод'].body.join('\n');
+    for (const t of SNIPPET_TRIGGERS) {
+      if (sj[t.key] && Array.isArray(sj[t.key].body)) {
+        snippetBodies[t.word] = sj[t.key].body.join('\n');
+      }
     }
   } catch (e) {
     console.error('DataMine: не удалось прочитать snippets/datamine.json', e);
@@ -228,49 +252,68 @@ function activate(context) {
         if (!range) {
           return undefined;
         }
-        const word = document.getText(range).replace(/^!/, '');
-        const c = byName.get(word.toLowerCase());
-        if (!c) {
-          return undefined;
+        const raw = document.getText(range);
+
+        // Команды начинаются с «!» — показываем описание команды.
+        if (raw.startsWith('!')) {
+          const c = byName.get(raw.slice(1).toLowerCase());
+          if (!c) {
+            return undefined;
+          }
+          const md = new vscode.MarkdownString();
+          md.appendMarkdown('**!' + c.name + '**');
+          if (c.description) {
+            md.appendMarkdown('\n\n' + c.description);
+          }
+          if (c.category) {
+            md.appendMarkdown('\n\n_' + c.category + '_');
+          }
+          return new vscode.Hover(md, range);
         }
 
-        const md = new vscode.MarkdownString();
-        md.appendMarkdown('**!' + c.name + '**');
-        if (c.description) {
-          md.appendMarkdown('\n\n' + c.description);
+        // Без «!» — это выражения языка !EXTRA (функции, ключевые слова, процедуры).
+        const ex = extraByName.get(raw.toLowerCase());
+        if (!ex) {
+          return undefined;
         }
-        if (c.category) {
-          md.appendMarkdown('\n\n_' + c.category + '_');
+        const md = new vscode.MarkdownString();
+        md.appendMarkdown('**' + raw + '** — _EXTRA_');
+        if (ex.desc) {
+          md.appendMarkdown('\n\n' + ex.desc);
         }
         return new vscode.Hover(md, range);
       },
     }
   );
 
-  // --- Заготовка «Мастерпромод» по слову «промод»/«!промод» ---
-  const promodProvider = vscode.languages.registerCompletionItemProvider(
+  // --- Заготовки по кириллическим словам: «промод» и «верасити» ---
+  const snippetProvider = vscode.languages.registerCompletionItemProvider(
     selector,
     {
       provideCompletionItems(document, position) {
-        if (!promodBody) {
-          return undefined;
-        }
         const before = document.lineAt(position.line).text.substring(0, position.character);
-        const m = before.match(/(!?\s*промод)$/i);
-        if (!m) {
-          return undefined;
+        for (const t of SNIPPET_TRIGGERS) {
+          const body = snippetBodies[t.word];
+          if (!body) {
+            continue;
+          }
+          const m = before.match(new RegExp('(!?\\s*' + t.word + ')$', 'i'));
+          if (!m) {
+            continue;
+          }
+          const start = position.character - m[1].length;
+          const item = new vscode.CompletionItem(t.word, vscode.CompletionItemKind.Snippet);
+          item.detail = t.detail;
+          item.documentation = new vscode.MarkdownString('Вставить заготовку «' + t.detail + '»');
+          item.filterText = t.word;
+          item.range = new vscode.Range(position.line, start, position.line, position.character);
+          item.insertText = new vscode.SnippetString(body);
+          return [item];
         }
-        const start = position.character - m[1].length;
-        const item = new vscode.CompletionItem('промод', vscode.CompletionItemKind.Snippet);
-        item.detail = 'Мастерпромод';
-        item.documentation = new vscode.MarkdownString('Вставить заготовку «Мастерпромод»');
-        item.filterText = 'промод';
-        item.range = new vscode.Range(position.line, start, position.line, position.character);
-        item.insertText = new vscode.SnippetString(promodBody);
-        return [item];
+        return undefined;
       },
     },
-    '!', 'п', 'р', 'о', 'м', 'д'
+    '!', 'п', 'р', 'о', 'м', 'д', 'в', 'е', 'а', 'с', 'и', 'т'
   );
 
   // --- Линтер ---

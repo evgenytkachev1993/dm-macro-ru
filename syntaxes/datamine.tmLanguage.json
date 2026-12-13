@@ -8,6 +8,7 @@
     { "include": "#variables" },
     { "include": "#numbers" },
     { "include": "#commands" },
+    { "include": "#extra" },
     { "include": "#operators" }
   ],
   "repository": {
@@ -77,6 +78,23 @@
         {
           "match": "![A-Za-z][A-Za-z0-9_-]*",
           "name": "keyword.other.command.datamine"
+        }
+      ]
+    },
+    "extra": {
+      "comment": "Язык выражений внутри блока !EXTRA (без «!»): ключевые слова, функции и процедуры.",
+      "patterns": [
+        {
+          "match": "(?i)(?<![A-Za-z0-9_!])(elseif|else|end|then|if|go)(?![A-Za-z0-9_])",
+          "name": "keyword.control.extra.datamine"
+        },
+        {
+          "match": "(?i)(?<![A-Za-z0-9_!])(abs|absent|acos|asin|atan2|atan|azimuth|cos|decode|default|exp|field|ijkget|ijknum|int|len|loge|logn|log|match|maxia|max|minia|min|modc|mod|phi|pow|rais|randbetween|rand|round|rownum|sin|special|sqrt|tan|xyzijk|concat|join|lcase|string|substr|trim|type|ucase|first|last|prev|next)(?=[ \\t]*\\()",
+          "name": "support.function.extra.datamine"
+        },
+        {
+          "match": "(?i)(?<![A-Za-z0-9_!])(delete|erase|exit|saveonly|keep)\\b",
+          "name": "support.function.extra.datamine"
         }
       ]
     },
